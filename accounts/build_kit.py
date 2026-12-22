@@ -34,12 +34,30 @@ ids = [
   'handles':{'yt':['selfgrowth.awad','growwithawad','awad.selfgrowth'],'tt':['selfgrowth.awad','growwithawad','awad.selfgrowth'],'ig':['selfgrowth.awad','growwithawad','awad.selfgrowth'],'x':['selfgrowth_awad','growwithawad','awadgrowth']},
   'content':'٥ أفكار أولى: عادة صغيرة بتغيّر يومك، قاعدة الدقيقتين، النوم والتركيز (بمصادر)، تأجيل المهام، مراجعة الأسبوع.',
   'gate':'مفيش وعود بنتائج ولا «اشترك في كورس». أي ادعاء علمي بمصدره. ما بتكلمش عن علاج حالات نفسية.'},
+ {'key':'D','title':'D · طبيب بالإنجليزي','status':'جديد. نفس مواضيع الطبيب العربي مترجمة (الترجمة مسموحة حسب قواعد X).',
+  'name':'Dr. Ahmed Awad | Family Doctor',
+  'yt_desc':'Evidence-based health in under a minute, from Dr. Ahmed Awad, family physician (MBBCh, MSc, LMCC, CCFP).\nThe presenter and voice in these videos are AI-generated (a digital likeness of Dr. Ahmed Awad).\nGeneral information only, not a substitute for medical advice.',
+  'bio':{'ig':'Family physician (MBBCh, MSc, LMCC, CCFP). Evidence-based health in 60 seconds. AI-generated presenter & voice. Not medical advice.',
+         'tt':'Evidence-based health in 60s | AI-generated presenter | Not medical advice',
+         'x':'Family physician (MBBCh, MSc, LMCC, CCFP). Evidence-based health, with sources. AI-generated presenter & voice. Not medical advice.'},
+  'handles':{'yt':['dr.ahmedawad','drahmedawad_en','ahmedawadfamilydoc'],'tt':['dr.ahmedawad','drahmedawad_en','ahmedawadfamilydoc'],'ig':['dr.ahmedawad','drahmedawad_en','ahmedawadfamilydoc'],'x':['drahmedawad_en','dr_ahmedawad','ahmed_awad_dr']},
+  'content':'فيديوهات الطبيب العربي بعد الترجمة، بنفس المصادر ونفس شروط المراجعة (جهة كندية + أمريكية + أوروبية لكل نقطة).',
+  'gate':'محتاج صوت إنجليزي من صوتك أنت (استنساخ أو تسجيل). مش هستخدم صوت حد تاني.'},
+ {'key':'E','title':'E · فهّم العالم جيل Z','status':'جديد. الاسم مقترح، غيّره زي ما تحب. بالإنجليزي للجمهور العالمي.',
+  'name':'Gen Z Decoded | Ahmed Awad',
+  'yt_desc':'Short, research-based videos that help the world understand Gen Z: how they work, learn, spend, date, and talk online.\nStatistics always name the survey or study behind them. No stereotypes, no mental-health advice.\nThe presenter and voice are AI-generated (a digital likeness of Ahmed Awad).',
+  'bio':{'ig':'Helping the world understand Gen Z, with sources. Research-based, no stereotypes. AI-generated presenter & voice.',
+         'tt':'Understanding Gen Z, with sources | AI-generated presenter',
+         'x':'Helping the world understand Gen Z. Every number names its survey or study. No stereotypes. AI-generated presenter & voice.'},
+  'handles':{'yt':['genz.decoded','genz.explained','awadongenz'],'tt':['genz.decoded','genz.explained','awadongenz'],'ig':['genz.decoded','genz.explained','awadongenz'],'x':['genz_decoded','genzexplained','awadongenz']},
+  'content':'٥ أفكار أولى: كيف يتواصل جيل Z، الشغل والـburnout بالأرقام من مسح باسم الجهة، الفلوس والادخار، المواعدة والصداقة أونلاين، التعلّم من الفيديو. كل رقم بمصدره.',
+  'gate':'كل إحصائية بجهتها (اسم المسح أو الدراسة واللي أصدرها). من غير تعميمات على «كل الجيل». بدون نصيحة نفسية. الأرقام تتراجع من مصدرها قبل الفيديو.'},
 ]
 
 ytcheck = {
  'DrAwad_live':'موجودة (قناتك)','dr.ahmedawad':'تبان متاحة','drahmedawad_en':'تبان متاحة','ahmedawadfamilydoc':'تبان متاحة',
  'leadershipreform':'تبان متاحة','awadleadership':'تبان متاحة','reformwithawad':'تبان متاحة',
- 'alakat.sah':'تبان متاحة','alakatsah':'تبان متاحة','relationshipswithawad':'تبان متاحة','selfgrowth.awad':'تبان متاحة','growwithawad':'تبان متاحة','awad.selfgrowth':'تبان متاحة',
+ 'alakat.sah':'تبان متاحة','genz.decoded':'تبان متاحة','genz.explained':'تبان متاحة','awadongenz':'تبان متاحة','alakatsah':'تبان متاحة','relationshipswithawad':'تبان متاحة','selfgrowth.awad':'تبان متاحة','growwithawad':'تبان متاحة','awad.selfgrowth':'تبان متاحة',
 }
 notes_taken = []
 
@@ -64,7 +82,7 @@ page = {
   'tt':['سجّل من التطبيق بالإيميل المخصص للهوية.','حط الاسم والـusername وصورة البروفايل والبيو.','حساب Business بيحدد الموسيقى بمكتبة التجاري فقط، فاختار نوع الحساب بتأنٍّ.','فعّل التحقق بخطوتين من الإعدادات.'],
   'ig':['سجّل بالإيميل المخصص للهوية.','حوّل الحساب لـProfessional (Creator للشخصية، Business للشركة).','حط البيو وصورة البروفايل. أوقف مشاركة الرقم الشخصي.','فعّل التحقق بخطوتين بتطبيق مصادقة.'],
   'x':['سجّل بالإيميل المخصص للهوية.','الـhandle أقصاه ١٥ حرف. حط البيو والصورة والهيدر (١٥٠٠×٥٠٠).','فعّل التحقق بخطوتين بتطبيق مصادقة.']},
- 'order':['افتح حسابات يوتيوب الأول (قناتين جديدتين من غير تليفون جديد)، وبعدها ١–٢ حساب في اليوم على باقي المنصات بدل ما كلهم يتفتحوا في ساعة. ده ترتيب أنا مقترحه ومش قاعدة رسمية من المنصات.','بعد كل حساب: اربطه في vidIQ، وأنا أجهز أول مسودة.','أول ٧ أيام: ما نعملش متابعات ولا تفاعل جماعي. نبدأ بنشر فيديو بدون أي حيل.'],
+ 'order':['افتح حسابات يوتيوب الأول (٤ قنوات جديدة من غير تليفون جديد)، وبعدها ١–٢ حساب في اليوم على باقي المنصات بدل ما كلهم يتفتحوا في ساعة. ده ترتيب أنا مقترحه ومش قاعدة رسمية من المنصات.','افتح حسابات الهوية لما يبقى جاهز لها أول ٥ فيديوهات، مش قبل. أولوية الإنتاج المقترحة: A ثم D (ترجمة نفس الفيديوهات) ثم E ثم B ثم C.','بعد كل حساب: اربطه في vidIQ، وأنا أجهز أول مسودة.','أول ٧ أيام: ما نعملش متابعات ولا تفاعل جماعي. نبدأ بنشر فيديو بدون أي حيل.'],
  'rules':['كل حساب بمحتواه الخاص. ما بنكررش نفس الفيديو على حسابات الهويات المختلفة.','العربي والإنجليزي لنفس المعلومة مسموح (ترجمة).','كل فيديو بإفصاح الذكاء الاصطناعي في الوصف والفيديو، وبعلامة المنصة للمحتوى الاصطناعي.','حسابات الطبيب: من غير شهادات مرضى أو ادعاء نتائج أفضل أو عروض أو أسماء عيادة.','مفيش شراء متابعين ولا مجموعات تبادل تفاعل ولا رسائل جماعية.'],
 }
 blob = json.dumps(page, ensure_ascii=False).replace('</','<\\/')
@@ -89,7 +107,7 @@ ul{padding:0 20px;margin:6px 0}li{margin:4px 0}.tag{display:inline-block;font-si
 .box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 14px}
 </style></head><body>
 <h1>عدّة فتح حسابات التواصل</h1>
-<p class="sub">٣ هويات × ٤ منصات = ١٢ حساب (والهوية الرابعة لسه مفتوحة). كل حاجة هنا اقتراح تعدّله.</p>
+<p class="sub">٥ هويات × ٤ منصات = ٢٠ حساب. كل حاجة هنا اقتراح تعدّله.</p>
 <div class="banner"><b>ما اتفتح أي حساب.</b> فتح الحساب نفسه بيتم بإيدك لأن المنصات بتطلب تحقق بالتليفون والكابتشا وقبول الشروط من صاحب الحساب. الصفحة دي خاصة بيك.</div>
 <div id="r"></div>
 <script id="d" type="application/json">__DATA__</script>
