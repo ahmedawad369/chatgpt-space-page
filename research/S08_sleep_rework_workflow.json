@@ -1,0 +1,733 @@
+{
+ "aware": {
+  "papers": [
+   {
+    "citation": "Van Dongen HPA, Maislin G, Mullington JM, Dinges DF. The cumulative cost of additional wakefulness: dose-response effects on neurobehavioral functions and sleep physiology from chronic sleep restriction and total sleep deprivation. Sleep. 2003;26(2):117-126. According to PubMed (PMID 12683469), DOI https://doi.org/10.1093/sleep/26.2.117",
+    "design": "Randomized controlled laboratory experiment in 48 healthy adults aged 21-38. Chronic-restriction arm: random assignment to 4 h, 6 h or 8 h time in bed per night for 14 consecutive days. A separate total-sleep-deprivation arm (3 nights, 0 h). Standardized lab conditions with continuous monitoring. Journal: Sleep. Caveats: PubMed flags a published correction (Sleep 2004 Jun 15;27(4):600) whose content I could not open, so the quotes below come from PubMed's current abstract; the abstract does not state per-arm sample sizes; this is a lab study in healthy young adults, not real-world sleepers.",
+    "doi": "https://doi.org/10.1093/sleep/26.2.117",
+    "exact_supporting_quote": "Subjective sleepiness ratings showed an acute response to sleep restriction but only small further increases on subsequent days, and did not significantly differentiate the 6 h and 4 h conditions. ... Sleepiness ratings suggest that subjects were largely unaware of these increasing cognitive deficits, which may explain why the impact of chronic sleep restriction on waking cognitive functions is often assumed to be benign.",
+    "finding_in_plain_words": "When healthy adults slept only 4 or 6 hours a night for 14 days, their performance on mental tasks got worse day after day, with the deficits growing in proportion to how little they slept. Their own sleepiness ratings, however, rose mostly at the start and then barely changed, and could not tell the 6-hour group from the 4-hour group. The authors concluded the volunteers were largely unaware of the growing deficits. Wording note: PubMed's abstract says 'only small further increases', not a perfectly flat plateau, and 'largely unaware' is the authors' interpretation of the ratings, so say 'barely changed' rather than 'stayed exactly the same'.",
+    "pmid": "12683469",
+    "status": "VERIFIED"
+   },
+   {
+    "citation": "Wüst LN, Capdevila NC, Lane LT, Reichert CF, Lasauskaite R. Impact of one night of sleep restriction on sleepiness and cognitive function: A systematic review and meta-analysis. Sleep Med Rev. 2024;76:101940. According to PubMed (PMID 38759474), DOI https://doi.org/10.1016/j.smrv.2024.101940",
+    "design": "Systematic review and meta-analysis of 44 studies of a single night of sleep restriction (2-6 h sleep opportunity). Journal: Sleep Medicine Reviews. IMPORTANT LIMITATION: this is the only systematic review I found on this topic in PubMed, and it covers ONE night, not chronic restriction, and does not directly test whether people are unaware of their impairment. It supports only the weaker point that subjective sleepiness and objective attention do not move together neatly. I did NOT find a systematic review that directly tests self-awareness of impairment under chronic restriction; searches for one returned nothing relevant, and some searches (e.g. Leproult 2003 on subjective vs objective alertness) were blocked by PubMed rate limits, so a more direct review may exist.",
+    "doi": "https://doi.org/10.1016/j.smrv.2024.101940",
+    "exact_supporting_quote": "Results revealed a significant increase in subjective sleepiness following one night of sleep restriction (Standardized Mean Difference (SMD) = 0.986, p < 0.001), while subjective sleepiness was not associated with sleep duration during sleep restriction (β = -0.214, p = 0.039, significance level 0.01).",
+    "finding_in_plain_words": "Pooling 44 studies, one night of short sleep clearly raised people's rated sleepiness and impaired sustained attention (slower reactions, more attention lapses). But how sleepy people said they felt did not track how many hours of sleep they lost. This is consistent with, but does not prove, the idea that how you feel is an imperfect gauge of how you perform. Do not present this review as showing people are unaware of their impairment.",
+    "pmid": "38759474",
+    "status": "VERIFIED"
+   },
+   {
+    "citation": "Balkin TJ, Rupp T, Picchioni D, Wesensten NJ. Sleep loss and sleepiness: current issues. Chest. 2008;134(3):653-660. According to PubMed (PMID 18779203), DOI https://doi.org/10.1378/chest.08-1064",
+    "design": "Narrative review (not a systematic review) by Walter Reed Army Institute of Research authors. Journal: Chest. Only the abstract was read in this job; the review's own references were not opened.",
+    "doi": "https://doi.org/10.1378/chest.08-1064",
+    "exact_supporting_quote": "Although objective measures of alertness and performance remain degraded, individuals subjectively habituate to chronic partial sleep loss (eg, sleep restriction), and recovery from this type of sleep loss is slow, factors that may help to explain the observation that many individuals in the general population are chronically sleep restricted.",
+    "finding_in_plain_words": "Expert review that summarizes the same pattern: with long-term partial sleep loss, measured alertness and performance stay worse while people subjectively get used to it and feel less sleepy. Useful as a second, independent source for the Van Dongen finding. Its abstract also says individual differences in habitual sleep duration are trait-like and determined by several factors including genetic polymorphisms, which fits the gene part of the episode.",
+    "pmid": "18779203",
+    "status": "VERIFIED"
+   },
+   {
+    "citation": "Banks S, Dinges DF. Behavioral and physiological consequences of sleep restriction. J Clin Sleep Med. 2007;3(5):519-528. According to PubMed (PMID 17803017); PubMed returned no DOI for this record. PMC: PMC1978335",
+    "design": "Narrative review (not systematic), Journal of Clinical Sleep Medicine (American Academy of Sleep Medicine journal). Only the abstract was read; PMC returned no full text.",
+    "doi": "",
+    "exact_supporting_quote": "Additionally, individual variability in neurobehavioral responses to sleep restriction appears to be stable, suggesting a trait-like (possibly genetic) differential vulnerability or compensatory changes in the neurobiological systems involved in cognition.",
+    "finding_in_plain_words": "Confirms that deficits accumulate across days of partial sleep loss to levels equal to 1 to 3 nights of total sleep loss, and that people differ in how vulnerable they are, possibly for genetic reasons. This is the balanced bridge to the gene story: people do differ, but the abstract does not say that anyone is immune. It does not address self-awareness, so use it only for the cumulative-deficit and individual-differences points.",
+    "pmid": "17803017",
+    "status": "VERIFIED"
+   },
+   {
+    "citation": "He Y, Jones CR, Fujiki N, Xu Y, Guo B, Holder JL, Rossner MJ, Nishino S, Fu YH. The transcriptional repressor DEC2 regulates sleep length in mammals. Science. 2009;325(5942):866-870. According to PubMed (PMID 19679812), DOI https://doi.org/10.1126/science.1174443",
+    "design": "Human genetic finding (a family with a short-sleep phenotype) plus transgenic mouse experiments. Journal: Science. Included only to keep the gene story accurate; this was not part of the assigned task and only the abstract was read.",
+    "doi": "https://doi.org/10.1126/science.1174443",
+    "exact_supporting_quote": "We have identified a mutation in a transcriptional repressor (hDEC2-P385R) that is associated with a human short sleep phenotype.",
+    "finding_in_plain_words": "A specific rare variant in the DEC2 gene is associated with naturally short sleep in a human family. Two accuracy points for the script: (1) it is a point mutation (a changed amino acid), not a 'missing gene', so say 'a rare gene variant'; (2) the PubMed abstract does not give the '4 to 5 hours' figure or say how common the variant is, so the hours number and any claim about how rare it is need checking against the full paper before the video states them.",
+    "pmid": "19679812",
+    "status": "NEEDS_CHECK"
+   }
+  ],
+  "safe_one_sentence_for_video": "A controlled lab study published in the journal Sleep in 2003 kept healthy adults to 4 or 6 hours of sleep a night for two weeks: their mental performance kept getting worse, but their own ratings of sleepiness barely changed after the first few days, so feeling okay does not prove you are getting enough sleep."
+ },
+ "gene": {
+  "stories": [
+   {
+    "id": "dec2-p385r",
+    "gene": "DEC2 (also called BHLHE41)",
+    "variant": "P385R (proline to arginine at position 385, a C>G change). Later papers from the same group write it as P384R (mouse numbering).",
+    "citation": "He Y, Jones CR, Fujiki N, ... Fu YH. The transcriptional repressor DEC2 regulates sleep length in mammals. Science. 2009;325(5942):866-70. DOI: https://doi.org/10.1126/science.1174443 (According to PubMed, PMID 19679812; full text PMC2884988).",
+    "pmid": "19679812",
+    "doi": "10.1126/science.1174443",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19679812/",
+    "who_and_how_many": "One small family (K7430) with two affected carriers (ages 69 and 44 in Table 1); non-carrier relatives and controls used for comparison. The authors say: 'Because there are only two human mutation carriers in this study...', so they added transgenic mice and flies to test causality.",
+    "hours_carriers": "Average 6.25 h per 24 h (Table 1 individual values: 6.0 h and 6.5 h). Self-reported.",
+    "hours_noncarriers": "Average 8.06 h for non-carrier family members (Table 1: 7.4, 8.3, 7.5, 7.7, 9.4 h). Controls 8.37 h (n=15); familial advanced sleep phase group 8.66 h (n=16).",
+    "exact_supporting_quote": "The habitual self-reported total sleep time per 24-hour day was much shorter in mutation carriers (average 6.25 hours) compared with the noncarriers (average 8.06 hours) in this family.",
+    "rarity_statement": "Authors: 'This change was not found in over 250 control DNA samples.' No population frequency is given in the paper.",
+    "caveats": "1) These carriers sleep about 6 hours, NOT 4 to 5 hours, so this is the wrong story for a '4-5 hours' claim. 2) Only two carriers, hours self-reported by interview. 3) The PubMed abstract has no hours; the numbers come from the PMC full text. 4) It is a point mutation (variant) in a gene everyone has; the authors suggest it is dominant-negative and found P385R only attenuated (not abolished) repressor activity. 5) Causality rests on mice and flies: mutant mice were awake about 8% longer in the light phase and had about 6% less NREM sleep, which is a small effect, not a 2-hour one. 6) A population study (Weedon et al., PLoS Genet 2022) found such reported variants are often not highly penetrant when found by chance in the general population.",
+    "status": "VERIFIED",
+    "status_reason": "According to PubMed I opened the abstract and the open full text (PMC2884988); the 6.25 vs 8.06 h wording, Table 1 values and the '250 controls' sentence were read directly."
+   },
+   {
+    "id": "adrb1-a187v",
+    "gene": "ADRB1 (beta-1 adrenergic receptor)",
+    "variant": "A187V (alanine to valine at position 187, a C>G change in the coding sequence; transmembrane domain 4).",
+    "citation": "Shi G, Xing L, Wu D, ... Ptacek LJ, Fu YH. A Rare Mutation of beta1-Adrenergic Receptor Affects Sleep/Wake Behaviors. Neuron. 2019;103(6):1044-1055.e7. DOI: https://doi.org/10.1016/j.neuron.2019.07.026 (According to PubMed, PMID 31473062; full text PMC6763376).",
+    "pmid": "31473062",
+    "doi": "10.1016/j.neuron.2019.07.026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31473062/",
+    "who_and_how_many": "One moderate-sized family, kindred 50025 (K50025), autosomal dominant familial natural short sleep. The number of carriers and affected people is not stated in the main text (pedigree Fig 1A and Table S1 hold it and were not accessible). One obligate carrier (#100784) slept 7.5 h and was classified 'unknown', not 'affected'.",
+    "hours_carriers": "No single figure in the main text. Discussion: carriers 'on average, sleep 2 hours/day less than non-mutation carriers'. The paper's FNSS criterion across its families is a lifelong requirement of <6.5 hours per night. Per-person hours are in Table S1 (supplement), not opened.",
+    "hours_noncarriers": "No number given for non-carriers; the paper calls 7.5 h 'one hour shorter than the population mean', implying a population mean of about 8.5 h.",
+    "exact_supporting_quote": "'Natural short sleep' (NSS) refers to individuals who have a life-long tendency to sleep only 4-6 hours/night and to feel well rested ... the human mutation carriers, on average, sleep 2 hours/day less than non-mutation carriers.",
+    "rarity_statement": "Paper: 'In the human population, this is a rare mutation with an incidence of 4.028/100,000 according to the Exome Aggregation Consortium database.' The same paper states there are >50 FNSS families identified to date (families, not a population prevalence).",
+    "caveats": "1) Exact carrier count and per-person hours not verified (supplement only). 2) Mouse model with the same mutation slept only about 55 min less per 24 h, versus about 2 h in humans. 3) Variable expressivity even inside the family (one carrier at 7.5 h). 4) The mutant receptor is less stable and signals less in cell tests, so it is a weaker protein, not a missing gene. 5) The 4-6 h definition is the group's own working definition of NSS and is not the same as the measured carrier values. 6) Population-level check (Weedon et al., PLoS Genet 2022) found reported variants often not highly penetrant.",
+    "status": "NEEDS_CHECK",
+    "status_reason": "According to PubMed I opened the abstract and the full text (PMC6763376) and the gene, variant, rarity and '2 hours less on average' sentences are verified. The number of carriers and the individual hours are only in Table S1 (supplement), which I could not open, so those two items stay unverified."
+   },
+   {
+    "id": "npsr1-y206h",
+    "gene": "NPSR1 (neuropeptide S receptor 1)",
+    "variant": "Y206H (tyrosine to histidine at position 206, present in both isoforms NPSR1A and NPSR1B; extracellular loop between transmembrane domains 4 and 5).",
+    "citation": "Xing L, Shi G, Mostovoy Y, ... Ptacek LJ, Fu YH. Mutant neuropeptide S receptor reduces sleep duration with preserved memory consolidation. Science Translational Medicine. 2019;11(514):eaax2014. DOI: https://doi.org/10.1126/scitranslmed.aax2014 (According to PubMed, PMID 31619542; full text PMC7587149). NOTE: this is Science Translational Medicine, not PNAS.",
+    "pmid": "31619542",
+    "doi": "10.1126/scitranslmed.aax2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31619542/",
+    "who_and_how_many": "One FNSS family (K50226). Habitual sleep was characterised in two subjects and both were exome-sequenced; both carry Y206H. Knock-in mice were then made to test causality.",
+    "hours_carriers": "5.5 h and 4.3 h (two subjects, habitual total sleep time from questionnaires, self-reported). Discussion: 'heterozygous Y206H human carriers (>2 hours shorter sleep)' and 'reduced by 2 to 4 hours during the rest phase'.",
+    "hours_noncarriers": "No non-carrier family figure in the text; compared with 'the average optimal sleep duration in the general population (8 to 8 1/2 hours)'.",
+    "exact_supporting_quote": "In one of our identified FNSS families (K50226), the habitual total sleep time of two subjects was characterized (fig. S1, questionnaires) to be much shorter (5.5 and 4.3 hours) than the average optimal sleep duration in the general population (8 to 8 1/2 hours)",
+    "rarity_statement": "Paper: 'NPSR1-Y206H is a rare mutation not found in the Exome Aggregation Consortium database and with a frequency of 4.06 x 10^-6 in the Genome Aggregation database.' The rarest of the four.",
+    "caveats": "1) Only two people, self-reported hours, one family. 2) Mice with the mutation slept about 71 min less, not 2-4 hours, and the paper itself explains mice sleep differently from humans. 3) Npsr1 knockout mice had NO sleep phenotype, and the authors conclude Y206H is a gain-of-function mutation, so this is definitely not a 'missing gene'. 4) Population study (Weedon et al., PLoS Genet 2022) found no NPSR1 variant carriers among 191,929 sequenced people. 5) The authors' statements that these people are healthy and energetic come from their own clinical database and are not a controlled outcome study. 6) The same paper reminds readers that, in healthy adults, restricting sleep to 4 or 6 hours for 14 days caused cumulative, dose-dependent deficits in performance, so this must not be presented as something ordinary people can copy.",
+    "status": "VERIFIED",
+    "status_reason": "According to PubMed I opened the abstract and the open full text (PMC7587149); the 5.5/4.3 h sentence, the gnomAD frequency and the gain-of-function statement were read directly. The user's brief called this 'PNAS 2019', which is wrong; PubMed lists it in Science Translational Medicine."
+   },
+   {
+    "id": "grm1-r889w-s458a",
+    "gene": "GRM1 (metabotropic glutamate receptor 1, mGluR1)",
+    "variant": "Two separate variants in two unrelated families: R889W (arginine to tryptophan at 889, in the C-terminal domain of the GRM1b isoform; family K50230) and S458A (serine to alanine at 458, N-terminal extracellular domain; family K07331).",
+    "citation": "Shi G, Yin C, Fan Z, ... Krystal AD, Ptacek LJ, Fu YH. Mutations in Metabotropic Glutamate Receptor 1 Contribute to Natural Short Sleep Trait. Current Biology. 2021;31(1):13-24.e4 (online 2020 Oct 15). DOI: https://doi.org/10.1016/j.cub.2020.09.071 (According to PubMed, PMID 33065013; full text PMC12352508).",
+    "pmid": "33065013",
+    "doi": "10.1016/j.cub.2020.09.071",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33065013/",
+    "who_and_how_many": "Two unrelated FNSS families (K50230, K07331). Two carriers from K50230 (subjects 101381 and 101385) were studied at UCSF in 2019 with 2 weeks of wrist actigraphy, 2 nights of polysomnography and a maintenance of wakefulness test. Total carriers per family are not stated in the opened text (pedigree Fig 1A / Table S1).",
+    "hours_carriers": "4.6 h (subject 101381) and 4.1 h (subject 101385), averaged over 16 days (2 weeks actigraphy plus 2 sleep-lab nights). This is the only objectively measured 4-5 hour data among the four genes.",
+    "hours_noncarriers": "No non-carrier number in the opened text. The paper contrasts with the general-population optimum of 8 h (Introduction) and Fig 1B shows carrier vs non-carrier daily sleep (p<0.01); the family hours are in Table S1, not opened.",
+    "exact_supporting_quote": "This was following 2 weeks of actigraphy and 2 nights in the sleep lab showing an average of 4.6 h (101381) and 4.1 h (101385) over those 16 days, suggesting they were not sleepy. [Earlier in the same paragraph:] The two FNSS individuals studied did not fall asleep in any nap.",
+    "rarity_statement": "Paper: 'both of the mutations are relatively rare with incidence rates of 2.52 x 10^-5 for GRM1b-R889W and 1.59 x 10^-4 for GRM1-S458A' (gnomAD, as extracted from the PMC text). S458A is the less rare of the two.",
+    "caveats": "1) Only two people had lab and actigraphy measurement; do not say every carrier sleeps 4-5 h. 2) Mice carrying the variants slept only about 25 min less per 24 h, a much smaller effect than in humans. 3) Both variants reduced receptor signalling in cell tests (loss of function), and R889W may be dominant-negative, so the nearest accurate wording is 'a weaker receptor', still not 'a missing gene'. 4) The authors describe carriers as having a normal lifestyle, but that is an observation in a few families, not a health-outcome study. 5) Population study (Weedon et al., PLoS Genet 2022) found reported variants often not highly penetrant.",
+    "status": "VERIFIED",
+    "status_reason": "According to PubMed I opened the abstract and the open full text (PMC12352508) and read the 4.6 h / 4.1 h / 16-day sentence, the nap-test sentence and the gnomAD figures directly. Family-wide hours (Table S1) were not opened and are not claimed."
+   },
+   {
+    "id": "bhlhe41-y362h-pellegrino",
+    "gene": "DEC2 / BHLHE41 (second, independent variant)",
+    "variant": "Y362H (in the same exon as P385R).",
+    "citation": "Pellegrino R, Kavakli IH, Goel N, ... Pack AI. A novel BHLHE41 variant is associated with short sleep and resistance to sleep deprivation in humans. Sleep. 2014;37(8):1327-36. DOI: https://doi.org/10.5665/sleep.3924 (According to PubMed, PMID 25083013). PubMed notes a published correction (Sleep 2015 Nov;38(11):1827).",
+    "pmid": "25083013",
+    "doi": "10.5665/sleep.3924",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25083013/",
+    "who_and_how_many": "One person: Y362H occurred in one twin of a dizygotic twin pair, found by sequencing two cohorts (acute sleep deprivation n=200; chronic partial sleep deprivation n=217).",
+    "hours_carriers": "Not given in the PubMed abstract ('reduced sleep duration'); full text not opened.",
+    "hours_noncarriers": "Not given in the abstract; the co-twin without the variant was the comparison.",
+    "exact_supporting_quote": "Earlier work described a mutation in DEC2 also known as BHLHE41 (basic helix-loophelix family member e41) as causal in a family of short sleepers, who needed just 6 h sleep per night.",
+    "rarity_statement": "Not stated in the abstract.",
+    "caveats": "A single person; hours not verified; a correction notice exists for this paper. It independently supports that DEC2 changes can shorten sleep and gives the DEC2 family figure as about 6 h, again not 4-5 h.",
+    "status": "NEEDS_CHECK",
+    "status_reason": "According to PubMed I opened only the abstract and metadata, not the full text, so carrier hours, the correction's content and any frequency data are unverified."
+   },
+   {
+    "id": "sik3-unverified",
+    "gene": "SIK3 (salt-inducible kinase 3)",
+    "variant": "Not stated in the abstract ('a SIK3 loss-of-function variant').",
+    "citation": "Mani H, Cuddapah VA. Emerging genetics of sleep and circadian disorders. Curr Opin Pediatr. 2026;38(6):585-592 (a review). DOI: https://doi.org/10.1097/MOP.0000000000001619 (According to PubMed, PMID 42750652; full text PMC13632946, not opened). The primary SIK3 paper was not found in my PubMed searches.",
+    "pmid": "42750652",
+    "doi": "10.1097/MOP.0000000000001619",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42750652/",
+    "who_and_how_many": "Unknown. Only the review abstract mentions it.",
+    "hours_carriers": "Unknown, not verified.",
+    "hours_noncarriers": "Unknown, not verified.",
+    "exact_supporting_quote": "Additionally, a SIK3 loss-of-function variant adds to a growing list of familial natural short sleep (FNSS) genes, including DEC2, NPSR1, ADRB1, and GRM1.",
+    "rarity_statement": "Not available.",
+    "caveats": "Second-hand report in a review abstract. Do not use on screen until the original paper is found and read. The same abstract hedges the health angle: 'converging evidence suggests FNSS variants may promote healthy aging', which is a suggestion, not a finding to promise.",
+    "status": "NEEDS_CHECK",
+    "status_reason": "According to PubMed I read only the review abstract; I could not locate or open the primary SIK3 paper, so nothing beyond the one sentence is verified."
+   },
+   {
+    "id": "caveat-weedon-2022-population",
+    "gene": "DEC2/BHLHE41, ADRB1, GRM1, NPSR1 (population-level check, not a short-sleeper story)",
+    "variant": "Previously reported Mendelian sleep variants tested in the general population.",
+    "citation": "Weedon MN, Jones SE, Lane JM, ... Saxena R, Wood AR. The impact of Mendelian sleep and circadian genetic variants in a population setting. PLoS Genet. 2022;18(9):e1010356. DOI: https://doi.org/10.1371/journal.pgen.1010356 (According to PubMed, PMID 36137075; full text PMC9499244).",
+    "pmid": "36137075",
+    "doi": "10.1371/journal.pgen.1010356",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36137075/",
+    "who_and_how_many": "191,929 people with sleep and exome or genome data from UK Biobank, FINRISK, Health 2000-2001 and MESA. Carriers were found for 10 of 12 reported variants in 8 of 10 genes; no carriers for NPSR1 or PER2 variants were found.",
+    "hours_carriers": "No association between the tested variants and extreme sleep phenotypes was found.",
+    "hours_noncarriers": "Not applicable.",
+    "exact_supporting_quote": "Our results indicate that previously reported variants for Mendelian sleep and circadian conditions are often not highly penetrant when ascertained incidentally from the general population.",
+    "rarity_statement": "No NPSR1 variant carriers identified among the 191,929 individuals (abstract).",
+    "caveats": "Use this as the honesty line: the effect seen in a handful of selected families did not reproduce as extreme short sleep when the same variants were found by chance in the general population. Do not imply that finding such a variant in anyone predicts short sleep.",
+    "status": "VERIFIED",
+    "status_reason": "According to PubMed I opened the abstract and metadata; the quoted sentences are copied from it."
+   }
+  ],
+  "correction_to_user_wording": "Do not say 'missing gene' (Arabic: 'جين ناقص'). Nobody in these papers lacks a gene. They carry a rare variant, a single-letter change (missense mutation), inside a gene that everyone has. The direction differs by gene: ADRB1-A187V gives a less stable receptor with dampened signalling; GRM1 (R889W, S458A) gave loss of function in cell tests; NPSR1-Y206H is argued by the authors to be a GAIN of function (the knockout mice had no sleep phenotype); DEC2-P385R reduced the repressor's activity and the authors suggest it is dominant-negative. Suggested Egyptian Arabic wording: 'مش جين ناقص، دي طفرة صغيرة نادرة (تغيير في حرف واحد) جوه جين موجود عند كل الناس.' Also soften 'survive on 4 or 5 hours' (بيقدروا يعيشوا/يتحملوا): the papers say these people feel well rested and have no wish for more sleep, which is the opposite of surviving sleep loss. Suggested: 'ناس نادرة جدًا في عائلات قليلة بتنام طبيعيًا من 4 لـ 6 ساعات وبتحس إنها مرتاحة.' Numbers to keep honest: the UCSF group's own definition of natural short sleep is 4-6 h/night; the original DEC2 family slept about 6 h (6.25 vs 8.06 h), not 4-5 h; measured 4-5 h values come from only two people each in GRM1 (4.6 and 4.1 h, actigraphy plus sleep lab) and NPSR1 (5.5 and 4.3 h, self-reported). Source slips in the brief: the NPSR1 paper (Xing et al. 2019) is in Science Translational Medicine, not PNAS; ADRB1 (Neuron 2019) and DEC2 (Science 2009) are correctly labelled; GRM1 is Current Biology 2021 (online 2020). Not covered by this job: the sleep-hours recommendation the user asked to attribute to a world sleep organisation; that attribution has not been verified here and should be checked against the organisation's own page before it goes on screen.",
+  "best_story_for_a_40_second_short": "Best single story: GRM1 (Shi et al., Current Biology 2021, DOI https://doi.org/10.1016/j.cub.2020.09.071, found by the Ying-Hui Fu and Louis Ptacek groups at UCSF). Why: it is the only one with objectively measured hours in the 4-5 range (two family members averaged 4.6 h and 4.1 h over 16 days of actigraphy plus two sleep-lab nights) and a vivid, checkable detail (they did not fall asleep in any of the daytime nap tests, so they were not sleepy). NPSR1 (5.5 and 4.3 h) is rarer but self-reported and shows the same two-person limit; DEC2 is the famous first discovery but its carriers sleep about 6 h, so it does not fit '4-5 hours'. Suggested beats (about 40 s): (1) Hook: a few rare families sleep only 4-6 hours and say they feel rested. (2) 'According to PubMed' name the paper, journal, year and the UCSF team. (3) Two relatives were tested with a wrist monitor for 2 weeks plus 2 nights in a sleep lab: about 4.6 and 4.1 hours, and they stayed awake through every daytime nap test. (4) The cause is a rare variant in a gene everyone has (not a missing gene); the same team has found a few other genes in other families (DEC2 in 2009, ADRB1 and NPSR1 in 2019). (5) Honesty line, attributed: mice with the change slept only about 25 minutes less, only two people were measured, and a 2022 PLoS Genetics study of 191,929 people found such variants often are not highly penetrant when found by chance. (6) Safe close without advice or fear: this is a rare inherited trait; the same literature (Xing et al., Sci Transl Med 2019) notes that healthy adults restricted to 4 or 6 hours for 14 days showed cumulative performance deficits, so 'I feel fine on 5 hours' is not evidence of having this trait. Keep DOI links and the 'According to PubMed' attribution in the description. Do not add any country-level guideline attribution; name only the papers above, and attribute any recommended-hours line to a named sleep organisation only after verifying its own page (not done in this job)."
+ },
+ "org": {
+  "bodies": [
+   {
+    "name_en": "American Academy of Sleep Medicine (AASM) + Sleep Research Society (SRS), joint consensus statement",
+    "name_ar": "الأكاديمية الأمريكية لطب النوم (AASM) وجمعية أبحاث النوم (SRS) - بيان إجماع مشترك",
+    "document": "Watson NF, Badr MS, Belenky G, et al. Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the American Academy of Sleep Medicine and Sleep Research Society. Sleep 2015;38(6):843-844 (PMID 26039963, DOI https://doi.org/10.5665/sleep.4716) and J Clin Sleep Med 2015;11(6):591-592 (PMID 25979105, DOI https://doi.org/10.5664/jcsm.4758). Methodology paper: Sleep 2015;38(8):1161-83, DOI https://doi.org/10.5665/sleep.4886 and J Clin Sleep Med 2015;11(8):931-52, DOI https://doi.org/10.5664/jcsm.4950. According to PubMed, all four records exist with these DOIs.",
+    "url": "https://www.aasm.org/resources/pdf/adultsleepdurationconsensus.pdf",
+    "adult_recommendation_exact_wording": "\"Adults should sleep 7 or more hours per night on a regular basis to promote optimal health.\" Sub-points (verbatim): \"Sleeping less than 7 hours per night on a regular basis is associated with adverse health outcomes, including weight gain and obesity, diabetes, hypertension, heart disease and stroke, depression, and increased risk of death.\" / \"Sleeping more than 9 hours per night on a regular basis may be appropriate for young adults, individuals recovering from sleep debt, and individuals with illnesses. For others, it is uncertain whether sleeping more than 9 hours per night is associated with health risk.\" / \"People concerned they are sleeping too little or too much should consult their healthcare provider.\" Discussion section: \"Individual variability in sleep need is influenced by genetic, behavioral, medical, and environmental factors.\"",
+    "age_bands": "Adults aged 18 to 60 years (the panel's stated scope: \"adults aged 18 to 60 years\"). The statement makes no recommendation for people over 60.",
+    "year": "2015 (consensus meeting Feb 2015; published June 2015)",
+    "opened_and_quoted": true,
+    "status": "VERIFIED",
+    "notes": "I downloaded and read the actual AASM PDF text (JCSM version) in this job; the wording above is copied from it. The number is '7 or MORE' hours with no upper limit set, not '7 to 9'. Anyone who says '7-9' for AASM/SRS is paraphrasing. The genetic-variability sentence is the only hook in this document for the 'natural short sleeper' point; the short-sleeper gene story (e.g. DEC2/BHLHE41-type variants) was NOT researched in this job and must not be stated from this document. Funding: AASM and SRS, supported by a CDC cooperative agreement (contents are the authors' responsibility)."
+   },
+   {
+    "name_en": "National Sleep Foundation (NSF), 2015 sleep duration recommendations (reaffirmed 2026)",
+    "name_ar": "المؤسسة الوطنية للنوم الأمريكية (NSF) - توصيات مدة النوم 2015",
+    "document": "Hirshkowitz M, Whiton K, Albert SM, et al. National Sleep Foundation's sleep time duration recommendations: methodology and results summary. Sleep Health 2015;1(1):40-43 (PMID 29073412, DOI https://doi.org/10.1016/j.sleh.2014.12.010). Ten-year review: Dzierzewski JM, Hirshkowitz M, et al. Sleep Health 2026;12(4):599-611 (PMID 42248743, DOI https://doi.org/10.1016/j.sleh.2026.05.011). According to PubMed, both records exist with these DOIs.",
+    "url": "https://www.thensf.org/sleep-duration-recommendations/",
+    "adult_recommendation_exact_wording": "Paper abstract (opened via PubMed and ScienceDirect): \"7 to 9 hours for young adults and adults, and 7 to 8 hours of sleep for older adults.\" Conclusions: \"Sufficient sleep duration requirements vary across the lifespan and from person to person. The recommendations reported here represent guidelines for healthy individuals and those not suffering from a sleep disorder. Sleep durations outside the recommended range may be appropriate...\" NSF's own page (10 June 2026) lists: \"Young adults (18-25 years): 7-9 hours; Adults (26-64 years): 7-9 hours; Older adults (65+ years): 7-8 hours.\"",
+    "age_bands": "Young adults 18-25 y: 7-9 h; Adults 26-64 y: 7-9 h; Older adults 65+ y: 7-8 h. (Also, for context: teenagers 8-10 h; school-aged 9-11 h in the 2015 abstract.)",
+    "year": "2015; reaffirmed by NSF 10-year systematic review published 2026",
+    "opened_and_quoted": true,
+    "status": "VERIFIED",
+    "notes": "Hour ranges: VERIFIED from the 2015 abstract (PubMed + ScienceDirect, both opened). Age cut-offs (18-25 / 26-64 / 65+): VERIFIED from NSF's own site thensf.org (page dated 10 June 2026), not from the 2015 full text, which is paywalled and I did not open. The 2026 review (133 meta-analyses; 99 consistent, 34 inconclusive, none contradictory per its PubMed abstract) re-certifies the ranges. CAUTION: sleepfoundation.org is a different website and, per NSF's own release ('There's only one National Sleep Foundation'), should not be cited as NSF; its current adult table says 'Adult 18 years and older: 7 hours or more', which differs from NSF's 7-9. Cite thensf.org or the paper only."
+   },
+   {
+    "name_en": "World Sleep Society (WSS) - formal guidelines / practice recommendations pages",
+    "name_ar": "جمعية النوم العالمية (World Sleep Society) - صفحات الإرشادات والتوصيات الرسمية",
+    "document": "worldsleepsociety.org pages opened: home; /practice-recommendations/; /publications/ (Endorsed Guidelines, 11 items 2021-2025); /reviews-viewpoints-and-recommendations/; /recommendations-in-development/; /healthier-sleep (Healthier Sleep Magazine page); /global-sleep-health/.",
+    "url": "https://worldsleepsociety.org/practice-recommendations/",
+    "adult_recommendation_exact_wording": "NONE FOUND. No page lists a recommendation on adult sleep duration (hours per night). The Endorsed Guidelines list covers insomnia, sleep apnea, RLS/PLMD, RBD, nightmare disorder, sleepiness and a pediatric climate declaration only. 'Recommendations in Development' lists hypersomnia, parasomnia, pediatric melatonin, school start times, sleep-related breathing disorders and sleep trackers only. The closest WSS-authored item is the featured Lancet Public Health 2023 viewpoint ('The need to promote sleep health in public health agendas across the globe'), whose abstract calls for data on 'sleep quantity and quality' but gives no hours figure.",
+    "age_bands": "None (no recommendation found).",
+    "year": "n/a",
+    "opened_and_quoted": true,
+    "status": "VERIFIED",
+    "notes": "SCOPE OF THE 'NONE': verified only for the seven WSS pages listed above; not a proof that WSS has never said anything elsewhere (I did not open the full text of each endorsed guideline, the WSS journal Sleep Medicine, or the members-only Learning Center). Bottom line for the editor: do NOT say 'World Sleep Society guidelines' or 'WSS recommends X hours in its guidelines'; no formal WSS guideline on adult sleep duration was found. What does exist is public messaging, see the next entry."
+   },
+   {
+    "name_en": "World Sleep Society - World Sleep Day public messaging (toolkit and FAQ)",
+    "name_ar": "جمعية النوم العالمية - رسائل يوم النوم العالمي التوعوية (مش إرشاد رسمي)",
+    "document": "World Sleep Day 2026 Toolkit (PDF, 9 pages, published by World Sleep Society's World Sleep Day programme), Key Message 3; and the worldsleepday.org 'Ask the Sleep Experts' FAQ page.",
+    "url": "https://worldsleepday.org/wp-content/uploads/2026/02/WSD-2026_Toolkit.pdf",
+    "adult_recommendation_exact_wording": "Toolkit (read from the downloaded PDF text): \"How much sleep do you get per night? Make at least 7 hours per night your goal [18].\" Reference [18] in the toolkit is Hale L, Troxel W, Buysse DJ, 'Sleep Health: An Opportunity for Public Health to Address Health Equity', Annu Rev Public Health 2020;41:81-99, doi:10.1146/annurev-publhealth-040119-094412 (PubMed search returned PMID 31900098; I did not open its abstract). FAQ page (https://worldsleepday.org/ask-the-sleep-experts), press-release block: Dr. Clete Kushida, President of World Sleep Society, said: \"The short answer is at least 7 hours in length, but a truly restorative sleep depends on duration as well as continuity and depth.\" The same FAQ also says: \"large surveys show the average sleep duration for an adult is about 7 to 8 hours\" and \"sleep specialists agree the range of 6.68-10 hours of sleep per night is the optimum amount\" (citing Bonnet & Arand, Sleep 1995).",
+    "age_bands": "None stated (adults generally).",
+    "year": "Toolkit: 2026 (World Sleep Day 13 March 2026). FAQ press quote: undated on the page.",
+    "opened_and_quoted": true,
+    "status": "VERIFIED",
+    "notes": "The wording is verified, but its nature matters: it is awareness messaging that cites a public-health review, not a WSS guideline or consensus statement, and it carries no age bands. It matches the AASM/SRS floor of 7 hours. Dr. Kushida was also a member of the AASM/SRS consensus panel (listed in the PDF author list), so the two are not independent. Do not use the FAQ's '6.68-10 hours' figure (1995 citation, odd precision). Safe attribution: 'World Sleep Society's World Sleep Day materials say to aim for at least 7 hours'; unsafe: 'World Sleep Society guidelines say...'. The 'World Sleep Day' toolkit also does not mention short sleepers or genes."
+   },
+   {
+    "name_en": "World Health Organization (WHO)",
+    "name_ar": "منظمة الصحة العالمية (WHO)",
+    "document": "(1) WHO, 'Physical activity measurement and surveillance in adults: report of a scoping and planning meeting, 27-28 November 2023' (c) WHO 2024, ISBN 978-92-4-009555-7. (2) WHO guidelines on physical activity and sedentary behaviour (2020), https://www.who.int/publications/i/item/9789240015128. (3) Conflicting item: WHO 'Physical activity measurement and surveillance in youth: report of a scoping and planning meeting, 8-10 May 2024'.",
+    "url": "https://iris.who.int/server/api/core/bitstreams/03f33b6a-0bae-4140-8087-499b8c3ffaf9/content",
+    "adult_recommendation_exact_wording": "NO WHO adult sleep-hours guideline. From the adult meeting report (downloaded and read): \"WHO sleep recommendations exist only for children aged under 5 years. The remit for the WHO guideline update in 2020 did not include adding sleep for other age groups.\" and \"It was noted that currently WHO has no global guidelines or recommendations on sleep in adults, and a process and time to create one is needed.\" From the 2020 guidelines (downloaded and read): \"These guidelines do not address sleep as a behaviour.\" / \"...it was deemed beyond the scope of the mandate to include sleep in the updated recommendations.\"",
+    "age_bands": "WHO sleep recommendations exist only for children under 5; none for adolescents or adults.",
+    "year": "Meeting report 2023 (published 2024); guidelines 2020",
+    "opened_and_quoted": true,
+    "status": "VERIFIED",
+    "notes": "CONFLICT TO AVOID: the WHO youth meeting report (8-10 May 2024, IRIS bitstream b5ea2725-e833-4583-bc64-b6eadee6d9bc) contains one informal meeting-note sentence: \"It was noted that WHO current guidelines recommend for adults between 7-9 hours per night.\" This is a discussion note, not a published WHO guideline, and it is contradicted by the two WHO documents above (including the later-dated adult report's explicit 'no global guidelines'). Do NOT attribute 7-9 hours to WHO in the video. I did not open the WHO 2019 under-5 guideline itself; its existence is stated in the WHO meeting report."
+   },
+   {
+    "name_en": "European Sleep Research Society (ESRS)",
+    "name_ar": "الجمعية الأوروبية لأبحاث النوم (ESRS)",
+    "document": "esrs.eu home page (opened) and two ESRS 'Sleep Science Friday' web articles: 'Oversleeping' (20 Aug 2021) and 'Insomnia: The Treatment of Insomnia' (21 Jan 2022).",
+    "url": "https://esrs.eu/news/sleep-science-friday/oversleeping/",
+    "adult_recommendation_exact_wording": "NO ESRS joint statement, guideline or position paper on adult sleep duration found. The only wording is in blog articles that cite AASM/SRS: \"Even though 7 - 9 hours is the recommended amount of sleep for healthy adults (Watson et al, 2015), this may vary for each individual given their health condition, lifestyle, genetic predisposition and myriad other factors.\" (Oversleeping article) and \"Even though 7 - 9 hours of sleep is recommended for healthy adults (Watson et al, 2015), many are not able to achieve this.\" (Insomnia article).",
+    "age_bands": "None stated ('healthy adults').",
+    "year": "2021 and 2022 (web articles)",
+    "opened_and_quoted": true,
+    "status": "VERIFIED",
+    "notes": "These are editorial blog posts by ESRS staff, not an ESRS guideline, and they paraphrase Watson et al. as '7-9 hours', which is NOT what the AASM/SRS statement says ('7 or more'). Cite AASM/SRS directly, not ESRS. The ESRS home page has no duration statement. Absence verified only for the pages opened and one site search; ESRS's insomnia guideline (Riemann et al. 2017) is about treatment, not duration."
+   }
+  ],
+  "world_sleep_society_finding": "No formal World Sleep Society (WSS) guideline or consensus statement on adult sleep duration was found. I opened seven worldsleepsociety.org pages (home, Practice Recommendations, Endorsed Guidelines, Reviews/Viewpoints/Recommendations, Recommendations in Development, Healthier Sleep, Global Sleep Health) and none gives an hours-per-night recommendation; the endorsed guidelines cover insomnia, sleep apnea, RLS, RBD, nightmare disorder and sleepiness. What WSS does publish is public awareness messaging through World Sleep Day: the 2026 toolkit PDF (read in full text) says 'Make at least 7 hours per night your goal [18]' citing a 2020 review (Hale, Troxel, Buysse, Annu Rev Public Health), and an undated press-release quote on worldsleepday.org from WSS President Dr. Clete Kushida says 'The short answer is at least 7 hours in length'. So the editor's wording 'World Sleep organisation's guidelines' is NOT supportable as 'guidelines'; the supportable wording is 'World Sleep Society's World Sleep Day materials say aim for at least 7 hours'. The lead authority for the number should be AASM + SRS (7 or more hours, ages 18-60) and the National Sleep Foundation (7-9 hours for ages 18-64). Not covered in this job: the short-sleeper gene story the editor also requested (no gene claim is made here).",
+  "who_finding": "The World Health Organization has no adult sleep-hours guideline. WHO's own meeting report (Physical activity measurement and surveillance in adults, 27-28 Nov 2023, published 2024) states: 'currently WHO has no global guidelines or recommendations on sleep in adults, and a process and time to create one is needed' and 'WHO sleep recommendations exist only for children aged under 5 years'. The 2020 WHO physical activity and sedentary behaviour guidelines say 'These guidelines do not address sleep as a behaviour'. One WHO youth-meeting report (May 2024) contains an informal note that 'WHO current guidelines recommend for adults between 7-9 hours per night'; this is contradicted by the two documents above and should not be used. Do not attribute any adult sleep-hours number to WHO in the video.",
+  "recommended_wording_for_video": "الأكاديمية الأمريكية لطب النوم وجمعية أبحاث النوم بيقولوا إن الكبار الأصحاء من ١٨ لـ ٦٠ سنة محتاجين ٧ ساعات نوم أو أكتر كل ليلة، والمؤسسة الوطنية للنوم الأمريكية بتحدد ٧ لـ ٩ ساعات للكبار لحد ٦٤ سنة، وجمعية النوم العالمية في مواد يوم النوم العالمي بتحط نفس الهدف: ٧ ساعات على الأقل، وده إرشاد عام للأصحاء مش بديل لرأي دكتورك."
+ },
+ "draft": {
+  "lines": [
+   {
+    "n": 1,
+    "ar": "في ناس نادرة جدًا بتنام أربع لخمس ساعات بس، ومرتاحة!",
+    "en": "There are very rare people who sleep only four to five hours, and feel rested!",
+    "on_screen": "4-5 ساعات نوم ومرتاحة؟ نادر جدًا",
+    "note": "الهوك: فضول هادي مش إثارة. قول «نادرة جدًا» بوضوح، ووقفة صغيرة قبل «ومرتاحة». من غير مبالغة.",
+    "claim_ids": "C5,C6,C7"
+   },
+   {
+    "n": 2,
+    "ar": "طيب، البالغين الأصحاء لحد ستين سنة، محتاجين كام ساعة؟",
+    "en": "So, how many hours do healthy adults, up to age sixty, need?",
+    "on_screen": "البالغين الأصحاء | حتى 60 سنة",
+    "note": "سؤال هادي. «لحد ستين سنة» مسموعة عشان الأرقام اللي بعدها (18-60 عند AASM، و18-64 عند NSF) تفضل في حدودها.",
+    "claim_ids": "C1,C2"
+   },
+   {
+    "n": 3,
+    "ar": "الأكاديمية الأمريكية لطب النوم وجمعية أبحاث النوم: سبع ساعات أو أكتر.",
+    "en": "The American Academy of Sleep Medicine and the Sleep Research Society: seven hours or more.",
+    "on_screen": "AASM + SRS (أمريكا): 7 ساعات أو أكتر",
+    "note": "اسم الهيئتين كاملين وبوضوح، وقفة بعد النقطتين. «سبع ساعات أو أكتر» من غير حد أعلى، زي ما البيان بيقول.",
+    "claim_ids": "C1"
+   },
+   {
+    "n": 4,
+    "ar": "والمؤسسة الوطنية للنوم الأمريكية، والخدمة الصحية البريطانية: من سبع لتسع.",
+    "en": "The American National Sleep Foundation and the British NHS: seven to nine.",
+    "on_screen": "NSF (أمريكا) + NHS (بريطانيا): 7-9",
+    "note": "اقرأ «من سبع لتسع» بنفس الإيقاع. ملاحظة للمونتاج فقط: NSF بتقول 7 لـ 8 من سن 65، وده مش مقري، بس مكتوب في الوصف.",
+    "claim_ids": "C2,C3"
+   },
+   {
+    "n": 5,
+    "ar": "وجمعية النوم العالمية، في يوم النوم العالمي: سبع ساعات على الأقل.",
+    "en": "And World Sleep Society, on World Sleep Day: at least seven hours.",
+    "on_screen": "جمعية النوم العالمية: 7 على الأقل (توعية)",
+    "note": "«في يوم النوم العالمي» لازم تتقال: ده رسالة توعية من الجمعية مش إرشاد رسمي. على الشاشة كلمة «توعية» صغيرة تحت الرقم.",
+    "claim_ids": "C4"
+   },
+   {
+    "n": 6,
+    "ar": "فريق من جامعة كاليفورنيا سان فرانسيسكو، في مجلة كارنت بيولوجي،",
+    "en": "A team from the University of California San Francisco, in the journal Current Biology,",
+    "on_screen": "UCSF | Current Biology 2021",
+    "note": "نبرة مصدر علمي، مش خبر عاجل. «كارنت بيولوجي» بنطق إنجليزي واضح.",
+    "claim_ids": "C5"
+   },
+   {
+    "n": 7,
+    "ar": "لقى عيلتين عندهم تغيير نادر في جين مرتبط بالنوم.",
+    "en": "found two families with a rare change in a sleep-related gene.",
+    "on_screen": "تغيير نادر في جين GRM1",
+    "note": "«تغيير» مش «جين ناقص». الجين موجود عند كل الناس والتغيير بس هو النادر. وقفة صغيرة بعد «عيلتين».",
+    "claim_ids": "C5,C7"
+   },
+   {
+    "n": 8,
+    "ar": "اتنين منهم اتقاس نومهم أسبوعين: بين أربع وخمس ساعات.",
+    "en": "Two of them had their sleep measured for two weeks: between four and five hours.",
+    "on_screen": "4.6 و 4.1 ساعة | شخصين بس",
+    "note": "على الشاشة الأرقام زي ما في الورقة (4.6 و4.1، على 16 يوم: ساعة معصم + ليلتين في معمل نوم). اللفظ «اتنين» مسموع بوضوح عشان العدد الصغير.",
+    "claim_ids": "C6"
+   },
+   {
+    "n": 9,
+    "ar": "ودراسة على حوالي مية واتنين وتسعين ألف شخص",
+    "en": "And a study of about one hundred ninety-two thousand people",
+    "on_screen": "191,929 شخص | PLoS Genetics 2022",
+    "note": "الرقم بالحروف المصرية: مية واتنين وتسعين ألف. كمّل الجملة من غير نفس جديد.",
+    "claim_ids": "C8"
+   },
+   {
+    "n": 10,
+    "ar": "لقت إن تغييرات زي دي، عند الناس العاديين، غالبًا مش بتدّي نوم قصير.",
+    "en": "found that changes like these, in ordinary people, often do not give short sleep.",
+    "on_screen": "غالبًا مش بتدّي نوم قصير",
+    "note": "«غالبًا» مسموعة. دي جملة أمانة علمية: الأثر في العيل المختارة مش بالضرورة يتكرر عند الكل.",
+    "claim_ids": "C8"
+   },
+   {
+    "n": 11,
+    "ar": "وفي تجربة معملية على أصحاء: نوم أربع أو ست ساعات لأسبوعين",
+    "en": "And in a lab experiment on healthy adults: sleeping four or six hours for two weeks",
+    "on_screen": "تجربة معملية | 4 أو 6 ساعات | 14 يوم",
+    "note": "«تجربة معملية» و«أصحاء» لازم يتقالوا. ده مش وصف لحياتك العادية.",
+    "claim_ids": "C9"
+   },
+   {
+    "n": 12,
+    "ar": "خلّى الأداء الذهني يقل يوم بعد يوم، وإحساسهم بالنعاس ما اتغيرش كتير.",
+    "en": "made mental performance fall day after day, while their feeling of sleepiness barely changed.",
+    "on_screen": "الأداء قل، والإحساس بالنعاس تقريبًا ثابت",
+    "note": "قول «إحساسهم بالنعاس» كاملة (مش النعاس نفسه). نبرة هادية مش تحذير.",
+    "claim_ids": "C9"
+   },
+   {
+    "n": 13,
+    "ar": "فإحساسك إنك تمام على خمس ساعات، مش دليل إنك منهم.",
+    "en": "So feeling fine on five hours is not proof that you are one of them.",
+    "on_screen": "الإحساس إنك تمام مش دليل",
+    "note": "الجملة دي استنتاج تحريري من C8+C9 (مش جملة من ورقة). وافق عليها د. أحمد قبل التسجيل. نبرة ودودة، من غير إشارة بالإصبع.",
+    "claim_ids": "C10"
+   },
+   {
+    "n": 14,
+    "ar": "أرقام عامة، مش تشخيص.",
+    "en": "General numbers, not a diagnosis.",
+    "on_screen": "أرقام عامة، مش تشخيص",
+    "note": "قصيرة وهادية. الفوتر الثابت: معلومات عامة للتثقيف، مش بديل لدكتورك.",
+    "claim_ids": ""
+   },
+   {
+    "n": 15,
+    "ar": "اسأل دكتورك: كام ساعة نوم تكفيني؟",
+    "en": "Ask your doctor: how many hours of sleep are enough for me?",
+    "on_screen": "اسأل دكتورك: كام ساعة نوم تكفيني؟",
+    "note": "الـ CTA: بطيء وواضح. في آخر 4 ثواني: شريط الاعتماد «د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)» وعلامة الذكاء الاصطناعي ثابتة طول الفيديو.",
+    "claim_ids": ""
+   }
+  ],
+  "word_count": 141,
+  "estimated_seconds": 55,
+  "claims": [
+   {
+    "id": "C1",
+    "claim": "American Academy of Sleep Medicine + Sleep Research Society joint consensus statement (2015): 'Adults should sleep 7 or more hours per night on a regular basis to promote optimal health.' Scope: adults aged 18 to 60 years. No upper limit set. Same document: sleeping more than 9 hours may be appropriate for some people; 'Individual variability in sleep need is influenced by genetic, behavioral, medical, and environmental factors.'",
+    "source": "Watson NF et al. Sleep 2015;38(6):843-4 and J Clin Sleep Med 2015;11(6):591-2. AASM PDF downloaded and its text read in this job; According to PubMed, PMID 26039963 (DOI https://doi.org/10.5665/sleep.4716) and PMID 25979105 (DOI https://doi.org/10.5664/jcsm.4758) both exist with these titles.",
+    "url": "https://www.aasm.org/resources/pdf/adultsleepdurationconsensus.pdf",
+    "status": "VERIFIED. Wording and the '18 to 60' scope read from the PDF text in this job. Note: it is '7 or more', not '7 to 9'; the spoken line 3 says 'سبع ساعات أو أكتر'."
+   },
+   {
+    "id": "C2",
+    "claim": "National Sleep Foundation (US): young adults 18-25 y: 7-9 h; adults 26-64 y: 7-9 h; older adults 65+ y: 7-8 h. Spoken line 4 says 7 to 9 inside the 'up to age sixty' frame set by line 2; the 65+ band (7-8) is not spoken and goes in the description.",
+    "source": "NSF own page, opened in this job (page dated June 10, 2026). According to PubMed, Hirshkowitz M et al., Sleep Health 2015;1(1):40-43, PMID 29073412, DOI https://doi.org/10.1016/j.sleh.2014.12.010: abstract says '7 to 9 hours for young adults and adults, and 7 to 8 hours of sleep for older adults'.",
+    "url": "https://www.thensf.org/sleep-duration-recommendations/",
+    "status": "VERIFIED. NSF page and PubMed abstract both opened in this job. Cite thensf.org, not sleepfoundation.org (different organisation, per the research input)."
+   },
+   {
+    "id": "C3",
+    "claim": "UK National Health Service (NHS), Every Mind Matters 'Sleep problems' page: 'Most healthy adults need around 7 to 9 hours of sleep a night, although the exact amount can be different for each person.'",
+    "source": "NHS Every Mind Matters, 'Sleep problems', opened in this job (also the NHS Insomnia page states adults need 7 to 9 hours under 'How much sleep you need').",
+    "url": "https://www.nhs.uk/every-mind-matters/mental-health-issues/sleep/",
+    "status": "VERIFIED (page opened, sentence quoted). Caveat: it is a public-information page of the UK health service, not a guideline panel statement; the spoken line says 'الخدمة الصحية البريطانية' and never 'guideline'. Page text can change: re-open on posting day."
+   },
+   {
+    "id": "C4",
+    "claim": "World Sleep Society, through World Sleep Day materials: President Dr. Clete Kushida: 'The short answer is at least 7 hours in length'; 2026 toolkit: 'Make at least 7 hours per night your goal'. This is awareness messaging, NOT a formal World Sleep Society guideline (no adult sleep-duration guideline was found on its guideline pages by the research step).",
+    "source": "worldsleepday.org 'Ask the Sleep Experts' FAQ page (opened in this job) and the World Sleep Day 2026 Toolkit PDF (downloaded in this job; line 'How much sleep do you get per night? Make at least 7 hours per night your goal [18].').",
+    "url": "https://worldsleepday.org/ask-the-sleep-experts",
+    "status": "VERIFIED as World Sleep Day messaging only. The 'no formal guideline' part comes from the research step (seven WSS pages), not re-opened here."
+   },
+   {
+    "id": "C5",
+    "claim": "Two independent natural-short-sleep families carry two different mutations in the same gene (metabotropic glutamate receptor 1, GRM1). Natural short sleepers sleep significantly shorter than average 'without a desire for more sleep and without any obvious negative health consequences' (authors' description). In cell tests both mutations showed loss of function (so 'a weaker receptor', not a missing gene). Team: University of California San Francisco; journal Current Biology 2021 (online 2020).",
+    "source": "According to PubMed, Shi G et al., Curr Biol 2021;31(1):13-24.e4, PMID 33065013, DOI https://doi.org/10.1016/j.cub.2020.09.071 (abstract and authors' UCSF affiliations opened in this job).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33065013/",
+    "status": "VERIFIED (abstract opened in this job). 'Feels rested' in line 1 reflects the authors' description, not a controlled outcome study."
+   },
+   {
+    "id": "C6",
+    "claim": "Two family members (101381 and 101385) had 2 weeks of wrist actigraphy plus 2 nights in a sleep lab: 'an average of 4.6 h (101381) and 4.1 h (101385) over those 16 days'; 'The two FNSS individuals studied did not fall asleep in any nap.' Only two people were measured; family-wide hours are in a supplement table not opened.",
+    "source": "Shi G et al., Curr Biol 2021, full text PMC12352508, opened in this job (sentences quoted via page fetch; part of the text beyond 100,000 characters was not read).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12352508/",
+    "status": "VERIFIED for the 4.6 h / 4.1 h / 16 days and nap sentences. Spoken line 8 says 'between four and five hours' (both values fall in it) and 'two of them'. The nap fact is not spoken."
+   },
+   {
+    "id": "C7",
+    "claim": "The GRM1 variants are rare: 'both of the mutations are relatively rare with incidence rates of 2.52 x 10^-5 (R889W) and 1.59 x 10^-4 (S458A)' (population database figures quoted in the paper). The word 'جدًا' in the hook is editorial, supported by the 2.52 x 10^-5 figure.",
+    "source": "Shi G et al., Curr Biol 2021, PMC12352508. Only the first figure (2.52 x 10^-5) was re-read in this job; the second figure comes from the research input.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12352508/",
+    "status": "VERIFIED for 'relatively rare' and 2.52 x 10^-5. NEEDS_CHECK for the 1.59 x 10^-4 figure (research input only, not re-opened). No rarity number is spoken."
+   },
+   {
+    "id": "C8",
+    "claim": "Population check: 191,929 people (UK Biobank, FINRISK, Health 2000-2001, MESA). 'Our results indicate that previously reported variants for Mendelian sleep and circadian conditions are often not highly penetrant when ascertained incidentally from the general population.' No association between the analysed variants and extreme sleep or circadian phenotypes (the gene list includes GRM1, ADRB1, DEC2/BHLHE41, NPSR1).",
+    "source": "According to PubMed, Weedon MN et al., PLoS Genet 2022;18(9):e1010356, PMID 36137075, DOI https://doi.org/10.1371/journal.pgen.1010356 (abstract opened in this job).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36137075/",
+    "status": "VERIFIED (abstract). Spoken as 'تغييرات زي دي ... غالبًا مش بتدّي نوم قصير' because the paper covers a set of reported variants, not GRM1 alone."
+   },
+   {
+    "id": "C9",
+    "claim": "Lab experiment, healthy adults aged 21-38 (n=48 across both experiments): restricting sleep to 4 h or 6 h per night for 14 days caused 'significant cumulative, dose-dependent deficits in cognitive performance on all tasks'; 'Subjective sleepiness ratings showed an acute response to sleep restriction but only small further increases on subsequent days, and did not significantly differentiate the 6 h and 4 h conditions'; the authors say subjects were 'largely unaware of these increasing cognitive deficits'.",
+    "source": "According to PubMed, Van Dongen HPA et al., Sleep 2003;26(2):117-126, PMID 12683469, DOI https://doi.org/10.1093/sleep/26.2.117 (abstract opened in this job). PubMed notes a published correction (Sleep 2004;27(4):600) whose content was not opened.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12683469/",
+    "status": "VERIFIED (abstract). Spoken wording says 'barely changed', not 'unchanged', because the abstract says 'only small further increases'. Lab study in healthy young adults, not real-world sleepers."
+   },
+   {
+    "id": "C10",
+    "claim": "Line 13 (feeling fine on five hours is not proof you are one of the rare short sleepers) is an editorial inference from C7+C8 (the variant is rare, found by chance it is often not highly penetrant) and C9 (people under chronic restriction were largely unaware of their deficits). No paper states it, and no paper gives a proportion, so the line avoids the word 'most'.",
+    "source": "Editorial synthesis of C7, C8, C9.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12683469/",
+    "status": "NEEDS_CHECK (editorial inference; needs Dr. Awad's approval). Contains no new number besides the viewer's own 'five hours'."
+   },
+   {
+    "id": "C11",
+    "claim": "NOT USED in speech: WHO has no adult sleep-hours guideline (WHO adult meeting report 2023: 'currently WHO has no global guidelines or recommendations on sleep in adults'); never attribute 7-9 hours to WHO.",
+    "source": "Research input (WHO IRIS documents), not re-opened in this job.",
+    "url": "https://iris.who.int/server/api/core/bitstreams/03f33b6a-0bae-4140-8087-499b8c3ffaf9/content",
+    "status": "NEEDS_CHECK (not re-opened in this job); guard only, nothing spoken depends on it."
+   },
+   {
+    "id": "C12",
+    "claim": "NOT USED in speech: the first DEC2 family carriers slept about 6 h (6.25 h vs 8.06 h in non-carrier relatives, two carriers), not 4-5 h, so DEC2 is not used for the '4 to 5 hours' hook.",
+    "source": "Research input; According to PubMed, He Y et al., Science 2009;325:866-70, PMID 19679812, DOI https://doi.org/10.1126/science.1174443 (hours come from the full text; only the abstract metadata is in the research record for this job).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19679812/",
+    "status": "NEEDS_CHECK (not re-opened in this job); guard only."
+   },
+   {
+    "id": "C13",
+    "claim": "European Sleep Research Society and European Society of Cardiology: no statement or guideline on adult sleep duration found. The research step found only ESRS blog posts that cite AASM/SRS (and misquote it as '7-9'); my web searches found no ESRS position statement and no ESC guideline with a sleep-hours figure.",
+    "source": "Research input plus web searches in this job (no ESRS/ESC source opened that states an hours figure).",
+    "url": "https://esrs.eu/news/sleep-science-friday/oversleeping/",
+    "status": "NEEDS_CHECK. Absence is not proven; verified only for the searches run. The UK NHS (C3) is used as the European medical body, as the owner's rule allows."
+   }
+  ],
+  "captions": {
+   "yt_title": "كام ساعة نوم للبالغين؟ وناس نادرة بتنام 4-5 ساعات",
+   "yt_description": "كام ساعة نوم محتاجها البالغين الأصحاء؟ وإيه حكاية الناس النادرة اللي بتنام 4 لـ 5 ساعات؟\n\nالأرقام حسب كل جهة (مش كلها نفس الرقم بالظبط):\n- الأكاديمية الأمريكية لطب النوم وجمعية أبحاث النوم (بيان مشترك 2015، للبالغين من 18 لـ 60): 7 ساعات أو أكتر بانتظام.\n- المؤسسة الوطنية للنوم الأمريكية (NSF): 7 لـ 9 ساعات من 18 لـ 64 سنة، و7 لـ 8 ساعات من 65 سنة وأكتر.\n- الخدمة الصحية الوطنية البريطانية (NHS): معظم البالغين الأصحاء حوالي 7 لـ 9 ساعات، والرقم بيختلف من شخص لشخص.\n- جمعية النوم العالمية (World Sleep Society)، في مواد يوم النوم العالمي: 7 ساعات على الأقل. دي رسالة توعية، مش إرشاد رسمي.\n\nالناس النادرة: فريق من جامعة كاليفورنيا سان فرانسيسكو (UCSF) نشر في مجلة Current Biology سنة 2021 إنه لقى عيلتين من الناس اللي بتنام قليل بشكل طبيعي، عندهم تغيير نادر في جين GRM1 (ده مش جين ناقص، ده تغيير صغير في جين موجود عند كل الناس). اتنين منهم اتقاس نومهم 16 يوم (جهاز في المعصم + ليلتين في معمل نوم): 4.6 و4.1 ساعة في الليلة. العدد اتنين بس. ودراسة على 191,929 شخص (PLoS Genetics، 2022) لقت إن تغييرات زي دي، عند الناس العاديين، غالبًا مش بتدّي نوم قصير.\n\nوفي تجربة معملية على بالغين أصحاء (Sleep، 2003): النوم 4 أو 6 ساعات لمدة 14 يوم قلّل الأداء الذهني يوم بعد يوم، وإحساسهم بالنعاس ما اتغيرش كتير بعد الأيام الأولى. يعني الإحساس إنك تمام مش دليل إنك واخد كفاية.\n\nأرقام عامة، مش تشخيص. ولو نومك مشكلة مستمرة، أو عندك أرق، أو قلقان إنه قليل أو كتير، اسأل دكتورك: كام ساعة نوم تكفيني؟\n\nSummary: Adult sleep numbers differ by organisation. The American Academy of Sleep Medicine and Sleep Research Society joint statement (2015, adults 18 to 60) says 7 or more hours a night on a regular basis. The American National Sleep Foundation says 7 to 9 hours for ages 18 to 64 and 7 to 8 hours for 65 and older. The UK NHS says most healthy adults need around 7 to 9 hours. World Sleep Society's World Sleep Day materials say at least 7 hours (awareness messaging, not a formal guideline). A very small number of people sleep naturally about 4 to 5 hours: a UCSF team (Current Biology, 2021) found two families with a rare change in the GRM1 gene; two relatives measured over 16 days averaged 4.6 and 4.1 hours. A study of 191,929 people (PLoS Genetics, 2022) found such reported variants are often not highly penetrant in the general population. In a lab experiment on healthy adults (Sleep, 2003), 4 or 6 hours of sleep for 14 days made mental performance worse day after day while self-rated sleepiness barely changed. General numbers, not a diagnosis: ask your own doctor how many hours are enough for you.\n\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI): نسخة رقمية من د. أحمد عوض.\nThe presenter and voice in this video are AI-generated (a digital likeness of Dr. Ahmed Awad).\n\nالمصادر (According to PubMed, with DOI links where a paper is cited):\n- الأكاديمية الأمريكية لطب النوم وجمعية أبحاث النوم، بيان مشترك 2015: https://www.aasm.org/resources/pdf/adultsleepdurationconsensus.pdf | PubMed: https://doi.org/10.5665/sleep.4716 و https://doi.org/10.5664/jcsm.4758\n- المؤسسة الوطنية للنوم الأمريكية (NSF): https://www.thensf.org/sleep-duration-recommendations/ | PubMed: https://doi.org/10.1016/j.sleh.2014.12.010\n- الخدمة الصحية الوطنية البريطانية (NHS): https://www.nhs.uk/every-mind-matters/mental-health-issues/sleep/\n- جمعية النوم العالمية، يوم النوم العالمي: https://worldsleepday.org/ask-the-sleep-experts | https://worldsleepday.org/wp-content/uploads/2026/02/WSD-2026_Toolkit.pdf\n- GRM1 (Shi وآخرون، Current Biology 2021): https://doi.org/10.1016/j.cub.2020.09.071\n- دراسة 191,929 شخص (Weedon وآخرون، PLoS Genetics 2022): https://doi.org/10.1371/journal.pgen.1010356\n- التجربة المعملية (Van Dongen وآخرون، Sleep 2003): https://doi.org/10.1093/sleep/26.2.117\n\nالمعلومات دي عامة للتوعية، ومش بديل عن الكشف أو الاستشارة الطبية.\nد. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP).\n#النوم #صحة_النوم #sleep #Shorts",
+   "instagram": "كام ساعة نوم للبالغين الأصحاء؟\nالأكاديمية الأمريكية لطب النوم وجمعية أبحاث النوم: 7 ساعات أو أكتر (18 لـ 60). المؤسسة الوطنية للنوم الأمريكية والخدمة الصحية البريطانية NHS: 7 لـ 9. جمعية النوم العالمية، في مواد يوم النوم العالمي: 7 على الأقل.\nوفي ناس نادرة جدًا بتنام 4 لـ 5 ساعات: فريق UCSF لقى عيلتين عندهم تغيير نادر في جين GRM1، واتنين بس اتقاس نومهم (4.6 و4.1 ساعة). ودراسة على 191,929 شخص لقت إن تغييرات زي دي غالبًا مش بتدّي نوم قصير عند الناس العاديين. وفي تجربة معملية، نوم 4 أو 6 ساعات قلّل الأداء الذهني والنعاس ما اتغيرش كتير، فالإحساس إنك تمام مش دليل.\nأرقام عامة، مش تشخيص. اسأل دكتورك: كام ساعة نوم تكفيني؟\nالمصادر في اللينك في البايو أو التعليق المثبّت.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI): نسخة رقمية من د. أحمد عوض.\nد. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)\n#النوم #صحة_النوم #طب_الأسرة #sleephealth #Shorts",
+   "tiktok": "كام ساعة نوم للبالغين؟ الأكاديمية الأمريكية لطب النوم وجمعية أبحاث النوم: 7 أو أكتر. المؤسسة الوطنية للنوم الأمريكية وNHS البريطانية: 7 لـ 9. وفي ناس نادرة جدًا بتنام 4 لـ 5 ساعات بسبب تغيير نادر في جين، بس إحساسك إنك تمام مش دليل إنك منهم. أرقام عامة، مش تشخيص. اسأل دكتورك: كام ساعة نوم تكفيني؟ (المقدّم والصوت مولّدين بالذكاء الاصطناعي، نسخة رقمية من د. أحمد عوض) #النوم #صحة_النوم #sleephealth #طبيب_أسرة",
+   "facebook": "كام ساعة نوم محتاجها البالغين الأصحاء؟\nالأكاديمية الأمريكية لطب النوم وجمعية أبحاث النوم (بيان مشترك 2015، للبالغين 18 لـ 60): 7 ساعات أو أكتر. المؤسسة الوطنية للنوم الأمريكية (NSF): 7 لـ 9 ساعات من 18 لـ 64 و7 لـ 8 من 65. الخدمة الصحية الوطنية البريطانية (NHS): معظم الأصحاء حوالي 7 لـ 9. وجمعية النوم العالمية، في مواد يوم النوم العالمي: 7 ساعات على الأقل (توعية، مش إرشاد رسمي).\nوفي ناس نادرة جدًا بتنام 4 لـ 5 ساعات: فريق من جامعة كاليفورنيا سان فرانسيسكو (Current Biology، 2021) لقى عيلتين عندهم تغيير نادر في جين GRM1، واتنين منهم اتقاس نومهم: 4.6 و4.1 ساعة. ودراسة على 191,929 شخص (PLoS Genetics، 2022) لقت إن تغييرات زي دي غالبًا مش بتدّي نوم قصير عند الناس العاديين. وفي تجربة معملية على أصحاء (Sleep، 2003)، نوم 4 أو 6 ساعات لأسبوعين قلّل الأداء الذهني يوم بعد يوم والنعاس ما اتغيرش كتير.\nأرقام عامة، مش تشخيص. ولو نومك مشكلة مستمرة أو قلقان إنه قليل أو كتير، اسأل دكتورك: كام ساعة نوم تكفيني؟\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI): نسخة رقمية من د. أحمد عوض.\nد. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)\n#النوم #صحة_النوم #صحتك",
+   "pinned_comment": "المصادر (According to PubMed، مع روابط DOI للأبحاث):\n- الأكاديمية الأمريكية لطب النوم وجمعية أبحاث النوم، بيان مشترك 2015 (18 لـ 60: 7 ساعات أو أكتر): https://www.aasm.org/resources/pdf/adultsleepdurationconsensus.pdf\n- المؤسسة الوطنية للنوم الأمريكية (NSF): https://www.thensf.org/sleep-duration-recommendations/\n- الخدمة الصحية الوطنية البريطانية (NHS): https://www.nhs.uk/every-mind-matters/mental-health-issues/sleep/\n- جمعية النوم العالمية، يوم النوم العالمي (توعية): https://worldsleepday.org/ask-the-sleep-experts\n- GRM1، Current Biology 2021: https://doi.org/10.1016/j.cub.2020.09.071\n- دراسة 191,929 شخص، PLoS Genetics 2022: https://doi.org/10.1371/journal.pgen.1010356\n- تجربة 4 أو 6 ساعات، Sleep 2003: https://doi.org/10.1093/sleep/26.2.117\nأرقام عامة، مش تشخيص، ومش بديل عن الكشف الطبي. اسأل دكتورك: كام ساعة نوم تكفيني؟"
+  },
+  "open_questions_for_the_owner": [
+   "World Sleep Society: I found no formal World Sleep Society guideline on adult sleep hours (research step, seven WSS pages), only World Sleep Day awareness material. Line 5 says 'جمعية النوم العالمية، في يوم النوم العالمي: سبع ساعات على الأقل' (the President's FAQ quote and the 2026 toolkit line were both opened in this job). It is worded as messaging, never as a guideline. OK to keep it that way, or drop the line to save about 4 seconds? (WHO also has no adult sleep guideline per the research input, so WHO is not named.)",
+   "European body: I looked for a European sleep or cardiology body that verifiably gives an adult sleep-hours figure. The European Sleep Research Society has no position statement I could find (its blog posts only cite the American statement), and I found no European Society of Cardiology guideline with a sleep-hours number (web search only, absence not proven). I did not open any NICE page. I used the UK NHS (opened and quoted, 7 to 9 for most healthy adults), as your rule listed it, but it is a public-information page, not a guideline panel, and the UK is not in the EU. Is the NHS acceptable as the European body, or do you want a specific ESRS/ESC document found first?",
+   "Canadian body: the new script names no Canadian body at all, so the 'Canadian + American + European on the same point' rule is not triggered. The earlier pack's Canadian 24-hour movement guidelines (CSEP, 2020; 7 to 9 hours for 18-64, 7 to 8 for 65+, verified in the earlier batch) are removed to fit the 58 seconds. If you want CSEP back as a named body ('الجمعية الكندية لفسيولوجيا التمرين'), it costs about 5 to 6 seconds and must sit beside the American and the British bodies, never as 'الإرشادات الكندية'. Do you want it back?",
+   "I dropped the earlier lines about regularly sleeping under 7 hours being linked to weight gain, diabetes, high blood pressure and heart disease (supported by the AASM/SRS statement) to make room for the gene story and stay under 58 seconds, and to avoid a fear-leaning list. Re-adding it costs about 6 seconds. Keep it out or put it back?",
+   "Gene story choice: I used GRM1 (Shi et al., Current Biology 2021) because it is the only paper with objectively measured 4 to 5 hour values (4.6 and 4.1 hours, two relatives, 16 days of wrist monitor plus two lab nights). DEC2 carriers slept about 6 hours (6.25 vs 8.06), so DEC2 would be wrong for '4 to 5'. NPSR1 (5.5 and 4.3 hours) is self-reported. The number of GRM1 carriers in each family is in a supplement table I could not open, so the script says 'two of them were measured' and nothing about how many carry it. The second GRM1 rarity figure (1.59 x 10^-4) comes from the research input and was not re-opened.",
+   "Wording changes you asked for: 'تغيير في جين' (not 'جين ناقص'), and I replaced 'survive on 4 or 5 hours' with 'ومرتاحة' because the authors describe these people as wanting no more sleep and having no obvious negative health consequences (their own description, not a controlled outcome study). The word 'جدًا' for rarity is my editorial choice, based on the 2.52 x 10^-5 figure.",
+   "Line 13 ('your feeling fine on five hours is not proof you are one of them') is an editorial inference from the rarity data, the 191,929-person study and the 2003 lab experiment. No paper says 'most people who think they cope on 5 hours are not immune', and no paper gives a proportion, so I avoided the word 'most'. The 2003 lab study is in healthy 21 to 38 year olds and PubMed lists a correction (Sleep 2004;27(4):600) I could not open. Please approve this line before recording.",
+   "Existing files still contain the old Canadian wording (read-only job, nothing edited): lines_S08.json, the S08 entry in shorts-batch-1.json (hook graphic source tag 'Canadian 24-Hour Movement Guidelines (CSEP, 2020)', beats, claims) and the S08 pack in publish/index.html (title, description, sources, and the yt_tag 'الإرشادات الكندية'). All of these need replacing with this version, and the 'ready' flag on the S08 pack should be reset until you approve.",
+   "Timing: about 141 spoken words, estimated 55 seconds at 2.6 words per second (about 58 with pauses, so it sits at the top of the range). Please run a TTS timing check before recording. The previous S08 pack scored poorly on the Egyptian-dialect classifier; I wrote everything in colloquial forms, but it still needs the dialect review pass.",
+   "NHS and World Sleep Day pages were read through a page-fetch summariser that returned the exact quoted sentences; the AASM PDF, the toolkit PDF and the papers' PubMed records were read directly. Please open the NHS, NSF and World Sleep Day pages once on posting day, since their text can change, and keep the AI-label switch on each platform."
+  ]
+ },
+ "verify": {
+  "verdicts": [
+   {
+    "line_or_claim": "Line 1 (hook)",
+    "verdict": "FIX",
+    "problem": "Three issues. (1) 'ومرتاحة' is spoken as a fact, but the paper only describes natural short sleepers in general as sleeping shorter 'without a desire for more sleep and without any obvious negative health consequences' (According to PubMed, Shi et al., Curr Biol 2021, https://doi.org/10.1016/j.cub.2020.09.071). The GRM1 full text I read says the carriers had a 'normal lifestyle' and does not say they 'feel rested'. (2) The '!' contradicts the calm-curiosity note and can sound aspirational, which cuts against 'not a recommendation to sleep less'. (3) 'جدًا' is editorial; the authors say 'relatively rare'. It is defensible for the R889W figure but the hook should still carry an attribution to the people. on_screen 'ومرتاحة؟' needs the same hedge.",
+    "fix": "في ناس نادرة قوي بتنام أربع لخمس ساعات، وبتقول إنها مش محتاجة أكتر. on_screen: '4-5 ساعات نوم؟ نادر جدًا (حالات في عيلات قليلة)'. Use 'قوي', which is more Cairene than 'جدًا'."
+   },
+   {
+    "line_or_claim": "Line 2",
+    "verdict": "OK",
+    "problem": "'ستين' is the right Egyptian form and the age frame matches the AASM/SRS scope ('adults aged 18 to 60 years', read in the PDF text). 'البالغين' is slightly formal but doctors say it in Egyptian clinic talk, so it is not a blocker.",
+    "fix": "None required. Optional: add 'نوم' after 'ساعة' for clarity. Keep 'طيب' (a good Cairene opener)."
+   },
+   {
+    "line_or_claim": "Line 3 (AASM + SRS)",
+    "verdict": "OK",
+    "problem": "Verified from the AASM PDF text I extracted in this job: 'Adults should sleep 7 or more hours per night on a regular basis', 'adults aged 18 to 60 years'. 'سبع ساعات أو أكتر' with no upper limit is correct. 'On a regular basis' is dropped from speech, which is acceptable. 11 words with a colon pause is fine for one breath.",
+    "fix": "Put 'بانتظام' and 'بيان مشترك 2015' on screen."
+   },
+   {
+    "line_or_claim": "Line 4 (NSF + NHS)",
+    "verdict": "FIX",
+    "problem": "(1) 'من سبع لتسع' with no noun sounds clipped; a Cairene says 'من سبعة لتسعة' when the noun is dropped. (2) NHS says 'around 7 to 9 hours ... the exact amount can be different for each person'; NSF gives a firm 7-9 for 18-64. One shared bare range drops the NHS 'around'. NSF verified from thensf.org (page dated June 10, 2026: 18-25 and 26-64 both 7-9; 65+ 7-8) and According to PubMed (Hirshkowitz et al., Sleep Health 2015, https://doi.org/10.1016/j.sleh.2014.12.010: '7 to 9 hours for young adults and adults'). NHS verified: the Every Mind Matters page, published by the NHS, quotes 'Most healthy adults need around 7 to 9 hours of sleep a night', but it shows no review date and is a public-information page, not a guideline panel.",
+    "fix": "والمؤسسة الوطنية للنوم الأمريكية، والخدمة الصحية البريطانية: حوالي سبعة لتسعة. Keep thensf.org (not sleepfoundation.org). Re-open the NHS page on posting day."
+   },
+   {
+    "line_or_claim": "Line 5 (World Sleep Society)",
+    "verdict": "FIX",
+    "problem": "The content is verified only as awareness messaging. The worldsleepday.org FAQ attributes 'The short answer is at least 7 hours in length, but a truly restorative sleep depends on duration...' to Dr. Clete Kushida, WSS President, as a press-release quote. The 2026 toolkit PDF text says 'Make at least 7 hours per night your goal [18]', and [18] is Hale, Troxel, Buysse (a public-health review), not a WSS guideline. (1) 'في يوم النوم العالمي' can be heard as 'on the date of World Sleep Day', not 'in its campaign materials'. (2) The same FAQ page also carries unattributed answers saying the average adult sleeps 'about 7 to 8 hours' and that '6.68-10 hours' is optimum. The pinned comment links only that page, so a viewer who clicks it sees different numbers. (3) This line is not an independent third voice: the research step reports that Kushida also sat on the AASM/SRS panel (not re-verified here). (4) No formal WSS guideline on adult duration was found (research step, not re-opened).",
+    "fix": "وجمعية النوم العالمية، في حملة يوم النوم العالمي: سبع ساعات على الأقل. Keep the on-screen 'توعية'. In the pinned comment link the toolkit PDF (https://worldsleepday.org/wp-content/uploads/2026/02/WSD-2026_Toolkit.pdf) and describe the FAQ as a press-release quote. This is the first line to move to caption/on-screen if the TTS timing is over 58 s."
+   },
+   {
+    "line_or_claim": "Line 6 (UCSF, Current Biology)",
+    "verdict": "OK",
+    "problem": "According to PubMed (Shi et al., Curr Biol 2021;31(1):13-24.e4, https://doi.org/10.1016/j.cub.2020.09.071) the affiliations are UCSF Neurology / Institute for Human Genetics, with Fu and Ptáček as corresponding authors. Published online Oct 2020 and in the print issue Jan 2021, so '2021' on screen is fine.",
+    "fix": "None."
+   },
+   {
+    "line_or_claim": "Line 7 (two families, rare change)",
+    "verdict": "FIX",
+    "problem": "The abstract says 'two different mutations in the same gene ... from two independent natural short sleep families' (R889W in K50230, S458A in K07331). 'عيلتين عندهم تغيير نادر' sounds like one shared change. 'Rare variant, not a missing gene' is otherwise respected; in vitro both showed loss of function, i.e. a weaker receptor.",
+    "fix": "لقى عيلتين، كل واحدة عندها تغيير نادر مختلف في نفس الجين. on_screen: 'تغييران مختلفان نادران في جين GRM1'. 'مرتبط بالنوم' can go because line 1 sets the context."
+   },
+   {
+    "line_or_claim": "Line 8 (two people measured)",
+    "verdict": "FIX",
+    "problem": "'اتنين منهم' follows 'عيلتين', so it is heard as two of the families, or two people out of both families. The GRM1 full text (PMC12352508, characters 0-100,000 of 127,386 read) says two FNSS individuals from kindred 50230 (one family) were studied, with 'an average of 4.6 h (101381) and 4.1 h (101385) over those 16 days' (2 weeks of actigraphy plus 2 sleep-lab nights). 'بين أربع وخمس ساعات' is correct. 'أسبوعين' is acceptable shorthand for 16 days.",
+    "fix": "واتنين بس من عيلة واحدة اتقاس نومهم: بين أربع وخمس ساعات. The duration moves to on-screen ('16 يوم: ساعة معصم + ليلتين في معمل نوم | 4.6 و 4.1')."
+   },
+   {
+    "line_or_claim": "Line 9 (191,929 people)",
+    "verdict": "OK",
+    "problem": "According to PubMed (Weedon et al., PLoS Genet 2022, https://doi.org/10.1371/journal.pgen.1010356): 191,929 individuals from UK Biobank, FINRISK, Health 2000-2001 and MESA. 'حوالي مية واتنين وتسعين ألف' is the correct Egyptian reading of about 192,000.",
+    "fix": "None."
+   },
+   {
+    "line_or_claim": "Line 10 (changes like these, often not highly penetrant)",
+    "verdict": "OK",
+    "problem": "The abstract lists GRM1 among the short-sleep genes and says carriers were found for 10 of 12 variants in 8 of 10 genes (no NPSR1 or PER2 carriers), so GRM1 is among the genes with carriers. It says 'We found no association between variants analyzed and extreme sleep or circadian phenotypes' and concludes 'often not highly penetrant when ascertained incidentally from the general population'. 'تغييرات زي دي ... غالبًا مش بتدّي' is faithful. The abstract does not say which GRM1 variants were tested, so do not upgrade 'زي دي' to 'نفس التغييرين' and do not say 'never'.",
+    "fix": "None."
+   },
+   {
+    "line_or_claim": "Line 11 (lab experiment)",
+    "verdict": "OK",
+    "problem": "According to PubMed (Van Dongen et al., Sleep 2003;26(2):117-26, https://doi.org/10.1093/sleep/26.2.117): n=48 healthy adults aged 21-38 across both experiments; 'Nocturnal sleep periods were restricted to 8 h, 6 h or 4 h per day for 14 days' (time in bed). 'نوم أربع أو ست ساعات' matches the authors' own phrase 'restriction of sleep periods to 4 h or 6 h'. PubMed lists a correction (Sleep 2004;27(4):600) whose content I did not open, so numbers are verified at abstract level only.",
+    "fix": "None. On screen: 'فترة النوم 4 أو 6 ساعات | 14 يوم'."
+   },
+   {
+    "line_or_claim": "Line 12 (performance fell, sleepiness 'barely changed')",
+    "verdict": "FIX",
+    "problem": "The abstract says 'Subjective sleepiness ratings showed an acute response to sleep restriction but only small further increases on subsequent days'. 'ما اتغيرش كتير' on its own sounds like sleepiness never rose, which is wrong: it rose at first and then plateaued. The qualifier 'بعد الأيام الأولى' appears in the YouTube description but not in the spoken line.",
+    "fix": "خلّى الأداء الذهني يقل يوم بعد يوم، وإحساسهم بالنعاس ثبت تقريبًا بعد أول كام يوم."
+   },
+   {
+    "line_or_claim": "Line 13 (feeling fine on five hours is not proof you are one of them)",
+    "verdict": "FIX",
+    "problem": "(a) It rests on C10, marked NEEDS_CHECK and an editorial inference; the binding rule says a NEEDS_CHECK claim must not be spoken as fact. (b) The note says Dr. Awad already approved it, while C10 and open question 7 say approval is still pending; this contradiction must be resolved. (c) Addressing 'إنت' on 'خمس ساعات' and 'منهم' reads as individual assessment (CPSA) and stretches a lab result in non-short-sleepers to natural short sleepers. (d) The Irish HSE page says you are 'probably getting enough sleep if you feel rested when you wake up and do not feel sleepy during the day', so an absolute 'not proof' needs to stay tied to the study. (e) The 'فـ' connector is MSA-sounding. Verified support for a narrower version: the Van Dongen abstract ('subjects were largely unaware of these increasing cognitive deficits') and, According to PubMed, Balkin et al., Chest 2008 (https://doi.org/10.1378/chest.08-1064: 'objective measures of alertness and performance remain degraded, individuals subjectively habituate to chronic partial sleep loss').",
+    "fix": "يعني إحساسك بالنعاس لوحده مش دليل كفاية. It is now the study's implication, with no 'you', no 'five hours' and no 'one of them'. Dr. Awad should still approve the wording before recording."
+   },
+   {
+    "line_or_claim": "Line 14",
+    "verdict": "FIX",
+    "problem": "The script never says outright that this is not a reason to sleep less, which was an explicit requirement (b). The current line only covers 'not a diagnosis'.",
+    "fix": "أرقام عامة، مش تشخيص، ومش نصيحة إنك تنام أقل."
+   },
+   {
+    "line_or_claim": "Line 15 (CTA)",
+    "verdict": "OK",
+    "problem": "CPSA-safe and consistent with the AASM/SRS statement, which tells people concerned about too little or too much sleep to consult their healthcare provider. The Egyptian is natural.",
+    "fix": "None."
+   },
+   {
+    "line_or_claim": "Claim C1 (AASM + SRS 2015)",
+    "verdict": "OK",
+    "problem": "VERIFIED: I extracted the AASM PDF text in this job. 'Adults should sleep 7 or more hours per night on a regular basis', 'aged 18 to 60 years', and 'Individual variability in sleep need is influenced by genetic...' are present. The PubMed records for the DOIs were not re-opened by me; the PDF is the primary source.",
+    "fix": "None."
+   },
+   {
+    "line_or_claim": "Claim C2 (NSF)",
+    "verdict": "OK",
+    "problem": "VERIFIED: thensf.org page opened (June 10, 2026 date, three age bands) and According to PubMed, PMID 29073412 abstract opened. The abstract also says 'deviating far from the normal range is rare', which supports the 'rare' framing.",
+    "fix": "None."
+   },
+   {
+    "line_or_claim": "Claim C3 (NHS)",
+    "verdict": "OK",
+    "problem": "VERIFIED: the NHS Every Mind Matters page was opened and the sentence matches. No 'last reviewed' date is shown, and the page is public information rather than a guideline.",
+    "fix": "Re-open on posting day. Do not call it a 'guideline' anywhere."
+   },
+   {
+    "line_or_claim": "Claim C4 (World Sleep Society)",
+    "verdict": "FIX",
+    "problem": "VERIFIED only as World Sleep Day messaging: the FAQ press quote from Dr. Kushida and the toolkit line 'at least 7 hours' citing Hale et al. [18]. The FAQ page also contains conflicting unattributed figures (7-8 average, 6.68-10 optimum). 'No formal WSS guideline' is research-step only, not re-opened by me.",
+    "fix": "Keep the status 'awareness messaging only'. Cite the toolkit PDF as the main link."
+   },
+   {
+    "line_or_claim": "Claim C5 (GRM1 families, UCSF)",
+    "verdict": "OK",
+    "problem": "VERIFIED against the abstract and affiliations on PubMed (https://doi.org/10.1016/j.cub.2020.09.071). The 'feels rested' wording is not in the abstract (it says 'without a desire for more sleep ...'), so the draft's own note under C5 is right to treat it as the authors' description, not a measured outcome. The line 1 hedge now matches it.",
+    "fix": "None."
+   },
+   {
+    "line_or_claim": "Claim C6 (4.6 h and 4.1 h)",
+    "verdict": "OK",
+    "problem": "VERIFIED from the PMC full text: '4.6 h (101381) and 4.1 h (101385) over those 16 days', both from kindred 50230. I read characters 0-100,000 of 127,386, so the final 27,386 were not read.",
+    "fix": "None."
+   },
+   {
+    "line_or_claim": "Claim C7 (rarity figures)",
+    "verdict": "OK",
+    "problem": "The PMC text I read says 'both of the mutations are relatively rare' with gnomAD incidence figures. I did not re-read the exact 2.52e-5 and 1.59e-4 values, so the numbers stay NEEDS_CHECK. No rarity number is spoken, so nothing blocks the script. 'جدًا' is editorial; the authors say 'relatively rare'.",
+    "fix": "Do not put the numbers on screen unless they are re-opened."
+   },
+   {
+    "line_or_claim": "Claim C8 (191,929 people)",
+    "verdict": "OK",
+    "problem": "VERIFIED against the PubMed abstract (https://doi.org/10.1371/journal.pgen.1010356). Abstract quotes: 'no association between variants analyzed and extreme sleep or circadian phenotypes' and 'often not highly penetrant'.",
+    "fix": "None."
+   },
+   {
+    "line_or_claim": "Claim C9 (4 h / 6 h for 14 days)",
+    "verdict": "OK",
+    "problem": "VERIFIED at abstract level (https://doi.org/10.1093/sleep/26.2.117). Wording to keep: 'acute response ... only small further increases' and 'largely unaware'. The correction notice (Sleep 2004;27(4):600) was not opened by me.",
+    "fix": "Try to open the correction before publishing."
+   },
+   {
+    "line_or_claim": "Claim C10 (editorial inference)",
+    "verdict": "FIX",
+    "problem": "NEEDS_CHECK: it is not a paper claim and needs the owner's approval. A narrower, source-anchored version exists (see line 13).",
+    "fix": "Use the line 13 wording. Mark C10 as 'derived from C9 plus Balkin 2008 (https://doi.org/10.1378/chest.08-1064)', not 'derived from C7/C8'. Rarity and penetrance do not support a statement about the viewer."
+   },
+   {
+    "line_or_claim": "Claims C11, C12 (WHO guard, DEC2 guard)",
+    "verdict": "OK",
+    "problem": "Neither is spoken. WHO and DEC2 hours were not re-opened by me (the research step reports them as verified), so they stay as guard notes. Keep WHO and DEC2 out of the script.",
+    "fix": "None."
+   },
+   {
+    "line_or_claim": "Claim C13 and the European body rule",
+    "verdict": "FIX",
+    "problem": "The user asked for European medical entities (plural); the draft has one (NHS, UK; a public-information page). My web search found no ESRS or ESC adult sleep-hours position (absence not proven), and the research step found ESRS blog posts that misquote AASM as '7-9', so do not use ESRS. I opened the Irish HSE sleep-problems page: 'adults need 7 to 9 hours', 'Page last reviewed: 18/06/2025'. A search summary says other HSE pages give different figures (5-9; at least 6); I did not open those, so cite only the sleep-problems page.",
+    "fix": "Add HSE (Ireland, an EU member) next to NHS in on-screen text, the captions and the pinned comment: 'NHS (بريطانيا) + HSE (أيرلندا)'. Speak it only if timing allows. Link https://www2.hse.ie/mental-health/issues/sleep-problems/. Keep the 'public information page, not a guideline' caveat for both."
+   },
+   {
+    "line_or_claim": "Rule (d): 'الإرشادات الكندية' / Canadian + American + European",
+    "verdict": "OK",
+    "problem": "Absent from every line, on_screen entry and all captions (YouTube, Instagram, TikTok, Facebook, pinned comment). It appears only in open_questions as meta text. No Canadian body is cited, so the 'Canadian + American + European' rule is not triggered; American (AASM/SRS, NSF) and European (NHS) bodies are cited anyway. 'الأمريكية' and 'البريطانية' appear only as qualifiers on named organisations. The on-screen '(أمريكا)' and '(بريطانيا)' tags are acceptable if the organisation name comes first.",
+    "fix": "If CSEP is ever re-added, name it as 'الجمعية الكندية لفسيولوجيا التمرين' next to the American and European bodies."
+   },
+   {
+    "line_or_claim": "Rule (b): genetic story overall",
+    "verdict": "FIX",
+    "problem": "Mostly safe: 'تغيير نادر', not 'جين ناقص'; the 2-person limit is spoken; the 192k-person study tempers it. Two gaps: the hook asserts 'ومرتاحة' without attribution, and there was no explicit 'not advice to sleep less'. Line 7 also read as one shared variant.",
+    "fix": "Use the corrected lines 1, 7, 8 and 14."
+   },
+   {
+    "line_or_claim": "TikTok caption",
+    "verdict": "FIX",
+    "problem": "'بتنام 4 لـ 5 ساعات بسبب تغيير نادر في جين' states causation for all such people. The papers cover specific families, and the 192k study found weak penetrance in the general population. The same 'مش دليل إنك منهم' sentence as line 13 appears.",
+    "fix": "'في عيلتين اتدرسوا، عندهم تغيير نادر في جين، واتنين اتقاس نومهم 4.6 و4.1 ساعة'. Replace the last sentence with the new line 13: 'إحساسك بالنعاس لوحده مش دليل كفاية'."
+   },
+   {
+    "line_or_claim": "YouTube description, Instagram, Facebook, pinned comment",
+    "verdict": "FIX",
+    "problem": "(1) 'عيلتين ... عندهم تغيير نادر' needs 'تغييرين مختلفين' (YouTube description, Instagram and Facebook). (2) 'اتنين منهم' needs 'اتنين من أفراد عيلة واحدة'. (3) Instagram and Facebook say 'النعاس ما اتغيرش كتير' without 'بعد الأيام الأولى'. (4) The pinned comment links only the FAQ page with the conflicting numbers; add the toolkit PDF and the HSE page. (5) The 'According to PubMed' wording and DOI links are present and correct.",
+    "fix": "Apply the same corrections as the spoken lines."
+   },
+   {
+    "line_or_claim": "Rule (e): Egyptian register and breath length",
+    "verdict": "FIX",
+    "problem": "MSA-sounding or awkward: 'فإحساسك' (line 13), bare 'من سبع لتسع' (line 4); 'جدًا' would be more Cairene as 'قوي'. 'معملية' and 'الأداء الذهني' are scientific but acceptable. Numbers: 'ستين', 'مية واتنين وتسعين ألف' and 'أربع/خمس ساعات' are correct. Breath: lines 3 (11 words), 10 (13, with commas) and 12 (15 corrected) need a pause at the comma; the split sentences across lines 6-7 and 9-10 are intended.",
+    "fix": "Use the corrected lines. The dialect-classifier pass is still needed."
+   },
+   {
+    "line_or_claim": "Rule (f): length 50-58 s",
+    "verdict": "FIX",
+    "problem": "My count is 143 spoken words (the draft says 141). At 2.6 words/s the speech alone is 55 s, which is the draft's figure, but with 14 gaps of 0.25 s it is 58.5 s, and at 2.4 words/s it is 59.6-63 s. So the draft is at or over the ceiling. The corrected lines add roughly 11 words (about 154 words with line 5, or about 142 without it), which is about 62-66 s with line 5 and about 58-60 s without it.",
+    "fix": "Move line 5 (WSS) to on-screen text, the caption and the pinned comment if a real TTS test is over 58 s. Further trim candidates, in this order: 'حوالي' in line 9, 'طيب' in line 2, 'بس' in line 1. Do not cut line 8, line 12's qualifier or line 14. Run a TTS timing check before recording."
+   }
+  ],
+  "banned_phrase_found": false,
+  "overall": "The draft is not ready to record. The structure is sound and most numbers check out, but 8 of the 15 lines need fixes, line 13 still rests on an unapproved NEEDS_CHECK claim, and the timing is at or over the ceiling.\n\nWhat I opened in this job:\n- According to PubMed, the abstracts for Shi 2021 (https://doi.org/10.1016/j.cub.2020.09.071), Weedon 2022 (https://doi.org/10.1371/journal.pgen.1010356), Van Dongen 2003 (https://doi.org/10.1093/sleep/26.2.117), Hirshkowitz 2015 (https://doi.org/10.1016/j.sleh.2014.12.010) and Balkin 2008 (https://doi.org/10.1378/chest.08-1064).\n- The GRM1 PMC full text (characters 0-100,000 of 127,386).\n- The AASM PDF and the World Sleep Day toolkit PDF (text extracted).\n- The NHS, NSF, World Sleep Day FAQ and HSE (Ireland) pages.\n\nNot re-opened: the WHO documents, the ESRS pages, the Van Dongen 2004 correction, the exact GRM1 rarity numbers, the DEC2 full text, and Kushida's AASM panel membership.\n\nMain problems:\n1. Line 8 'اتنين منهم' reads as two of the families; it is two people from one family.\n2. Line 7 hides that the two families carry two different variants.\n3. Line 12 'ما اتغيرش كتير' misses that sleepiness rose at first and then plateaued.\n4. Line 1 states 'ومرتاحة' as fact, and no line says this is not advice to sleep less.\n5. Line 13 is an editorial inference marked NEEDS_CHECK, and its note wrongly says Dr. Awad already approved it. I replaced it with a version anchored to the verified Van Dongen and Balkin findings, but he should still approve the wording.\n6. Line 4 needs 'سبعة لتسعة' and the NHS 'حوالي'.\n7. Line 5 needs 'حملة', and the pinned comment should link the toolkit PDF instead of the FAQ page, which also carries conflicting numbers.\n\nThe banned phrase is absent from lines, on_screen and every caption; it appears only in the open_questions meta text. No Canadian body is cited, so the Canada plus America plus Europe rule is not triggered. The only European body is the NHS (a public-information page). I verified HSE Ireland ('adults need 7 to 9 hours', page last reviewed 18/06/2025) and recommend adding it. I found no ESRS or ESC statement, but absence is not proven.\n\nWorld Sleep Society is credited only with awareness messaging, which is correct. It is not an independent confirmation, and it is the first line to cut for time.\n\nTiming: I count 143 words, which is 58.5-63 s once gaps and a realistic pace are included. The corrected lines are longer, so a TTS check is mandatory.\n\nThe corrected lines below cover only the lines that need a change. Lines 2, 3, 6, 9, 10, 11 and 15 stay as drafted.",
+  "corrected_lines": [
+   {
+    "n": 1,
+    "ar": "في ناس نادرة قوي بتنام أربع لخمس ساعات، وبتقول إنها مش محتاجة أكتر."
+   },
+   {
+    "n": 4,
+    "ar": "والمؤسسة الوطنية للنوم الأمريكية، والخدمة الصحية البريطانية: حوالي سبعة لتسعة."
+   },
+   {
+    "n": 5,
+    "ar": "وجمعية النوم العالمية، في حملة يوم النوم العالمي: سبع ساعات على الأقل."
+   },
+   {
+    "n": 7,
+    "ar": "لقى عيلتين، كل واحدة عندها تغيير نادر مختلف في نفس الجين."
+   },
+   {
+    "n": 8,
+    "ar": "واتنين بس من عيلة واحدة اتقاس نومهم: بين أربع وخمس ساعات."
+   },
+   {
+    "n": 12,
+    "ar": "خلّى الأداء الذهني يقل يوم بعد يوم، وإحساسهم بالنعاس ثبت تقريبًا بعد أول كام يوم."
+   },
+   {
+    "n": 13,
+    "ar": "يعني إحساسك بالنعاس لوحده مش دليل كفاية."
+   },
+   {
+    "n": 14,
+    "ar": "أرقام عامة، مش تشخيص، ومش نصيحة إنك تنام أقل."
+   }
+  ]
+ }
+}
