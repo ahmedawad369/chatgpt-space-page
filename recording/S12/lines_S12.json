@@ -1,0 +1,156 @@
+[
+  {
+    "n": 1,
+    "beat": 1,
+    "ar": "قبل ما تبعت تحليلك لشات بوت..",
+    "en": "Before you send your lab results to a chatbot…",
+    "approxSeconds": 2.6,
+    "note": "الهوك: ابدأ بنبرة هادية ودافية وبصوت واضح. وقفة صغيرة عند النقطتين قبل ما تكمّل.",
+    "noteEn": "Hook: start calm, warm and clear. Small pause at the '..' before you continue.",
+    "digits": false,
+    "words": 6
+  },
+  {
+    "n": 2,
+    "beat": 1,
+    "ar": "امسح تلات حاجات الأول.",
+    "en": "erase 3 things first.",
+    "approxSeconds": 1.7,
+    "note": "اقرأ «تلات» زي ما هي مكتوبة بالحروف وبوضوح، وركّز على «امسح». نبرة واثقة من غير تخويف.",
+    "noteEn": "Read 'تلات' exactly as spelled in letters, clearly, and stress 'امسح'. Confident tone, not alarming.",
+    "digits": true,
+    "words": 4
+  },
+  {
+    "n": 3,
+    "beat": 2,
+    "ar": "اسمك.. ورقمك الصحي أو القومي.. وتاريخ ميلادك.",
+    "en": "Your name, health or national ID number, and date of birth.",
+    "approxSeconds": 3.0,
+    "note": "اقرأهم واحد واحد بوقفة صغيرة عند كل نقطتين. وضّح «القومي» عشان تتسمع صح.",
+    "noteEn": "Read them one by one with a small pause at each '..'. Say 'القومي' clearly so it is heard correctly.",
+    "digits": false,
+    "words": 7
+  },
+  {
+    "n": 4,
+    "beat": 2,
+    "ar": "وده بيقلّل الخطر.. بس مش بيلغيه.",
+    "en": "That lowers the risk… but doesn't remove it.",
+    "approxSeconds": 2.6,
+    "note": "وقفة صغيرة عند النقطتين. وضّح «بيقلّل» و«مش بيلغيه» بنبرة هادية وصادقة عشان الفرق يوصل.",
+    "noteEn": "Small pause at the '..'. Say 'بيقلّل' and 'مش بيلغيه' clearly, in a calm and honest tone, so the difference comes across.",
+    "digits": false,
+    "words": 6
+  },
+  {
+    "n": 5,
+    "beat": 3,
+    "ar": "ومفوّض الخصوصية الكندي بيحذّر:",
+    "en": "Canada's Privacy Commissioner warns:",
+    "approxSeconds": 1.7,
+    "note": "قول «مفوّض الخصوصية الكندي» بالراحة، وقول «بيحذّر» بوضوح (يعني بيحذّر، مش بيحظر). وقفة صغيرة عند النقطتين وسيب النغمة معلّقة للجملة اللي بعدها.",
+    "noteEn": "Say 'مفوّض الخصوصية الكندي' unhurried, and say 'بيحذّر' clearly (it means 'warns', not 'bans'). Small pause at the colon and leave the tone hanging for the next sentence.",
+    "digits": false,
+    "words": 4
+  },
+  {
+    "n": 6,
+    "beat": 3,
+    "ar": "اللي بتكتبه ممكن يتخزّن، وممكن كمان يدرّب النظام.",
+    "en": "what you type may be stored, and may also train the system.",
+    "approxSeconds": 3.5,
+    "note": "ركّز على «ممكن» في المرتين عشان تفضل احتمال مش تأكيد، وقول «يتخزّن» و«يدرّب» بوضوح. وقفة قصيرة عند الفاصلة.",
+    "noteEn": "Stress 'ممكن' both times so it stays a possibility, not a certainty, and say 'يتخزّن' and 'يدرّب' clearly. Short pause at the comma.",
+    "digits": false,
+    "words": 8
+  },
+  {
+    "n": 7,
+    "beat": 4,
+    "ar": "وفي دراسة على أكتر من ألف شخص،",
+    "en": "And in a study of more than 1,000 people,",
+    "approxSeconds": 3.0,
+    "note": "اقرأ «أكتر من ألف» زي ما هي مكتوبة بالحروف وبوضوح. وقفة قصيرة عند الفاصلة.",
+    "noteEn": "Read 'أكتر من ألف' exactly as spelled in letters, clearly. Short pause at the comma.",
+    "digits": true,
+    "words": 7
+  },
+  {
+    "n": 8,
+    "beat": 4,
+    "ar": "على حالات مكتوبة مش تحاليل:",
+    "en": "on written cases, not lab results…",
+    "approxSeconds": 2.2,
+    "note": "وضّح «حالات مكتوبة» و«مش تحاليل» (جمع تحاليل، مش تحليل). وقفة صغيرة عند النقطتين وسيب النغمة معلّقة للجملة اللي بعدها.",
+    "noteEn": "Say 'حالات مكتوبة' and 'مش تحاليل' clearly (plural 'tahaleel', not singular). Small pause at the colon and leave the tone hanging for the next sentence.",
+    "digits": false,
+    "words": 5
+  },
+  {
+    "n": 9,
+    "beat": 5,
+    "ar": "الشات بوت لوحده جاب مرض مناسب للحالة",
+    "en": "The chatbot alone named a relevant condition",
+    "approxSeconds": 3.0,
+    "note": "نبرة عادية وواضحة، وقول «لوحده» بوضوح. وقفة صغيرة بعد «للحالة» قبل الرقم، والجملة لسه مكمّلة في السطر الجاي، فماتنزّلش صوتك كأنها خلصت.",
+    "noteEn": "Plain, clear tone, and say 'لوحده' clearly. Small pause after 'للحالة' before the number; the sentence continues on the next line, so do not drop your voice as if it had ended.",
+    "digits": false,
+    "words": 7
+  },
+  {
+    "n": 10,
+    "beat": 5,
+    "ar": "في حوالي خمسة وتسعين في المية..",
+    "en": "in about 95% of cases…",
+    "approxSeconds": 2.6,
+    "note": "اقرأ «خمسة وتسعين في المية» (95%) زي ما هي بالحروف وبوضوح وبالراحة، وقول «تسعين» واضحة عشان ماتتسمعش «تلاتين». ماتبلعش «حوالي». وقفة صغيرة عند النقطتين.",
+    "noteEn": "Read 'خمسة وتسعين في المية' (95%) exactly as spelled, clearly and unhurried, and say 'تسعين' distinctly so it is not heard as 'تلاتين'. Do not swallow 'حوالي' (about). Small pause at the '..'.",
+    "digits": true,
+    "words": 6
+  },
+  {
+    "n": 11,
+    "beat": 5,
+    "ar": "والناس معاه؟ أقل من خمسة وتلاتين في المية.",
+    "en": "and the people using it? Under 35%.",
+    "approxSeconds": 3.5,
+    "note": "وقفة صغيرة بعد علامة الاستفهام. وضّح «معاه» عشان الفرق مع «لوحده» يوصل، وماتبلعش «أقل من». اقرأ «أقل من خمسة وتلاتين في المية» (أقل من 35%) زي ما هي بالحروف، وقول «تلاتين» واضحة عشان ماتتسمعش «تسعين».",
+    "noteEn": "Small pause after the question mark. Say 'معاه' clearly so the contrast with 'لوحده' comes across, and do not swallow 'أقل من'. Read 'أقل من خمسة وتلاتين في المية' (under 35%) exactly as spelled, and say 'تلاتين' distinctly so it is not heard as 'تسعين'.",
+    "digits": true,
+    "words": 8
+  },
+  {
+    "n": 12,
+    "beat": 6,
+    "ar": "لو هتستخدمه، اسأله عن معنى المصطلح بس..",
+    "en": "If you do use one, only ask what a term means…",
+    "approxSeconds": 3.0,
+    "note": "وقفة قصيرة عند الفاصلة. وضّح «المصطلح» (الصاد والطاء) وركّز على «بس»، وخد وقفة صغيرة عند النقطتين.",
+    "noteEn": "Short pause at the comma. Say 'المصطلح' clearly (the ص and ط), stress 'بس', and take a small pause at the '..'.",
+    "digits": false,
+    "words": 7
+  },
+  {
+    "n": 13,
+    "beat": 6,
+    "ar": "وأي قرار أو قلق في تحليلك، اسأل دكتورك:",
+    "en": "for any decision or worry about your results, ask your doctor:",
+    "approxSeconds": 3.5,
+    "note": "وقفة قصيرة عند الفاصلة، وبعدين «اسأل دكتورك» بنبرة دافية وواضحة. وقفة صغيرة عند النقطتين قبل السؤال وسيب النغمة معلّقة.",
+    "noteEn": "Short pause at the comma, then 'اسأل دكتورك' warm and clear. Small pause at the colon before the question, and leave the tone hanging.",
+    "digits": false,
+    "words": 8
+  },
+  {
+    "n": 14,
+    "beat": 6,
+    "ar": "النتيجة دي معناها إيه بالنسبة لحالتي؟",
+    "en": "what does this result mean for my situation?",
+    "approxSeconds": 2.6,
+    "note": "آخر سطر: سؤال دافي ومفتوح بنبرة سؤال حقيقية، و«بالنسبة لحالتي» بوضوح. اسكت ثانيتين بعد ما تخلص.",
+    "noteEn": "Last line: a warm, open question in a real questioning tone, with 'بالنسبة لحالتي' clear. Hold about 2 seconds of silence after it.",
+    "digits": false,
+    "words": 6
+  }
+]

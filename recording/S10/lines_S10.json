@@ -1,0 +1,123 @@
+[
+  {
+    "n": 1,
+    "beat": 1,
+    "ar": "القرفة والحلبة بتعالج السكر؟ الدليل لسه ضعيف…",
+    "en": "Cinnamon, fenugreek treat diabetes? Evidence still weak…",
+    "approxSeconds": 3.0,
+    "note": "الهوك: سؤال هادي ودافي، وقول «القرفة» و«الحلبة» بوضوح. وقفة واضحة بس قصيرة بعد علامة الاستفهام، و«ضعيف» بنبرة واثقة من غير تهويل، ووقفة صغيرة عند الـ«…» في الآخر.",
+    "noteEn": "Hook: a calm, warm question; say 'القرفة' and 'الحلبة' clearly. A clear but short pause after the question mark, then 'ضعيف' in a steady tone without drama, with a small pause at the closing '…'.",
+    "digits": false,
+    "words": 7
+  },
+  {
+    "n": 2,
+    "beat": 2,
+    "ar": "فيه دراسات في السكر النوع التاني لقت نزول في تحليل السكر التراكمي…",
+    "en": "Some studies in type 2 diabetes saw a drop in A1C…",
+    "approxSeconds": 5.2,
+    "note": "اقرأ «النوع التاني» زي ما هي مكتوبة بالحروف وبوضوح (مش رقم). قول «تحليل السكر التراكمي» بالعربي زي ما هو مكتوب (مش «A1C» بالإنجليزي)، و«التراكمي» بوضوح، ووقفة صغيرة عند الـ«…».",
+    "noteEn": "Read 'النوع التاني' exactly as spelled in letters, clearly (not as a digit). Say 'تحليل السكر التراكمي' in Arabic exactly as written (not 'A1C' in English letters), with 'التراكمي' clear and a small pause at the '…'.",
+    "digits": true,
+    "words": 12
+  },
+  {
+    "n": 3,
+    "beat": 2,
+    "ar": "وفي القرفة دراسات ما لقتش.",
+    "en": "And for cinnamon, other studies saw none.",
+    "approxSeconds": 2.2,
+    "note": "كمّل بهدوء من غير مبالغة، وبعد وقفة الـ«…» اللي قبلها على طول. قول «وفي القرفة» مربوطة ببعض وبوضوح، و«ما لقتش» كاملة وواضحة (من غير ما تبلع «ما») بنبرة عادية.",
+    "noteEn": "Continue calmly, no exaggeration, straight after the small pause at the previous '…'. Say 'وفي القرفة' as one connected phrase, clearly, and 'ما لقتش' complete and clear (do not swallow the 'ما'), in a plain tone.",
+    "digits": false,
+    "words": 5
+  },
+  {
+    "n": 4,
+    "beat": 3,
+    "ar": "ومعظم الدراسات صغيرة… وإرشادات جمعية السكري الكندية بتقول:",
+    "en": "Most studies are small… Diabetes Canada guidelines say:",
+    "approxSeconds": 3.5,
+    "note": "وقفة صغيرة عند الـ«…» بعد «صغيرة». قول «جمعية السكري الكندية» بوضوح، ووقفة قصيرة جدًا عند النقطتين وكمّل على طول للسطر اللي بعده.",
+    "noteEn": "Small pause at the '…' after 'صغيرة'. Say 'جمعية السكري الكندية' clearly, with a very short pause at the colon, then go straight on to the next line.",
+    "digits": false,
+    "words": 8
+  },
+  {
+    "n": 5,
+    "beat": 3,
+    "ar": "مفيش دليل كفاية عشان نوصي بالطب البديل والتكميلي، والأعشاب من ضمنه.",
+    "en": "Not enough evidence to recommend complementary or alternative medicine, herbs included.",
+    "approxSeconds": 4.8,
+    "note": "جملة طويلة: ابدأها على طول بعد النقطتين بنفس سريع بس، ووقفة صغيرة عند الفاصلة. قول «مفيش دليل» بوضوح، و«البديل والتكميلي» بوضوح، و«التكميلي» بياء طويلة بعد الميم (مش «التكاملي»).",
+    "noteEn": "Long sentence: start it straight after the colon with just a quick breath, and a small pause at the comma. Say 'مفيش دليل' clearly, and 'البديل والتكميلي' clearly, with 'التكميلي' ending in a long ي after the ميم (not 'التكاملي').",
+    "digits": false,
+    "words": 11
+  },
+  {
+    "n": 6,
+    "beat": 4,
+    "ar": "والأعشاب ممكن تتداخل مع دوا السكر…",
+    "en": "Herbs can interact with diabetes medicine…",
+    "approxSeconds": 2.6,
+    "note": "نبرة هادية. قول «تتداخل» بوضوح وبالألف، ووقفة صغيرة عند الـ«…».",
+    "noteEn": "Calm tone. Say 'تتداخل' clearly, with the long ا, and a small pause at the '…'.",
+    "digits": false,
+    "words": 6
+  },
+  {
+    "n": 7,
+    "beat": 4,
+    "ar": "والحلبة ممكن تعمل مشاكل في الهضم.",
+    "en": "and fenugreek can cause digestive problems.",
+    "approxSeconds": 2.6,
+    "note": "قول «الحلبة» بوضوح، و«ممكن» بنبرة حذرة مش مؤكدة. من غير تخويف.",
+    "noteEn": "Say 'الحلبة' clearly and 'ممكن' in a careful, non-absolute tone. No alarm.",
+    "digits": false,
+    "words": 6
+  },
+  {
+    "n": 8,
+    "beat": 5,
+    "ar": "ولأن الدليل لسه ضعيف… الأعشاب مش بديل للعلاج،",
+    "en": "Because the evidence is weak, herbs aren't a replacement for treatment…",
+    "approxSeconds": 3.5,
+    "note": "وقفة صغيرة عند الـ«…». «مش بديل للعلاج» بوضوح وثقة، من غير تهويل، ووقفة قصيرة جدًا عند الفاصلة في الآخر وكمّل على طول للسطر اللي بعده.",
+    "noteEn": "Small pause at the '…'. Say 'مش بديل للعلاج' clearly and confidently, without drama, then a very short pause at the final comma and go straight on to the next line.",
+    "digits": false,
+    "words": 8
+  },
+  {
+    "n": 9,
+    "beat": 5,
+    "ar": "وأي تغيير في الدوا بيتقرر مع دكتورك بس.",
+    "en": "Any medicine change is decided with your doctor only.",
+    "approxSeconds": 3.5,
+    "note": "نبرة دافية وحاسمة. «مع دكتورك بس» بوضوح، وركّز على «بس».",
+    "noteEn": "Warm and firm. Say 'مع دكتورك بس' clearly, with emphasis on 'بس'.",
+    "digits": false,
+    "words": 8
+  },
+  {
+    "n": 10,
+    "beat": 6,
+    "ar": "قبل أي عشبة… اسأل دكتورك والصيدلي:",
+    "en": "Before any herb, ask your doctor and pharmacist:",
+    "approxSeconds": 2.6,
+    "note": "وقفة صغيرة عند الـ«…». قول «دكتورك والصيدلي» بوضوح، ووقفة قصيرة عند النقطتين قبل السؤال.",
+    "noteEn": "Small pause at the '…'. Say 'دكتورك والصيدلي' clearly, with a short pause at the colon before the question.",
+    "digits": false,
+    "words": 6
+  },
+  {
+    "n": 11,
+    "beat": 6,
+    "ar": "العشبة دي ممكن تتداخل مع الأدوية اللي باخدها؟",
+    "en": "Could it interact with my medicines?",
+    "approxSeconds": 3.5,
+    "note": "آخر سطر: سؤال دافي ومفتوح هتسأله لدكتورك والصيدلي. قول «تتداخل» بوضوح، واسكت ثانيتين بعد ما تخلص.",
+    "noteEn": "Last line: a warm, open question to ask your doctor and pharmacist. Say 'تتداخل' clearly and hold about 2 seconds of silence after it.",
+    "digits": false,
+    "words": 8
+  }
+]

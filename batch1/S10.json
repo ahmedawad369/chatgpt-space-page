@@ -1,0 +1,199 @@
+{
+  "id": "S10",
+  "series": "evidence check",
+  "status": "READY",
+  "titleAr": "القرفة والحلبة والأعشاب.. بتعالج السكر؟",
+  "titleEn": "Do cinnamon, fenugreek or herbs treat diabetes?",
+  "targetSeconds": 36,
+  "hook": {
+    "screen": "Graphic-first question card (flat cinnamon-stick and bowl-of-seeds icons around a question mark, plus a weak-evidence meter) over the upper two-thirds; Dr. Ahmed's AI avatar speaks to camera below it, waist-up, calm, hands still, no props. Hook text typed across the top in frame one; the small AI tag stays on screen for the whole video.",
+    "spoken": "القرفة والحلبة بتعالج السكر؟ الدليل لسه ضعيف..",
+    "onScreen": "قرفة وحلبة للسكر؟ الدليل ضعيف"
+  },
+  "beats": [
+    {
+      "start": 0,
+      "end": 3,
+      "spokenAr": "القرفة والحلبة بتعالج السكر؟ الدليل لسه ضعيف..",
+      "captionEn": "Cinnamon, fenugreek treat diabetes? Evidence still weak…",
+      "onScreen": "قرفة وحلبة للسكر؟ الدليل ضعيف",
+      "visual": "Graphic-first question card fills the upper two-thirds of the frame: a flat cinnamon-stick icon and a flat small-bowl-of-seeds icon (simple illustrations, no packaging, no text, no logo) either side of a big question mark; under them a flat evidence meter whose needle swings to the weak end, typed label الدليل: ضعيف. Dr. Ahmed's AI avatar speaks to camera in the lower part of the frame, waist-up, calm, hands still, plain neutral background, no props. Typed hook text across the top: قرفة وحلبة للسكر؟ الدليل ضعيف. Small steady tag for the whole video, placed outside the right 15% and bottom 22% platform UI zones, Arabic and English on one line: مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice. The first frame is clean: no credential and no footer yet."
+    },
+    {
+      "start": 3,
+      "end": 10,
+      "spokenAr": "فيه دراسات في السكر النوع التاني لقت نزول في تحليل السكر التراكمي.. وفي القرفة دراسات ما لقتش.",
+      "captionEn": "Some studies in type 2 diabetes saw a drop in A1C… and for cinnamon, other studies saw none.",
+      "onScreen": "السكر التراكمي (A1C): دراسات لقت نزول.. وفي القرفة دراسات ما لقتش",
+      "visual": "Full-frame flat graphic with no numbers. Header typed: السكر التراكمي (A1C). Left column: a downward arrow with the typed label نزول, with the flat cinnamon icon and the flat seeds-bowl icon both small beside it. On the second sentence a right column slides in: an equals sign with the typed label مفيش فرق and the flat cinnamon icon only (the fenugreek icon is not shown here). In the last second the avatar returns to camera, waist-up, calm, hands still. The AI tag stays on screen. Static footer, kept above the bottom 22% UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك."
+    },
+    {
+      "start": 10,
+      "end": 18,
+      "spokenAr": "ومعظم الدراسات صغيرة.. وإرشادات جمعية السكري الكندية بتقول: مفيش دليل كفاية عشان نوصي بالطب البديل والتكميلي، والأعشاب من ضمنه.",
+      "captionEn": "Most studies are small… Diabetes Canada guidelines: not enough evidence to recommend complementary or alternative medicine, herbs included.",
+      "onScreen": "Diabetes Canada 2018: مفيش دليل كفاية للتوصية",
+      "visual": "Dr. Ahmed's AI avatar to camera on one side, waist-up, calm, hands still. On the second sentence a plain-text source card types in beside him: 'Diabetes Canada Clinical Practice Guidelines 2018 - Chapter 22', with the line below it: الطب البديل والتكميلي (والأعشاب من ضمنه): مفيش دليل كفاية للتوصية. Text only, no logo, no icons. The AI tag stays on screen. Static footer, kept above the bottom 22% UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك."
+    },
+    {
+      "start": 18,
+      "end": 23,
+      "spokenAr": "والأعشاب ممكن تتداخل مع دوا السكر.. والحلبة ممكن تعمل مشاكل في الهضم.",
+      "captionEn": "Herbs can interact with diabetes medicine… and fenugreek can cause digestive problems.",
+      "onScreen": "الأعشاب: ممكن تتداخل مع دوا السكر\nالحلبة: ممكن مشاكل في الهضم",
+      "visual": "Flat icon graphic beside the avatar: a leaf icon and a pill icon (generic, no brand, no text) joined by a two-way arrow with the typed label تداخل محتمل. On the fenugreek sentence the pair is replaced by the flat seeds-bowl icon next to a simple tummy icon with the typed label ممكن مشاكل في الهضم. The avatar speaks to camera throughout, calm, hands still. The AI tag stays on screen. Static footer, kept above the bottom 22% UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك."
+    },
+    {
+      "start": 23,
+      "end": 30,
+      "spokenAr": "ولأن الدليل لسه ضعيف.. الأعشاب مش بديل للعلاج، وأي تغيير في الدوا بيتقرر مع دكتورك بس.",
+      "captionEn": "Because the evidence is weak, herbs aren't a replacement for treatment… any medicine change is decided with your doctor only.",
+      "onScreen": "الأعشاب مش بديل للعلاج\nأي تغيير في الدوا: مع دكتورك بس",
+      "visual": "Dr. Ahmed's AI avatar to camera, calm and direct, waist-up, hands still. Beside him a typed card: a flat leaf icon, a not-equal sign and a flat pill icon with the first line, then the second line types in under it. Plain flat style, no brand, no generated text on icons. The AI tag stays on screen. Static footer, kept above the bottom 22% UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك."
+    },
+    {
+      "start": 30,
+      "end": 36,
+      "spokenAr": "قبل أي عشبة.. اسأل دكتورك والصيدلي: العشبة دي ممكن تتداخل مع الأدوية اللي باخدها؟",
+      "captionEn": "Before any herb, ask your doctor and pharmacist: could it interact with my medicines?",
+      "onScreen": "اسأل دكتورك والصيدلي: العشبة دي ممكن تتداخل مع الأدوية اللي باخدها؟",
+      "visual": "Text-only question card beside the avatar: the typed question العشبة دي ممكن تتداخل مع الأدوية اللي باخدها؟ with a flat leaf icon and a flat pill icon. Dr. Ahmed's AI avatar speaks to camera, waist-up, calm and warm, hands still. For the last 4 seconds only, a lower third with the credential exactly: د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP). The AI tag stays on screen. Static footer, kept above the bottom 22% UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك. No logo, no clinic name, no contact details, no second call to action."
+    }
+  ],
+  "claims": [
+    {
+      "claim": "We do not have reliable evidence that any herbal supplement can help control diabetes or its complications; research on herbs such as fenugreek has been limited in number, size and quality (basis for the hook 'the evidence is still weak' and for the weak-evidence meter graphic, which is a visual of this statement, not a formal grade).",
+      "source": "Diabetes and Dietary Supplements, NIH National Center for Complementary and Integrative Health (NCCIH), last updated November 2023",
+      "url": "https://www.nccih.nih.gov/health/diabetes-and-dietary-supplements",
+      "status": "VERIFIED (reopened in Review 2: NCCIH 'Herbal Supplements' section 'We don't have reliable evidence that any herbal supplements can help to control diabetes or its complications'; fenugreek sentence is row 7 below; page 'Last Updated: November 2023')"
+    },
+    {
+      "claim": "In adults with type 2 diabetes, fenugreek (Trigonella foenum-graecum) is among the natural health products shown in randomized trials lasting at least 3 months to lower A1C by at least 0.5%. Supports 'some studies found a drop' for fenugreek.",
+      "source": "Complementary and Alternative Medicine for Diabetes, Chapter 22, Diabetes Canada Clinical Practice Guidelines (2018 edition)",
+      "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-22",
+      "status": "VERIFIED (reopened in Review 2: 'In adults with type 2 diabetes, the following NHP have been shown to lower glycated hemoglobin (A1C) by at least 0.5% in randomized controlled trials lasting at least 3 months' ... 'Trigonella foenum-graecum (fenugreek) (46,47)')"
+    },
+    {
+      "claim": "For cinnamon, trials lasting at least 3 months in adults with type 2 diabetes have shown conflicting effects on A1C. Supports 'some studies found a drop and others none' for cinnamon only.",
+      "source": "Complementary and Alternative Medicine for Diabetes, Chapter 22, Diabetes Canada Clinical Practice Guidelines (2018 edition)",
+      "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-22",
+      "status": "VERIFIED (reopened in Review 2: 'The following NHP have demonstrated conflicting effects on A1C in trials lasting at least 3 months in adults with type 2 diabetes: Cinnamon (74-79)')"
+    },
+    {
+      "claim": "A 2024 meta-analysis of 24 randomized trials found cinnamon supplementation was associated with a statistically significant A1C reduction in type 2 diabetes (SMD -0.67, 95% CI -1.18 to -0.15); the authors say it might have clinical potential as an adjunct therapy. Supports 'some studies found a drop' for cinnamon.",
+      "source": "Moridpour et al., The effect of cinnamon supplementation on glycemic control in patients with type 2 diabetes mellitus: an updated systematic review and dose-response meta-analysis, Phytotherapy Research 2024;38(1):117-130 (PubMed 37818728, DOI 10.1002/ptr.8026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37818728/",
+      "status": "VERIFIED (reopened in Review 2: PubMed abstract)"
+    },
+    {
+      "claim": "A 2019 meta-analysis of 16 randomized trials of cinnamon in type 2 diabetes and pre-diabetes found 'no significant change' in HbA1c, although fasting blood glucose and HOMA-IR fell (heterogeneity I-squared about 84%). Used only to support 'for cinnamon, other studies found none' on A1C, not as the overall verdict.",
+      "source": "Deyno et al., Efficacy and safety of cinnamon in type 2 diabetes mellitus and pre-diabetes patients: a meta-analysis and meta-regression, Diabetes Research and Clinical Practice 2019;156:107815 (PubMed 31425768, DOI 10.1016/j.diabres.2019.107815)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31425768/",
+      "status": "VERIFIED (reopened in Review 2: PubMed abstract 'There was no significant change in weighted mean difference of glycosylated hemoglobin A1C (HbA1c)')"
+    },
+    {
+      "claim": "For the natural health products on the A1C-lowering list (which includes fenugreek), the evidence is mostly single, small trials or meta-analyses of such, so it is premature to recommend their widespread use.",
+      "source": "Complementary and Alternative Medicine for Diabetes, Chapter 22, Diabetes Canada Clinical Practice Guidelines (2018 edition)",
+      "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-22",
+      "status": "VERIFIED (reopened in Review 2: 'These products are promising and merit consideration and further research, but, as they are mostly single, small trials or meta-analyses of such, it is premature to recommend their widespread use.' Cited for the fenugreek list only; row 8 covers cinnamon)"
+    },
+    {
+      "claim": "For fenugreek (listed among 'other herbal supplements'): research has been limited in the number, size and quality of studies and has not proven that any of these herbal supplements are effective. Supports 'most studies are small'.",
+      "source": "Diabetes and Dietary Supplements, NIH National Center for Complementary and Integrative Health (NCCIH), last updated November 2023",
+      "url": "https://www.nccih.nih.gov/health/diabetes-and-dietary-supplements",
+      "status": "VERIFIED (reopened in Review 2: NCCIH 'Other Herbal Supplements: ... bitter melon, various Chinese herbal medicines, fenugreek, ginseng, and milk thistle. Overall, research has been limited in the number, size, and quality of studies and hasn't proven that any of these herbal supplements are effective.' Cinnamon is NOT in this paragraph; see row 8)"
+    },
+    {
+      "claim": "For cinnamon: NCCIH says there is 'weak evidence of a possible benefit' for a few supplements including cinnamon, but most of these studies have limitations in size and differ from each other, 'leading to no clear conclusions'. Supports 'most studies are small' for cinnamon.",
+      "source": "Diabetes and Dietary Supplements, NIH National Center for Complementary and Integrative Health (NCCIH), last updated November 2023 (section 'What do we know about the effectiveness of dietary supplements for diabetes?')",
+      "url": "https://www.nccih.nih.gov/health/diabetes-and-dietary-supplements",
+      "status": "VERIFIED (reopened in Review 2: 'For a few dietary supplements, there is weak evidence of a possible benefit. For example, some studies suggest that chromium, cinnamon, or berberine might help with blood sugar control ... But most of these studies have limitations in size and differ from each other ... leading to no clear conclusions.')"
+    },
+    {
+      "claim": "Diabetes Canada (2018 edition) states there is insufficient evidence to make a recommendation on the efficacy and safety of complementary or alternative medicine for people with diabetes (category-level statement, Grade D, Consensus; 'herbs included / من ضمنه' is the writer's gloss, because the chapter body is mostly about natural health products and herbs; not specific to cinnamon or fenugreek).",
+      "source": "Complementary and Alternative Medicine for Diabetes, Chapter 22 (Recommendation 2, Grade D, Consensus), Diabetes Canada Clinical Practice Guidelines; edition date: Can J Diabetes 2018;42 Suppl 1:S154-S161 (PMID 29650089, DOI 10.1016/j.jcjd.2017.10.023)",
+      "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-22",
+      "status": "VERIFIED (reopened in Review 2: 'There is insufficient evidence to make a recommendation regarding efficacy and safety of complementary or alternative medicine for individuals with diabetes [Grade D, Consensus]'; page footer '2018 Canadian Diabetes Association'; PubMed record lists Apr 2018. That no newer edition of this chapter exists was checked by the medical reviewer, not re-checked in this pass; the year is shown on screen)"
+    },
+    {
+      "claim": "Complementary or herbal products may cause unexpected side effects or interact with conventional diabetes medicines; using herbal supplements such as cinnamon, St. John's wort or aloe with conventional diabetes drugs can cause unwanted side effects. (General statement only; no specific cinnamon or fenugreek interaction is claimed.)",
+      "source": "Complementary and Alternative Medicine for Diabetes, Chapter 22, Diabetes Canada (2018 edition); Diabetes and Dietary Supplements, NCCIH (Nov 2023)",
+      "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-22",
+      "status": "VERIFIED (reopened in Review 2: Diabetes Canada 'some may result in unexpected side effects and/or interactions with traditional pharmacotherapies' and 'Drug-herb interactions may also occur'; NCCIH 'Using herbal supplements such as cinnamon, St. John's wort, or aloe with conventional diabetes drugs can cause unwanted side effects')"
+    },
+    {
+      "claim": "Fenugreek is among the natural health products with reported gastrointestinal adverse events (list: fenugreek, berberine, TM81, bitter melon, oral aloe vera).",
+      "source": "Complementary and Alternative Medicine for Diabetes, Chapter 22, Adverse effects section, Diabetes Canada Clinical Practice Guidelines (2018 edition)",
+      "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-22",
+      "status": "VERIFIED (reopened in Review 2: 'A number of studies of NHP report adverse events, such as gastrointestinal (Fenugreek, Berberine, TM81, bitter melon, oral aloe vera) and dizziness (JYTK)')"
+    },
+    {
+      "claim": "In a 2023 meta-analysis of fenugreek trials (10 studies, 706 participants), some studies reported mild gastrointestinal side effects, with no severe adverse events associated with fenugreek. Corroborates the digestive-problems line. (The authors' overall conclusion, that fenugreek improves glycemic control 'safely', is more favourable than the Short; the Short uses this paper only for the digestive point.)",
+      "source": "Kim et al., The Effect of Fenugreek in Type 2 Diabetes and Prediabetes: A Systematic Review and Meta-Analysis of Randomized Controlled Trials, International Journal of Molecular Sciences 2023 (PubMed 37762302, DOI 10.3390/ijms241813999)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37762302/",
+      "status": "VERIFIED (reopened in Review 2: PubMed abstract 'there were no severe adverse events associated with fenugreek despite mild gastrointestinal side effects in some studies')"
+    },
+    {
+      "claim": "It is very important not to replace medical treatment for diabetes with an unproven health product or practice, so herbs are not a replacement for treatment.",
+      "source": "Diabetes and Dietary Supplements, NIH National Center for Complementary and Integrative Health (NCCIH), last updated November 2023",
+      "url": "https://www.nccih.nih.gov/health/diabetes-and-dietary-supplements",
+      "status": "VERIFIED (reopened in Review 2: 'It's very important not to replace medical treatment for diabetes with an unproven health product or practice.')"
+    },
+    {
+      "claim": "People with diabetes who use complementary or herbal products should let their health-care providers know; people who take diabetes drugs should tell their providers about any herbal supplements they take. (Basis for the closing question to the doctor and pharmacist about interactions with the medicines the viewer takes.)",
+      "source": "Complementary and Alternative Medicine for Diabetes, Chapter 22, key messages for people with diabetes, Diabetes Canada (2018 edition); Diabetes and Dietary Supplements, NCCIH (Nov 2023)",
+      "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-22",
+      "status": "VERIFIED (reopened in Review 2: Diabetes Canada 'It is important to let your health-care providers know if you are using complementary and/or alternative medicine for your diabetes'; NCCIH 'People who take diabetes drugs should tell their health care providers about any herbal supplements they are taking')"
+    },
+    {
+      "claim": "Health Canada advises talking to a health care professional like a doctor, pharmacist or naturopath before choosing a natural health product, and making sure your provider knows what other drugs and natural health products you use. (Description source only; not spoken.)",
+      "source": "About Natural Health Products, Health Canada (page details date 2016-03-14)",
+      "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/natural-non-prescription/regulation/about-products.html",
+      "status": "VERIFIED (reopened in Review 2 through the fetch tool's page summary, not raw HTML: 'Talk to a health care professional like a doctor, pharmacist or naturopath before choosing a product' and 'make sure your health care provider knows what other drugs and natural health products you are using'; page details 2016-03-14)"
+    },
+    {
+      "claim": "Scope note used in the YouTube description: the Diabetes Canada chapter evaluates complementary and alternative medicine through natural health products (NHP), and the NCCIH page is about dietary and herbal supplements; neither source says what the amount used in ordinary cooking or drinks does, so the Short's warnings are tied to what these sources assessed.",
+      "source": "Complementary and Alternative Medicine for Diabetes, Chapter 22, Diabetes Canada Clinical Practice Guidelines (2018 edition); Diabetes and Dietary Supplements, NIH National Center for Complementary and Integrative Health (NCCIH), last updated November 2023",
+      "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-22",
+      "status": "VERIFIED (reopened in Review 2: Diabetes Canada 'A number of studies of NHP report adverse events ...'; NCCIH page title 'Diabetes and Dietary Supplements' and section 'Herbal Supplements'; the 'does not say what ordinary food amounts do' part is an absence statement: both page texts were searched in Review 2 for cooking, spice, culinary, tea and food wording about cinnamon or fenugreek and none was found, but it is not a quoted sentence)"
+    }
+  ],
+  "captions": {
+    "ytTitle": "القرفة والحلبة والسكر: الدليل لسه ضعيف",
+    "ytDescription": "القرفة والحلبة والأعشاب للسكر: إيه اللي بيقوله الدليل؟ في أقل من دقيقة: ليه الدليل لسه ضعيف، وليه الأعشاب مش بديل للعلاج.\n\nSummary: Evidence that cinnamon, fenugreek and other herbs help control diabetes is still weak (for cinnamon, trials are mixed), and herbs are not a replacement for treatment; ask your own doctor and pharmacist before using any.\nالمقدّم وصوته في الفيديو ده معمولين بالذكاء الاصطناعي (AI) — نسخة رقمية من د. أحمد عوض.\nThe presenter and voice in this video are AI-generated (a digital likeness of Dr. Ahmed Awad).\n\nملاحظة: المصادر دي بتقيّم الأعشاب كمكمّلات أو منتجات صحية طبيعية، ومش بتقول إيه تأثير الكمية العادية في الأكل.\nNote: these sources assess herbs as supplements or natural health products; they do not say what the amount used in food does.\n\nالمصادر:\n- Diabetes Canada Clinical Practice Guidelines (2018), Chapter 22: Complementary and Alternative Medicine for Diabetes: https://www.diabetes.ca/for-professionals/full-guidelines/chapter-22\n- NIH NCCIH, Diabetes and Dietary Supplements (updated Nov 2023): https://www.nccih.nih.gov/health/diabetes-and-dietary-supplements\n- Health Canada, About Natural Health Products: https://www.canada.ca/en/health-canada/services/drugs-health-products/natural-non-prescription/regulation/about-products.html\n- Deyno et al. 2019, Diabetes Res Clin Pract (cinnamon meta-analysis): https://pubmed.ncbi.nlm.nih.gov/31425768/\n- Moridpour et al. 2024, Phytother Res (cinnamon meta-analysis): https://pubmed.ncbi.nlm.nih.gov/37818728/\n- Kim et al. 2023, Int J Mol Sci (fenugreek meta-analysis): https://pubmed.ncbi.nlm.nih.gov/37762302/\n\nالمعلومات دي عامة للتوعية، ومش بديل عن الكشف أو الاستشارة الطبية.\nد. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP).\n\n#Shorts #السكر #القرفة #الحلبة",
+    "instagram": "القرفة والحلبة بتعالج السكر؟ الدليل لسه ضعيف..\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nفيه دراسات في السكر النوع التاني لقت نزول في تحليل السكر التراكمي (A1C)، وفي القرفة دراسات ما لقتش. ومعظم الدراسات صغيرة. وإرشادات جمعية السكري الكندية (2018) بتقول إن مفيش دليل كفاية عشان نوصي بالطب البديل والتكميلي، والأعشاب من ضمنه.\n\nوالأعشاب ممكن تتداخل مع دوا السكر، والحلبة ممكن تعمل مشاكل في الهضم. والأعشاب مش بديل للعلاج، وأي تغيير في الدوا بيتقرر مع دكتورك بس.\n\nقبل أي عشبة، اسأل دكتورك والصيدلي: العشبة دي ممكن تتداخل مع الأدوية اللي باخدها؟\n\nالمصادر: Diabetes Canada (2018)، NIH NCCIH (2023)، Health Canada.\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n\n#السكر #القرفة #الحلبة #توعية_صحية #صحة_الأسرة",
+    "tiktok": "القرفة والحلبة والسكر: الدليل لسه ضعيف\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\nفيه دراسات في السكر النوع التاني لقت نزول في السكر التراكمي (A1C)، وفي القرفة دراسات ما لقتش. والأعشاب مش بديل للعلاج. اسأل دكتورك والصيدلي: العشبة دي ممكن تتداخل مع الأدوية اللي باخدها؟\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n#السكر #القرفة #الحلبة #توعية_صحية",
+    "facebook": "بتشرب قرفة أو حلبة عشان السكر؟ الدليل عليهم لسه ضعيف.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nفيه دراسات في السكر النوع التاني لقت نزول في السكر التراكمي (A1C)، وفي القرفة دراسات ما لقتش، ومعظم الدراسات صغيرة. والأعشاب ممكن تتداخل مع دوا السكر، ومش بديل للعلاج.\n\nقبل أي عشبة اسأل دكتورك والصيدلي: العشبة دي ممكن تتداخل مع الأدوية اللي باخدها؟\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n\n#السكر #القرفة #الحلبة"
+  },
+  "openChecks": [
+    "Production QC, non-blocking: before upload, check every exported frame for generated text, logos or brand-like marks on the flat cinnamon, seeds, leaf, pill and tummy icons and on the evidence meter (all text must be the typed overlays only); the old hand-held cinnamon stick and bowl are gone.",
+    "Upload step, non-blocking and batch-wide: set each platform's AI/synthetic-content label in the upload flow (check the current name of the setting in each app; the platform pages were not opened).",
+    "Optional follow-up, non-blocking and not needed for release: the medical review notes that NCCIH's fenugreek page (updated Feb 2025) lists cautions in pregnancy, with large doses and for allergic reactions, and that NCCIH's cinnamon page (Nov 2024) has a cassia coumarin liver caution. None of this was opened in Review 2 and none was added to the Short or captions; consider it for a future fenugreek-in-pregnancy Short.",
+    "Currency note, non-blocking: Diabetes Canada chapter 22 is the 2018 edition; the medical reviewer found no newer edition and the year is on screen, so re-check only if a revised chapter appears before posting."
+  ],
+  "changesFromDraft": [
+    "Hook verdict changed from 'دي خرافة' (myth) to 'الدليل لسه ضعيف' (the evidence is still weak) in the spoken line, on-screen text, first-frame overlay and English caption, as the fact-check required: no opened source calls cinnamon or fenugreek a myth (NCCIH: no reliable evidence; Diabetes Canada: fenugreek-type products promising but premature to recommend; 2023-2025 meta-analyses show A1C drops with high heterogeneity). The 'myth' wording is removed from every beat and caption. Hook is 7 spoken words and 5 on-screen words, all three parts say the same thing.",
+    "Beat 3: the Diabetes Canada line is now scoped to complementary and alternative medicine as a category ('الطب البديل والتكميلي، والأعشاب منه') instead of attaching to the two herbs ('توصي بيها'), the verb is changed to 'نوصي', and 2018 is added to the English caption and the text-only citation card (card now reads 'Diabetes Canada 2018'). The 2018 edition date was confirmed through the PubMed record for the chapter (Can J Diabetes 2018;42 Suppl 1:S154-S161).",
+    "Beat 3: 'ومعظمها دراسات صغيرة' changed to 'ومعظم الدراسات صغيرة' so the subject is clear. In the claims table the Diabetes Canada 'mostly single, small trials' sentence is now cited only for the fenugreek list, and NCCIH is cited for the small-study point on cinnamon and herbs generally.",
+    "Beat 4: 'اضطراب في الهضم' (formal MSA) changed to the colloquial 'مشاكل في الهضم'. The 'ممكن' hedge is kept and no cinnamon-specific side effect or interaction is claimed.",
+    "Beat 5: 'عشان كده' changed to 'ولأن الدليل لسه ضعيف' so the reason given matches the sourced one (NCCIH: unproven, do not replace treatment). The medicine-change sentence is kept as a plain statement; the only imperative and the only call to action is the beat 6 line 'اسأل دكتورك والصيدلي'.",
+    "Re-timed from 31 s / 71 words to 34 s / 78 words (about 2.3 words per second): beats now run 0-3, 3-9, 9-17, 17-22, 22-29, 29-34.",
+    "Claims table rebuilt for the final script: added the NCCIH weak-evidence row for the hook, split the 'small studies' claim into a Diabetes Canada row (fenugreek list) and an NCCIH row (cinnamon and herbs), rescoped and dated the Diabetes Canada Recommendation 2 row, marked the 2019 Deyno null result as support for 'some studies saw none' only, and merged the two recheck rows on telling providers. The key passages were re-opened in this task on the NCCIH, Diabetes Canada and Health Canada pages; the three PubMed records were opened by the draft and the fact-checker.",
+    "Not used: hook candidates 2 (mug of cinnamon-fenugreek drink) and 4 (pill organizer beside herbs), which the fact-check did not clear. No dose, no named drug interaction, no cassia coumarin point, and no numeric A1C figure were added.",
+    "Review 2: Series retagged from 'myth' to 'evidence check' (editorial: the pack is not a myth/fact format and the hook already says 'الدليل لسه ضعيف'). Hook spoken line and hook on-screen text are unchanged (7 spoken words, 5 on-screen words).",
+    "Review 2: Beat 2 rewritten to 'فيه دراسات في السكر النوع التاني لقت نزول في تحليل السكر التراكمي.. وفي القرفة دراسات ما لقتش.' Medical NIT: 'others saw none' is now attached to cinnamon only (Diabetes Canada 'conflicting effects', Deyno 2019), because no opened source shows a null A1C result for fenugreek. Language FIX: Latin 'A1C' removed from speech and replaced by the spoken term, with 'تحليل' added once as the editorial asked; 'شافت' changed to 'لقت'. Combined into one line, 17 words, so the beat grows from 6 s to 7 s (2.43 words per second).",
+    "Review 2: Beat 2 graphic redrawn so the 'مفيش فرق' column carries the cinnamon icon only, matching the new scope; 'A1C' stays in on-screen text and the English caption, with the Arabic term beside it.",
+    "Review 2: Beat 3 spoken line now names 'إرشادات جمعية السكري الكندية' (same name S13 uses, avoids 'sugar guidelines') and 'والأعشاب من ضمنه'; on-screen text and card line changed from 'دليل غير كافٍ للتوصية' to the colloquial 'مفيش دليل كفاية للتوصية' without diacritics. Meaning and the Grade D scope are unchanged; 19 words in 8 s (2.38).",
+    "Review 2: English captions shortened for reading speed and the double-dot pause replaced by a single ellipsis character in all beats (beat 1 56 chars, beat 2 92, beat 3 139, beat 4 86, beat 5 125, beat 6 85); captions longer than about 84 characters (beats 2 to 6) should be split into two timed cues.",
+    "Review 2: Beat 4 words are unchanged. Medical NIT about warnings applying to supplements at study doses: handled as a scope note in the YouTube description (Arabic and English) and a new claims row, not in the spoken line, because no source says what ordinary food or tea amounts do and a 'supplements only' spoken wording could make fenugreek-tea drinkers think they are exempt. Medical NIT about pregnancy and large-dose cautions: no change (not in claims[]; listed as an optional follow-up in openChecks).",
+    "Review 2: Closing line changed from the generic 'اسأل دكتورك والصيدلي، وقول لهم على كل اللي بتاخده' to one concrete question, 'قبل أي عشبة.. اسأل دكتورك والصيدلي: العشبة دي ممكن تتداخل مع الأدوية اللي باخدها؟' It is the only call to action and the last spoken line. The pharmacist is kept (interactions question, per the batch rule). The 'tell them everything you take' imperative is folded into the question ('الأدوية اللي باخدها') so there is one call to action; the claims row for telling providers still supports it. Beat 6 is 14 words in 6 s (2.33).",
+    "Review 2: Re-timed from 34 s / 78 words to 36 s / 85 words (about 2.36 words per second): beats run 0-3, 3-10, 10-18, 18-23, 23-30, 30-36. The two extra seconds come only from the beat 2 scope fix and the longer question. Pack was not trimmed (editorial: do not trim).",
+    "Review 2: Props removed. The hand-held cinnamon stick and bowl, and 'set the stick down' in beat 5, are replaced by flat icons (cinnamon stick, bowl of seeds, leaf, pill, tummy) and a weak-evidence meter (editorial: 'weak evidence' scale instead of a stamp). First frame is a graphic-first question card with the avatar below it. All visual notes rewritten in English with 'Dr. Ahmed'.",
+    "Review 2: AI-presenter disclosure added: standard Arabic and English lines in the YouTube description directly after the English summary, the short Arabic line directly after the hook in Instagram, TikTok and Facebook, and the steady on-screen tag 'مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice' described in beat 1 for the whole video.",
+    "Review 2: Standard footer 'معلومات عامة للتثقيف، مش بديل لدكتورك' on beats 2 to 6; caption disclaimers on Instagram, TikTok and Facebook now use the same wording. Credential lower third exactly as the rule says, in the last 4 seconds of beat 6 only; it stays in the YouTube description and is absent from the other captions. No emergency line (S10 is not an emergency-adjacent pack).",
+    "Review 2: Captions: Instagram first line is now the hook alone (teaser 'وده اللي لازم تعرفه' removed), the AI line follows, and the CTA appears once at the end as the concrete question; a one-line plain-text source mention was added. TikTok has 4 hashtags and Facebook 3; '#Shorts' is in the YouTube description only; 'شافت' changed to 'لقت' and 'A1C' now sits beside the Arabic term in every caption. YouTube summary now says 'for cinnamon, trials are mixed'.",
+    "Review 2: Claims rebuilt for what is now spoken or shown. All 16 rows were reopened and read in this task (NCCIH and Diabetes Canada pages as raw HTML, Health Canada through the fetch tool's summary, and the PubMed records 37818728, 31425768, 37762302 and 29650089), so they carry VERIFIED with the passage quoted. The over-scoped NCCIH row (cinnamon and fenugreek together) was split into a fenugreek row and a cinnamon row with their own passages (medical NIT 2); the Deyno row was reworded to the abstract's own finding; the Health Canada row now includes 'naturopath' as the page does; a scope row was added for the YouTube description note.",
+    "Review 2: filmingNote rewritten as the AI-avatar production note (avatar speaks to camera only, every object is a graphic, tag, footer and credential placement, 'السكر التراكمي' spoken instead of 'اي ون سي'). Status stays READY: the remaining open checks are production and upload steps, not content."
+  ],
+  "filmingNote": "AI-avatar production note. Dr. Ahmed is an AI avatar with a generated voice, waist-up, vertical 9:16, plain neutral background, speaking to camera, calm, hands still; he does not hold, point at, set down or touch anything, and no gesture, nod or expression is requested. Spoken Arabic is Egyptian colloquial with no Latin-script words and no digits: say A1C as 'السكر التراكمي' (written 'A1C' only on screen and in English captions); pauses are written as '..' (use the avatar tool's own pause marker if it has one). Every object is an animated flat graphic placed beside or over him: cinnamon-stick, bowl-of-seeds, leaf, pill and tummy icons; the evidence meter whose needle settles at the weak end; the A1C two-column graphic (the 'مفيش فرق' column carries the cinnamon icon only); the plain-text Diabetes Canada source card; and typed Arabic overlays only. No real cinnamon or seed photos, no packaging, no brand names, no logos, no generated text on icons. The first frame is a graphic-first question card over the upper two-thirds with the avatar below it. Always on screen: from frame one the small tag 'مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice', outside the right 15% and bottom 22% platform UI zones; from beat 2 to the end the footer 'معلومات عامة للتثقيف، مش بديل لدكتورك' above the bottom 22% zone. In the last 4 seconds (32-36 s) only, the credential lower third exactly 'د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)'. One call to action only, the closing question, as the last spoken line. English captions longer than about 84 characters (beats 2 to 6) are split into two timed cues. Before upload, check every exported frame for invented text or brand marks and set each platform's AI/synthetic-content label."
+}

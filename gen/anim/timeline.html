@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BP Short + S04 - animated illustration overlay (1080x1920, transparent). timeline.project = "s04" selects the S04 scene set.</title>
+<style>
+  /* Fonts are installed system-wide (Inter for English, Amiri / Noto Sans Arabic / Noto Kufi Arabic for Arabic).
+     The explicit @font-face rules pin weights and let document.fonts.ready actually wait for them. */
+  @font-face { font-family: "Inter"; font-weight: 500; src: local("Inter Medium"), local("Inter-Medium"), url("file:///usr/share/fonts/opentype/inter/Inter-Medium.otf"); }
+  @font-face { font-family: "Inter"; font-weight: 600; src: local("Inter SemiBold"), local("Inter-SemiBold"), url("file:///usr/share/fonts/opentype/inter/Inter-SemiBold.otf"); }
+  @font-face { font-family: "Inter"; font-weight: 700; src: local("Inter Bold"), local("Inter-Bold"), url("file:///usr/share/fonts/opentype/inter/Inter-Bold.otf"); }
+  @font-face { font-family: "Inter"; font-weight: 800; src: local("Inter ExtraBold"), local("Inter-ExtraBold"), url("file:///usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"); }
+  @font-face { font-family: "Inter"; font-weight: 900; src: local("Inter Black"), local("Inter-Black"), url("file:///usr/share/fonts/opentype/inter/Inter-Black.otf"); }
+  /* S04 (Arabic): Noto Kufi Arabic for the big typed lines, Noto Naskh Arabic for small print. Both are installed system-wide; the rules pin the weights. */
+  @font-face { font-family: "Noto Kufi Arabic"; font-weight: 400; src: local("Noto Kufi Arabic"), local("NotoKufiArabic-Regular"), url("file:///usr/share/fonts/truetype/noto/NotoKufiArabic-Regular.ttf"); }
+  @font-face { font-family: "Noto Kufi Arabic"; font-weight: 700; src: local("Noto Kufi Arabic Bold"), local("NotoKufiArabic-Bold"), url("file:///usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf"); }
+  @font-face { font-family: "Noto Naskh Arabic"; font-weight: 400; src: local("Noto Naskh Arabic"), local("NotoNaskhArabic-Regular"), url("file:///usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf"); }
+  @font-face { font-family: "Noto Naskh Arabic"; font-weight: 700; src: local("Noto Naskh Arabic Bold"), local("NotoNaskhArabic-Bold"), url("file:///usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf"); }
+  html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+  #stage { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: transparent; }
+  svg { display: block; }
+  text { font-family: "Inter", "Noto Sans Arabic", "Amiri", sans-serif; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script src="lib.js"></script>
+<script src="figures.js"></script>
+<script src="scenes.js"></script>
+<script src="scenes2.js"></script>
+<script src="scenes3.js"></script>
+<script src="scenes_s04.js"></script>
+<script src="scenes_gen.js"></script>
+<script src="engine.js"></script>
+</body>
+</html>

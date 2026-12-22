@@ -1,0 +1,145 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration": 26.833,
+  "tail": 1.5,
+  "clips": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 3.667
+    },
+    {
+      "n": 2,
+      "start": 3.667,
+      "end": 7.933
+    },
+    {
+      "n": 3,
+      "start": 7.933,
+      "end": 11.267
+    },
+    {
+      "n": 4,
+      "start": 11.267,
+      "end": 15.7
+    },
+    {
+      "n": 5,
+      "start": 15.7,
+      "end": 20.033
+    },
+    {
+      "n": 6,
+      "start": 20.033,
+      "end": 23.2
+    },
+    {
+      "n": 7,
+      "start": 23.2,
+      "end": 25.333
+    }
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "scene": "hook",
+      "mode": "panel",
+      "start": 0.0,
+      "end": 3.667,
+      "clip": 1,
+      "step": null,
+      "of": 7,
+      "label": "BP WRONG? 7 STEPS"
+    },
+    {
+      "id": "step1",
+      "scene": "step1",
+      "mode": "panel",
+      "start": 3.667,
+      "end": 7.933,
+      "clip": 2,
+      "step": 1,
+      "of": 7,
+      "label": "30 min before: no coffee, smoking, exercise"
+    },
+    {
+      "id": "step2",
+      "scene": "step2",
+      "mode": "panel",
+      "start": 7.933,
+      "end": 11.267,
+      "clip": 3,
+      "step": 2,
+      "of": 7,
+      "label": "Back supported, feet flat on the floor"
+    },
+    {
+      "id": "step3",
+      "scene": "step3",
+      "mode": "full",
+      "start": 11.267,
+      "end": 15.7,
+      "clip": 4,
+      "step": 3,
+      "of": 7,
+      "label": "Bare arm, supported. Cuff at heart level."
+    },
+    {
+      "id": "step4",
+      "scene": "step4",
+      "mode": "panel",
+      "start": 15.7,
+      "end": 17.347,
+      "clip": 5,
+      "step": 4,
+      "of": 7,
+      "label": "Use the right cuff size"
+    },
+    {
+      "id": "step5",
+      "scene": "step5",
+      "mode": "panel",
+      "start": 17.347,
+      "end": 18.82,
+      "clip": 5,
+      "step": 5,
+      "of": 7,
+      "label": "Rest 5 min"
+    },
+    {
+      "id": "step6",
+      "scene": "step6",
+      "mode": "panel",
+      "start": 18.82,
+      "end": 20.033,
+      "clip": 5,
+      "step": 6,
+      "of": 7,
+      "label": "Don't talk"
+    },
+    {
+      "id": "step7",
+      "scene": "step7",
+      "mode": "panel",
+      "start": 20.033,
+      "end": 23.2,
+      "clip": 6,
+      "step": 7,
+      "of": 7,
+      "label": "2 readings, 1 min apart. Write them down."
+    },
+    {
+      "id": "end",
+      "scene": "end",
+      "mode": "full",
+      "start": 23.2,
+      "end": 26.833,
+      "clip": 7,
+      "step": null,
+      "of": 7,
+      "label": "Save this for next time"
+    }
+  ]
+}

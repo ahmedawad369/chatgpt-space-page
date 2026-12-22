@@ -1,0 +1,296 @@
+{
+  "pack": "S03",
+  "items": [
+    {
+      "line": 1,
+      "word": "حقنة",
+      "kind": "qaaf",
+      "meaning_intended": "injection / shot",
+      "egyptian_reading": "حُقْنَة",
+      "ipa": "/ˈħoʔna/",
+      "why": "Colloquial word; qaaf is a glottal stop in Egyptian (hoʔna); TTS would say Standard [q].",
+      "confidence": "high"
+    },
+    {
+      "line": 1,
+      "word": "الإنفلونزا",
+      "kind": "loanword",
+      "meaning_intended": "influenza (flu)",
+      "egyptian_reading": "الإِنْفِلُوإِنْزَا",
+      "ipa": "/elʔenfeluˈenza/",
+      "why": "Loanword spelled without the alef; Standard TTS reads a long ū (influūnza), Egyptian says en-fe-lu-en-za.",
+      "confidence": "medium"
+    },
+    {
+      "line": 1,
+      "word": "بتجيب",
+      "kind": "geem",
+      "meaning_intended": "gives / brings (you the flu)",
+      "egyptian_reading": "بِتْجِيب",
+      "ipa": "/bitˈɡiːb/",
+      "why": "Contains jeem; Egyptian [ɡ] not [dʒ]. Stress on final superheavy syllable.",
+      "confidence": "high"
+    },
+    {
+      "line": 1,
+      "word": "حقيقة",
+      "kind": "qaaf",
+      "meaning_intended": "fact / truth",
+      "egyptian_reading": "حَقِيقَة",
+      "ipa": "/ħaˈʔiːʔa/",
+      "why": "Colloquial word; both qaafs are glottal stops in Egyptian.",
+      "confidence": "high"
+    },
+    {
+      "line": 2,
+      "word": "الإجابة",
+      "kind": "geem",
+      "meaning_intended": "the answer",
+      "egyptian_reading": "الإِجَابَة",
+      "ipa": "/elʔeˈɡaːba/",
+      "why": "Contains jeem; Egyptian [ɡ].",
+      "confidence": "high"
+    },
+    {
+      "line": 2,
+      "word": "الحقنة",
+      "kind": "qaaf",
+      "meaning_intended": "the shot / the injection",
+      "egyptian_reading": "الحُقْنَة",
+      "ipa": "/elˈħoʔna/",
+      "why": "Qaaf to glottal stop; whole token with the article.",
+      "confidence": "high"
+    },
+    {
+      "line": 2,
+      "word": "تعدّيك",
+      "kind": "homograph",
+      "meaning_intended": "(it) infects you (from عدّى = to pass on an infection)",
+      "egyptian_reading": "تِعَدِّيك",
+      "ipa": "/tiʕadˈdiːk/",
+      "why": "Unvowelled/geminated verb with suffix can be read as another root form (e.g. a Standard form or a noun from عدّ = counting). Egyptian: ti-ʕad-diik, stress on final syllable.",
+      "confidence": "medium"
+    },
+    {
+      "line": 2,
+      "word": "بالإنفلونزا",
+      "kind": "loanword",
+      "meaning_intended": "with the flu (bi + influenza)",
+      "egyptian_reading": "بِالإِنْفِلُوإِنْزَا",
+      "ipa": "/belʔenfeluˈenza/",
+      "why": "Same loanword as line 1 with the ب prefix; needs its own entry because the prefix is attached.",
+      "confidence": "medium"
+    },
+    {
+      "line": 3,
+      "word": "الحقنة",
+      "kind": "qaaf",
+      "meaning_intended": "the shot / the injection",
+      "egyptian_reading": "الحُقْنَة",
+      "ipa": "/elˈħoʔna/",
+      "why": "Qaaf to glottal stop.",
+      "confidence": "high"
+    },
+    {
+      "line": 3,
+      "word": "مفيهاش",
+      "kind": "vowel_stress",
+      "meaning_intended": "it does not contain (ma + fiiha + sh negation)",
+      "egyptian_reading": "مَفِيهَاش",
+      "ipa": "/mafiˈhaːʃ/",
+      "why": "Egyptian negation circumfix ma-...-sh glued to the word; Standard TTS can mis-split it or misplace the vowels (like تسوقش). Stress on the final superheavy syllable.",
+      "confidence": "medium"
+    },
+    {
+      "line": 3,
+      "word": "حي",
+      "kind": "homograph",
+      "meaning_intended": "alive (virus)",
+      "egyptian_reading": "حَيّ",
+      "ipa": "/ˈħajj/",
+      "why": "Unvowelled and unshadda-ed; can be read hayy / hiy / hī or as the other word حيّ = neighbourhood. Meaning here: alive.",
+      "confidence": "medium"
+    },
+    {
+      "line": 3,
+      "word": "يعدّيك",
+      "kind": "homograph",
+      "meaning_intended": "(it) infects you",
+      "egyptian_reading": "يِعَدِّيك",
+      "ipa": "/jiʕadˈdiːk/",
+      "why": "Same verb as تعدّيك with ي prefix; Egyptian ji-ʕad-diik, stress on last syllable.",
+      "confidence": "medium"
+    },
+    {
+      "line": 4,
+      "word": "الحقن",
+      "kind": "qaaf",
+      "meaning_intended": "the shots / injections (plural of حقنة)",
+      "egyptian_reading": "الحُقَن",
+      "ipa": "/elˈħoʔan/",
+      "why": "Plural of حقنة read in Egyptian with glottal stop; unvowelled it can also be read as the masdar al-ħaqn (the act of injecting).",
+      "confidence": "medium"
+    },
+    {
+      "line": 4,
+      "word": "ميت",
+      "kind": "homograph",
+      "meaning_intended": "dead (inactivated virus)",
+      "egyptian_reading": "مَيِّت",
+      "ipa": "/ˈmajjit/",
+      "why": "Unvowelled; can be read mīt (as in place names like Mit-, or the number مية). Meaning: dead = mayyit.",
+      "confidence": "high"
+    },
+    {
+      "line": 6,
+      "word": "وجع",
+      "kind": "geem",
+      "meaning_intended": "pain / ache",
+      "egyptian_reading": "وَجَع",
+      "ipa": "/ˈwaɡaʕ/",
+      "why": "Contains jeem; Egyptian [ɡ].",
+      "confidence": "high"
+    },
+    {
+      "line": 7,
+      "word": "بتخلص",
+      "kind": "homograph",
+      "meaning_intended": "(it) ends / goes away (intransitive, Form I)",
+      "egyptian_reading": "بِتِخْلَص",
+      "ipa": "/biˈtixlasˤ/",
+      "why": "Form I (it ends) vs Form II بتخلّص (she finishes/gets rid of something); a Standard reader tends toward the geminated form. Meaning: it goes away on its own.",
+      "confidence": "medium"
+    },
+    {
+      "line": 7,
+      "word": "لوحدها",
+      "kind": "vowel_stress",
+      "meaning_intended": "by itself (li-waħd-aha)",
+      "egyptian_reading": "لِوَحْدَها",
+      "ipa": "/leˈwaħdaha/",
+      "why": "The و is a consonant [w] (li-waħdaha), not a long vowel/diphthong as a Standard reader might take it (lūħ-/lawħ-).",
+      "confidence": "medium"
+    },
+    {
+      "line": 8,
+      "word": "قديمة",
+      "kind": "qaaf",
+      "meaning_intended": "old (study)",
+      "egyptian_reading": "قَدِيمَة",
+      "ipa": "/ʔaˈdiːma/",
+      "why": "Colloquial word; qaaf to glottal stop.",
+      "confidence": "high"
+    },
+    {
+      "line": 8,
+      "word": "تمنمية",
+      "kind": "vowel_stress",
+      "meaning_intended": "eight hundred (in 849)",
+      "egyptian_reading": "تُمْنُمِّيَّة",
+      "ipa": "/tomnoˈmiːja/",
+      "why": "Cairene colloquial hundreds compound (like تلتمية); unvowelled compound is likely to be garbled or read as Standard thamānimi’a. Alternative acceptable Egyptian form tamanmiyya.",
+      "confidence": "medium"
+    },
+    {
+      "line": 9,
+      "word": "حقنة",
+      "kind": "qaaf",
+      "meaning_intended": "injection / shot (placebo shot)",
+      "egyptian_reading": "حُقْنَة",
+      "ipa": "/ˈħoʔna/",
+      "why": "Qaaf to glottal stop.",
+      "confidence": "high"
+    },
+    {
+      "line": 10,
+      "word": "حسوا",
+      "kind": "homograph",
+      "meaning_intended": "they felt (symptoms)",
+      "egyptian_reading": "حَسُّوا",
+      "ipa": "/ˈħassu/",
+      "why": "Without shadda/vowels it can be read ħasaw (they sipped, from حسا) or with a long final ū; Egyptian: ħassu = they felt.",
+      "confidence": "medium"
+    },
+    {
+      "line": 10,
+      "word": "المية",
+      "kind": "homograph",
+      "meaning_intended": "percent (fil-miyya = in the hundred)",
+      "egyptian_reading": "المِيَّة",
+      "ipa": "/elˈmiːja/",
+      "why": "Same spelling as المية = water (el-mayya). Here it is the hundred (miiya) in في المية = percent. Entry is only safe if the dictionary is not used for packs where المية means water.",
+      "confidence": "medium"
+    },
+    {
+      "line": 11,
+      "word": "الحقيقي",
+      "kind": "qaaf",
+      "meaning_intended": "the real (vaccine)",
+      "egyptian_reading": "الحَقِيقِي",
+      "ipa": "/elħaˈʔiːʔi/",
+      "why": "Colloquial word; both qaafs are glottal stops in Egyptian.",
+      "confidence": "medium"
+    },
+    {
+      "line": 11,
+      "word": "المية",
+      "kind": "homograph",
+      "meaning_intended": "percent (fil-miyya)",
+      "egyptian_reading": "المِيَّة",
+      "ipa": "/elˈmiːja/",
+      "why": "Same as line 10: hundred, not water.",
+      "confidence": "medium"
+    },
+    {
+      "line": 12,
+      "word": "الحقنة",
+      "kind": "qaaf",
+      "meaning_intended": "the shot / the injection",
+      "egyptian_reading": "الحُقْنَة",
+      "ipa": "/elˈħoʔna/",
+      "why": "Qaaf to glottal stop.",
+      "confidence": "high"
+    },
+    {
+      "line": 12,
+      "word": "عدّتك",
+      "kind": "homograph",
+      "meaning_intended": "it (the shot) infected you",
+      "egyptian_reading": "عَدِّتَك",
+      "ipa": "/ˈʕaddetak/",
+      "why": "Can be read as عِدّتك (your count / equipment / waiting period) or Standard ʕaddatuka; meaning here is the past tense of عدّى (to infect). Egyptian ʕaddetak, stress on first syllable.",
+      "confidence": "medium"
+    },
+    {
+      "line": 13,
+      "word": "دكتورك",
+      "kind": "loanword",
+      "meaning_intended": "your doctor",
+      "egyptian_reading": "دُكْتُورَك",
+      "ipa": "/dokˈtoːrak/",
+      "why": "Loanword; Egyptian has [o] (doktoor) where a Standard reader gives [u] (duktūr).",
+      "confidence": "medium"
+    },
+    {
+      "line": 13,
+      "word": "الحقنة",
+      "kind": "qaaf",
+      "meaning_intended": "the shot / the injection",
+      "egyptian_reading": "الحُقْنَة",
+      "ipa": "/elˈħoʔna/",
+      "why": "Qaaf to glottal stop.",
+      "confidence": "high"
+    },
+    {
+      "line": 13,
+      "word": "حاجة",
+      "kind": "geem",
+      "meaning_intended": "something / thing",
+      "egyptian_reading": "حَاجَة",
+      "ipa": "/ˈħaːɡa/",
+      "why": "Contains jeem; Egyptian [ɡ].",
+      "confidence": "high"
+    }
+  ],
+  "notes": "Pack S03, 13 lines audited token by token. All 14 tokens containing ج/ق (no ث ذ ظ present) are covered: geem x3 (بتجيب, الإجابة, وجع) + حاجة, qaaf: حقنة/الحقنة/الحقن/حقيقة/الحقيقي/قديمة. Line 5 has nothing to list. Deliberately NOT listed (read fine by a standard Arabic TTS or too uncertain): فيروس (Egyptian [ˈfajrus] vs Standard [fajˈruːs], borderline), يوم/ليه/لو (diphthong monophthongisation), مش, عشان, طب, كام, دي, الدراع, صداع, تانية (taa-nya vs taa-ni-ya), بتتعب, طوّلت, إنها, بالغ. Caveats: (1) المية is context-specific (percent); it would be wrong for 'water' in other packs. (2) The tashkeel in egyptian_reading keeps the original letters (e.g. قديمة, not أديمة) and only adds vowels; the IPA is the authoritative pronunciation. (3) Stress marks follow the Cairene rule (superheavy final > heavy penult > antepenult). (4) The same word may be listed on several lines (e.g. الحقنة) with identical IPA."
+}

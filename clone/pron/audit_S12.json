@@ -1,0 +1,276 @@
+{
+ "pack": "S12",
+ "items": [
+  {
+   "line": 1,
+   "word": "قبل",
+   "kind": "qaaf",
+   "meaning_intended": "before",
+   "egyptian_reading": "قَبْل",
+   "ipa": "/ˈʔabl/",
+   "why": "Colloquial word: ق=[ʔ] (not [q]); one heavy syllable with a final cluster bl, stress on the first syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 1,
+   "word": "تبعت",
+   "kind": "homograph",
+   "meaning_intended": "(you) send",
+   "egyptian_reading": "تِبْعَتْ",
+   "ipa": "/ˈtebʕat/",
+   "why": "Unvowelled it can be read Standard tabiʕat/tabaʕat (she followed). Meant: present-subjunctive 2nd person of بعت, tebʕat, after ما; stress on the heavy first syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 1,
+   "word": "بوت",
+   "kind": "loanword",
+   "meaning_intended": "bot (as in chatbot)",
+   "egyptian_reading": "بُوت",
+   "ipa": "/ˈbot/",
+   "why": "English 'bot' with short o; a reader of Arabic text says buːt (boot, the footwear word بوت). Egyptians say 'bot'.",
+   "confidence": "medium"
+  },
+  {
+   "line": 2,
+   "word": "حاجات",
+   "kind": "geem",
+   "meaning_intended": "things",
+   "egyptian_reading": "حَاجَاتْ",
+   "ipa": "/ħaˈɡaːt/",
+   "why": "ج=[ɡ]; the final syllable is superheavy (CVVC), so stress is final.",
+   "confidence": "high"
+  },
+  {
+   "line": 3,
+   "word": "ورقمك",
+   "kind": "qaaf",
+   "meaning_intended": "and your number",
+   "egyptian_reading": "وِرَقْمَكْ",
+   "ipa": "/weˈraʔmak/",
+   "why": "رقم is a colloquial word in Egyptian: ق=[ʔ] (raʔm), not [q]; و before a consonant = we; stress on the heavy penult raʔ.",
+   "confidence": "high"
+  },
+  {
+   "line": 3,
+   "word": "القومي",
+   "kind": "qaaf",
+   "meaning_intended": "the national (national ID number: الرقم القومي)",
+   "egyptian_reading": "الْقَوْمِي",
+   "ipa": "/elˈʔawmi/",
+   "why": "Fixed Egyptian phrase il-raʔm il-ʔawmi: ق=[ʔ], diphthong aw kept, article el-; stress on the heavy penult ʔaw.",
+   "confidence": "high"
+  },
+  {
+   "line": 4,
+   "word": "بيقلّل",
+   "kind": "qaaf",
+   "meaning_intended": "(it) reduces",
+   "egyptian_reading": "بِيقَلِّل",
+   "ipa": "/biˈʔallel/",
+   "why": "Colloquial verb: ق=[ʔ] (not biqallil); form II with geminate l; stress on the heavy penult ʔal.",
+   "confidence": "medium"
+  },
+  {
+   "line": 5,
+   "word": "ومفوّض",
+   "kind": "homograph",
+   "meaning_intended": "and the commissioner (mufawwaḍ)",
+   "egyptian_reading": "وِمُفَوَّضْ",
+   "ipa": "/wemoˈfawwadˤ/",
+   "why": "Unvowelled but for the shadda it can be read mufawwiḍ (active: one who delegates) instead of mufawwaḍ (commissioner). ض=dˤ; Egyptian mo- in a Standard-origin word; stress on the heavy penult faw.",
+   "confidence": "medium"
+  },
+  {
+   "line": 5,
+   "word": "الكندي",
+   "kind": "homograph",
+   "meaning_intended": "the Canadian",
+   "egyptian_reading": "الْكَنَدِي",
+   "ipa": "/elˈkanadi/",
+   "why": "Unvowelled it can be read al-Kindī (the philosopher / Kinda). Meant: kanadi (Canadian); stress on the antepenult because the penult is light.",
+   "confidence": "medium"
+  },
+  {
+   "line": 5,
+   "word": "بيحذّر",
+   "kind": "th_dh_zh",
+   "meaning_intended": "(he/she) warns",
+   "egyptian_reading": "بِيحَذَّرْ",
+   "ipa": "/biˈħazzar/",
+   "why": "ذ in this Standard-origin verb is z in Egyptian (not ð); form II geminate; stress on the heavy penult ħaz.",
+   "confidence": "medium"
+  },
+  {
+   "line": 6,
+   "word": "يتخزّن",
+   "kind": "vowel_stress",
+   "meaning_intended": "(it) gets stored",
+   "egyptian_reading": "يِتْخَزِّنْ",
+   "ipa": "/jitˈxazzen/",
+   "why": "Form V: Egyptian yitxazzin; a reader of Standard text gives yatakhazzan. ز is geminate; stress on the heavy penult xaz.",
+   "confidence": "medium"
+  },
+  {
+   "line": 6,
+   "word": "يدرّب",
+   "kind": "homograph",
+   "meaning_intended": "(it) trains",
+   "egyptian_reading": "يِدَرَّبْ",
+   "ipa": "/jiˈdarrab/",
+   "why": "With the shadda it can be read yudarrib (active, Standard), yudarrab (passive) or Egyptian yidarrab. Meant: active, Egyptian yidarrab (the system is what gets trained, the typed text trains it).",
+   "confidence": "medium"
+  },
+  {
+   "line": 6,
+   "word": "النظام",
+   "kind": "th_dh_zh",
+   "meaning_intended": "the system",
+   "egyptian_reading": "النِّظَامْ",
+   "ipa": "/enneˈzˤaːm/",
+   "why": "ظ is zˤ in Egyptian (Standard ðˤ); the lam of the article assimilates to the sun letter n (en-); superheavy final syllable, so stress is final.",
+   "confidence": "medium"
+  },
+  {
+   "line": 9,
+   "word": "بوت",
+   "kind": "loanword",
+   "meaning_intended": "bot (as in chatbot)",
+   "egyptian_reading": "بُوت",
+   "ipa": "/ˈbot/",
+   "why": "Same as line 1: English 'bot', short o, not buːt.",
+   "confidence": "medium"
+  },
+  {
+   "line": 9,
+   "word": "لوحده",
+   "kind": "homograph",
+   "meaning_intended": "on its own",
+   "egyptian_reading": "لِوَحْدُه",
+   "ipa": "/leˈwaħdu/",
+   "why": "Colloquial li-waħd-u; unvowelled it is easy to read Standard lawħadahu / luːħdahu. Stress on the heavy penult waħ.",
+   "confidence": "medium"
+  },
+  {
+   "line": 9,
+   "word": "جاب",
+   "kind": "geem",
+   "meaning_intended": "(it) brought up / named",
+   "egyptian_reading": "جَابْ",
+   "ipa": "/ˈɡaːb/",
+   "why": "ج=[ɡ]; Egyptian gaab (brought), not Standard jāba (to traverse). Single heavy syllable.",
+   "confidence": "high"
+  },
+  {
+   "line": 10,
+   "word": "المية",
+   "kind": "homograph",
+   "meaning_intended": "the hundred (percent: في المية)",
+   "egyptian_reading": "الْمِيَّة",
+   "ipa": "/elˈmijja/",
+   "why": "In Egyptian مية is both miyya (hundred) and mayya (water). Meant: hundred, so fil-miyya = percent; stress on the heavy penult mij.",
+   "confidence": "medium"
+  },
+  {
+   "line": 11,
+   "word": "أقل",
+   "kind": "qaaf",
+   "meaning_intended": "less (than)",
+   "egyptian_reading": "أَقَلّ",
+   "ipa": "/ʔaˈʔall/",
+   "why": "Colloquial word: the ق is [ʔ] (ʔaʔall), not ʔaqall; word-final geminate makes the last syllable superheavy, so stress is final.",
+   "confidence": "medium"
+  },
+  {
+   "line": 11,
+   "word": "المية",
+   "kind": "homograph",
+   "meaning_intended": "the hundred (percent: في المية)",
+   "egyptian_reading": "الْمِيَّة",
+   "ipa": "/elˈmijja/",
+   "why": "Same as line 10: hundred, not water (mayya).",
+   "confidence": "medium"
+  },
+  {
+   "line": 12,
+   "word": "هتستخدمه",
+   "kind": "vowel_stress",
+   "meaning_intended": "(you) are going to use it",
+   "egyptian_reading": "هَتِسْتَخْدِمُه",
+   "ipa": "/hatisˈtaxdimu/",
+   "why": "Colloquial future ha- + tistaxdim + the pronoun -u; easily read Standard hatastakhdimuhu or broken at the wrong place. Stress on the heavy antepenult tax.",
+   "confidence": "medium"
+  },
+  {
+   "line": 12,
+   "word": "اسأله",
+   "kind": "vowel_stress",
+   "meaning_intended": "ask it / ask him",
+   "egyptian_reading": "اِسْأَلُه",
+   "ipa": "/ˈesʔalu/",
+   "why": "Imperative with the pronoun -u (not Standard -hu); ء=ʔ; stress on the heavy first syllable es.",
+   "confidence": "medium"
+  },
+  {
+   "line": 13,
+   "word": "قرار",
+   "kind": "qaaf",
+   "meaning_intended": "decision",
+   "egyptian_reading": "قَرَار",
+   "ipa": "/ʔaˈraːr/",
+   "why": "Common word: ق=[ʔ] in Egyptian (ʔaraar), not qarār; final syllable superheavy, stress final.",
+   "confidence": "medium"
+  },
+  {
+   "line": 13,
+   "word": "قلق",
+   "kind": "qaaf",
+   "meaning_intended": "worry / anxiety",
+   "egyptian_reading": "قَلَق",
+   "ipa": "/ˈʔalaʔ/",
+   "why": "Both qaafs are [ʔ] in Egyptian (ʔalaʔ); noun, stress on the first syllable.",
+   "confidence": "high"
+  },
+  {
+   "line": 13,
+   "word": "دكتورك",
+   "kind": "loanword",
+   "meaning_intended": "your doctor",
+   "egyptian_reading": "دُكْتُورَك",
+   "ipa": "/dokˈtoːrak/",
+   "why": "Egyptian doktoor has long oː (not Standard duktūr with uː); with the 2nd person suffix -ak, stress on the heavy penult toː.",
+   "confidence": "medium"
+  },
+  {
+   "line": 14,
+   "word": "النتيجة",
+   "kind": "geem",
+   "meaning_intended": "the result",
+   "egyptian_reading": "النَّتِيجَة",
+   "ipa": "/ennaˈtiːɡa/",
+   "why": "ج=[ɡ]; Egyptian natiiga with the article assimilated to n; stress on the long penult tiː.",
+   "confidence": "high"
+  },
+  {
+   "line": 14,
+   "word": "إيه",
+   "kind": "vowel_stress",
+   "meaning_intended": "what",
+   "egyptian_reading": "إِيهْ",
+   "ipa": "/ˈʔeːh/",
+   "why": "Egyptian eeh with a mid vowel (not Standard iːh / ʔayy); h kept at the end.",
+   "confidence": "medium"
+  },
+  {
+   "line": 14,
+   "word": "لحالتي",
+   "kind": "vowel_stress",
+   "meaning_intended": "for my case / condition",
+   "egyptian_reading": "لِحَالْتِي",
+   "ipa": "/leˈħaːlti/",
+   "why": "Egyptian ħaalti (short-vowel syncope) vs Standard li-ħālatī; stress on the heavy penult ħaːl.",
+   "confidence": "medium"
+  }
+ ],
+ "notes": "Lines 7 and 8 have no listed tokens: every word is either ordinary colloquial that an Arabic TTS reads acceptably or a Standard-looking word with the same sound in Egyptian. Deliberately NOT listed (precision over recall): شات/الشات/لشات (chat, read shaat by any Arabic TTS), تحليلك/تحاليل, اسمك/ميلادك/تاريخ (only small vowel-length or case-ending differences), تلات/وتلاتين/وتسعين (already spelled the Egyptian way), الصحي, الخصوصية, المصطلح, معنى/معناها (final long vs short vowel only), بتكتبه and بيلغيه (verb forms where the b-/y- prefix handling is too uncertain to fix in IPA), ممكن, كمان, اللي, ده/دي. No token contains ج other than حاجات, جاب and النتيجة in this pack (all three listed). Stress follows the Cairene rule (final superheavy; else heavy penult; else antepenult); for the -iyya type the full-word entries keep a heavy penult. المية (hundred) in في المية is the one real homograph risk: Egyptian مية can also be mayya (water). Lowest-confidence entries: يدرّب, يتخزّن, هتستخدمه, اسأله, لحالتي and بيقلّل (vowel quality of the verb stems), بوت (o vs ɔ)."
+}

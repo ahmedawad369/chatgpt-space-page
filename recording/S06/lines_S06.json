@@ -1,0 +1,145 @@
+[
+ {
+  "n": 1,
+  "beat": 1,
+  "ar": "لو معندكش مرض قلب أو شرايين..",
+  "en": "No heart or artery disease..",
+  "approxSeconds": 2.6,
+  "note": "الهوك: ابدأ بنبرة هادية وواضحة وإنت بتبص للكاميرا. «معندكش» بوضوح وماتبلعش الـ«ش». وقفة صغيرة عند الـ«..» بعد «شرايين».",
+  "noteEn": "Hook: start calm and clear, looking at the camera. Say 'معندكش' clearly and do not swallow the 'ش' (the negation must be heard). Small pause at the '..' after 'شرايين'.",
+  "digits": false,
+  "words": 6
+ },
+ {
+  "n": 2,
+  "beat": 1,
+  "ar": "تاخد أسبرين كل يوم؟",
+  "en": "should you take aspirin every day?",
+  "approxSeconds": 1.7,
+  "note": "سؤال حقيقي بنبرة دافية. «أسبرين» و«كل يوم» بوضوح، واسكت لحظة بعد علامة الاستفهام.",
+  "noteEn": "A real question in a warm tone. Say 'أسبرين' and 'كل يوم' clearly, and stay silent a moment after the question mark.",
+  "digits": false,
+  "words": 4
+ },
+ {
+  "n": 3,
+  "beat": 2,
+  "ar": "الإرشادات الكندية بتقول: لأ.. مش بشكل روتيني.",
+  "en": "Canadian guidelines say: no.. not routinely.",
+  "approxSeconds": 3.0,
+  "note": "وضّح «الإرشادات الكندية» وخد وقفة صغيرة عند النقطتين. قول «لأ» بوضوح وهدوء، وبعدها وقفة قصيرة عند الـ«..».",
+  "noteEn": "Say 'الإرشادات الكندية' clearly, small pause at the colon. Say 'لأ' clearly and calmly, then a short pause at the '..'.",
+  "digits": false,
+  "words": 7
+ },
+ {
+  "n": 4,
+  "beat": 2,
+  "ar": "الفايدة بتتعادل تقريبًا مع خطر النزيف.",
+  "en": "The benefit roughly balances out the risk of bleeding.",
+  "approxSeconds": 2.6,
+  "note": "هادي ومتوازن. «تقريبًا» لازم تتسمع، و«خطر النزيف» بوضوح.",
+  "noteEn": "Calm and balanced. 'تقريبًا' must be heard, and say 'خطر النزيف' clearly.",
+  "digits": false,
+  "words": 6
+ },
+ {
+  "n": 5,
+  "beat": 3,
+  "ar": "مثلًا، في دراسة على تسعتاشر ألف شخص معندهمش مرض قلب أو شرايين،",
+  "en": "For example, in a study of 19,000 people with no heart or artery disease,",
+  "approxSeconds": 5.2,
+  "note": "اقرأ «تسعتاشر ألف» زي ما هي مكتوبة بالحروف وبوضوح، وماتخلطهاش بـ«تسعين». «معندهمش» بوضوح وماتبلعش الـ«ش». وقفة صغيرة بعد «شرايين».",
+  "noteEn": "Read 'تسعتاشر ألف' exactly as spelled in letters and clearly, so it is not heard as 'تسعين'. Say 'معندهمش' clearly and do not swallow the 'ش' (the negation must be heard). Small pause after 'شرايين'.",
+  "digits": true,
+  "words": 12
+ },
+ {
+  "n": 6,
+  "beat": 3,
+  "ar": "الأسبرين زوّد النزيف الكبير خلال حوالي خمس سنين:",
+  "en": "aspirin increased major bleeding over about 5 years:",
+  "approxSeconds": 3.5,
+  "note": "قول «زوّد النزيف الكبير» بوضوح. اقرأ «خمس سنين» زي ما هي مكتوبة، وفرّقها عن «خمسين». وقفة عند النقطتين.",
+  "noteEn": "Say 'زوّد النزيف الكبير' clearly. Read 'خمس سنين' exactly as spelled and keep it distinct from 'خمسين'. Pause at the colon.",
+  "digits": true,
+  "words": 8
+ },
+ {
+  "n": 7,
+  "beat": 3,
+  "ar": "تلاتة فاصلة تمانية في المية",
+  "en": "3.8%",
+  "approxSeconds": 2.2,
+  "note": "اقرأ الرقم زي ما هو مكتوب بالحروف: «تلاتة فاصلة تمانية في المية». بالراحة وبوضوح، مش «تلاتين».",
+  "noteEn": "Read the number exactly as spelled in letters: 'تلاتة فاصلة تمانية في المية'. Slowly and clearly, not 'تلاتين'.",
+  "digits": true,
+  "words": 5
+ },
+ {
+  "n": 8,
+  "beat": 3,
+  "ar": "مقابل اتنين فاصلة تمانية",
+  "en": "versus 2.8%",
+  "approxSeconds": 1.7,
+  "note": "اقرأ «اتنين فاصلة تمانية» زي ما هي مكتوبة، بالراحة وبنفس الوضوح. خد نفس صغير قبلها.",
+  "noteEn": "Read 'اتنين فاصلة تمانية' exactly as spelled, slowly and with the same clarity. Take a small breath before it.",
+  "digits": true,
+  "words": 4
+ },
+ {
+  "n": 9,
+  "beat": 3,
+  "ar": "مع الحباية الوهمية، يعني البلاسيبو.",
+  "en": "with the dummy pill (placebo).",
+  "approxSeconds": 2.2,
+  "note": "نبرة بسيطة ومريحة. «البلاسيبو» بوضوح، ووقفة صغيرة بعد «الوهمية».",
+  "noteEn": "A simple, relaxed tone. Say 'البلاسيبو' clearly, with a small pause after 'الوهمية'.",
+  "digits": false,
+  "words": 5
+ },
+ {
+  "n": 10,
+  "beat": 4,
+  "ar": "لكن لو جتلك أزمة قلبية أو جلطة في المخ قبل كده..",
+  "en": "But if you've already had a heart attack or a clot-type stroke..",
+  "approxSeconds": 4.8,
+  "note": "غيّر النبرة شوية. «جتلك» و«أزمة قلبية» و«جلطة في المخ» بوضوح، وقفة قصيرة عند الـ«..» بعد «كده».",
+  "noteEn": "Shift the tone slightly. Say 'جتلك', 'أزمة قلبية' and 'جلطة في المخ' clearly, with a short pause at the '..' after 'كده'.",
+  "digits": false,
+  "words": 11
+ },
+ {
+  "n": 11,
+  "beat": 4,
+  "ar": "الوضع مختلف، والأسبرين بيفيد ناس كتير منهم.",
+  "en": "it's different, and aspirin helps many of those people.",
+  "approxSeconds": 3.0,
+  "note": "هادي وواثق. «الوضع مختلف» بتأكيد خفيف، و«بيفيد ناس كتير منهم» من غير مبالغة، وقول «منهم» بوضوح في آخر الجملة وماتبلعهاش.",
+  "noteEn": "Calm and confident. 'الوضع مختلف' with light emphasis, and 'بيفيد ناس كتير منهم' without exaggeration; say the last word 'منهم' clearly and do not let it fade.",
+  "digits": false,
+  "words": 7
+ },
+ {
+  "n": 12,
+  "beat": 5,
+  "ar": "ما تبدأش الأسبرين ولا توقفه من نفسك.",
+  "en": "Don't start or stop aspirin on your own.",
+  "approxSeconds": 3.0,
+  "note": "نبرة دافية وجادة. «ما تبدأش» و«توقفه» بوضوح، وماتبلعش الـ«ش» في «تبدأش» (النفي لازم يتسمع)، ووقفة صغيرة بعد «نفسك».",
+  "noteEn": "Warm and serious. Say 'ما تبدأش' and 'توقفه' clearly, and do not swallow the 'ش' in 'تبدأش' (the negation must be heard), with a small pause after 'نفسك'.",
+  "digits": false,
+  "words": 7
+ },
+ {
+  "n": 13,
+  "beat": 5,
+  "ar": "اسأل دكتورك: خطر القلب وخطر النزيف عندي قد إيه؟",
+  "en": "Ask your doctor: how high are my heart risk and my bleeding risk?",
+  "approxSeconds": 3.9,
+  "note": "آخر سطر: سؤال دافي ومفتوح (ده الـ call to action الوحيد). وقفة عند النقطتين، واسكت ثانيتين بعد ما تخلص.",
+  "noteEn": "Last line: a warm, open question (the only call to action). Pause at the colon, and hold about 2 seconds of silence after it.",
+  "digits": false,
+  "words": 9
+ }
+]

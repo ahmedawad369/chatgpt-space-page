@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#06241c">
+<title>S04 · حزمة تسجيل الصوت</title>
+<style>
+:root{--bg:#06241c;--panel:#0a3226;--panel2:#0e3f31;--line:#1c5a46;--ink:#eaf3ee;--mute:#9cc0b0;--gold:#dcb45c;--warn:#f0c15a;
+--ar:'Geeza Pro','Noto Naskh Arabic',Tahoma,sans-serif;--en:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--ar);font-size:18px;line-height:1.7;-webkit-text-size-adjust:100%}
+body{padding:0 0 calc(48px + env(safe-area-inset-bottom))}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+header.top{padding:24px 0 8px}
+.eyebrow{font:600 13px var(--en);letter-spacing:.06em;color:var(--gold);margin:0 0 6px}
+h1{font-weight:800;font-size:26px;line-height:1.4;margin:0 0 4px}
+.sub{font:15px/1.4 var(--en);color:var(--mute);margin:0}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:6px 12px;min-width:84px;text-align:center}
+.stat b{display:block;font:700 22px var(--en);line-height:1.2}
+.stat span{font-size:13px;color:var(--mute)}
+.btn{appearance:none;border:1px solid var(--gold);background:var(--gold);color:#1a1405;font:700 18px var(--ar);padding:12px 18px;border-radius:12px;cursor:pointer;min-height:52px}
+.btn.big{width:100%}
+.btn:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+section.how{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:6px 16px 12px;margin:16px 0 20px}
+section.how h2{font-size:20px;margin:10px 0 4px;color:var(--gold)}
+section.how ul{margin:0;padding:0 20px 0 0}
+section.how li{margin:6px 0;font-size:18px;line-height:1.6}
+.line{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px 16px 16px;margin:0 0 14px}
+.line.digits{border-color:var(--warn);box-shadow:0 0 0 1px var(--warn) inset}
+.lh{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:6px;font:13px var(--en);color:var(--mute)}
+.num{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;border-radius:50%;background:var(--gold);color:#1a1405;font:700 17px var(--en)}
+.tag{background:transparent;border:1px solid var(--warn);color:var(--warn);border-radius:999px;padding:1px 10px;font:600 13px var(--ar)}
+.from{margin-inline-start:auto;appearance:none;background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:6px 12px;font:600 14px var(--ar);cursor:pointer;min-height:40px}
+.ar{font-family:var(--ar);font-weight:700;font-size:clamp(30px,8.4vw,34px);line-height:1.95;margin:6px 0;text-wrap:balance}
+.en{font:14px/1.4 var(--en);color:#9a9f9c;margin:0 0 8px;text-align:left}
+.nt{font-size:16px;line-height:1.6;color:var(--gold);margin:6px 0 0;border-top:1px dashed var(--line);padding-top:8px}
+.line.digits .nt{color:var(--warn);font-weight:700}
+footer.prod{font-size:15px;color:var(--mute);margin-top:24px;border-top:1px solid var(--line);padding-top:12px}
+footer.prod p{margin:6px 0}
+/* teleprompter */
+.tp{position:fixed;inset:0;z-index:50;background:#021510;color:#fff;display:flex;flex-direction:column;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.tp[hidden]{display:none}
+.tpbar{display:flex;align-items:center;gap:8px;padding:10px 12px;background:#04211a;border-bottom:1px solid var(--line)}
+.tpbar button{appearance:none;border:1px solid var(--line);background:#0a3226;color:#fff;border-radius:10px;font:700 16px var(--ar);padding:8px 14px;min-height:46px;cursor:pointer}
+.tpbar .sp{flex:1}
+#tpCount{font:700 16px var(--en);color:var(--gold);min-width:64px;text-align:center}
+.tpbody{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:16px 20px;overflow-y:auto;text-align:center}
+.tpar{font-family:var(--ar);font-weight:700;font-size:var(--tpsize,44px);line-height:1.8;margin:0 0 16px;max-width:900px}
+.tpnote{font-size:18px;line-height:1.6;color:var(--gold);margin:0 0 10px;max-width:640px}
+.tpnote.digits{color:var(--warn);font-weight:700}
+.tpen{font:15px/1.4 var(--en);color:#8d9894;margin:0;max-width:640px}
+.tpnav{display:flex;gap:12px;padding:12px}
+.tpnav button{flex:1;appearance:none;border:1px solid var(--line);background:#0a3226;color:#fff;border-radius:14px;font:800 22px var(--ar);min-height:68px;cursor:pointer}
+.tpnav button.go{background:var(--gold);border-color:var(--gold);color:#1a1405}
+.tpnav button[disabled]{opacity:.35;cursor:default}
+.tpprog{height:5px;background:#0a3226}
+.tpprog i{display:block;height:100%;width:0;background:var(--gold)}
+@media (prefers-reduced-motion:no-preference){.tpprog i{transition:width .2s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <p class="eyebrow">حزمة تسجيل الصوت · S04</p>
+    <h1>سكر وصيام رمضان: التقييم اللي بييجي قبل رمضان</h1>
+    <p class="sub" lang="en" dir="ltr">Diabetes and Ramadan fasting: the doctor assessment that comes before Ramadan</p>
+    <div class="stats">
+      <div class="stat"><b>15</b><span>سطر</span></div>
+      <div class="stat"><b>≈46</b><span>ثانية</span></div>
+      <div class="stat"><b>103</b><span>كلمة</span></div>
+    </div>
+    <button type="button" class="btn big" id="tpOpen">ابدأ التيليبرومبتر (سطر سطر)</button>
+  </header>
+
+  <section class="how" aria-labelledby="how-h">
+    <h2 id="how-h">قبل ما تسجّل</h2>
+    <ul>
+      <li>اقعد في أوضة هادية، من غير مروحة ولا صدى ولا دوشة.</li>
+      <li>امسك الموبايل على بُعد شبر تقريبًا من بقّك (قد عرض إيدك المفتوحة) وخلّيه ثابت.</li>
+      <li>نفس المسافة ونفس الطاقة بتاعة التسجيل التجريبي (البايلوت).</li>
+      <li>اقرا كل سطر بصوتك الطبيعي الهادي، وبعد كل سطر اسكت حوالي ثانية قبل اللي بعده.</li>
+      <li>لو اتلخبطت، اسكت ثانية وأعد السطر من أوله.</li>
+      <li>ممكن تسجّل كله في ميمو صوتي واحد متواصل، أو سطر سطر.</li>
+      <li>اقرا الكلام زي ما هو مكتوب بالظبط، من غير ما تزوّد كلمة ولا تشيل كلمة. الأرقام بالحروف زي ما هي، وأرقام الطوارئ رقم رقم.</li>
+    </ul>
+  </section>
+
+  <main id="lines">
+<article class="line" id="line-1">
+  <header class="lh"><span class="num" aria-label="سطر 1">1</span><span class="bt">مشهد 1 · <bdi dir="ltr">0–6</bdi> ث · ≈<bdi dir="ltr">2</bdi> ث</span><button type="button" class="from" data-i="0">اقرأ من هنا</button></header>
+  <p class="ar" lang="ar" dir="rtl">عندك سكر وناوي تصوم؟</p>
+  <p class="en" lang="en" dir="ltr">Have diabetes and plan to fast?</p>
+  <p class="nt">الهوك: سؤال مباشر للمشاهد، بنبرة هادية ودافية. وقفة صغيرة بعد علامة الاستفهام.</p>
+</article>
+<article class="line" id="line-2">
+  <header class="lh"><span class="num" aria-label="سطر 2">2</span><span class="bt">مشهد 1 · <bdi dir="ltr">0–6</bdi> ث · ≈<bdi dir="ltr">4</bdi> ث</span><button type="button" class="from" data-i="1">اقرأ من هنا</button></header>
+  <p class="ar" lang="ar" dir="rtl">الإرشادات الكندية: تقييم قبل رمضان بشهر لتلات شهور.</p>
+  <p class="en" lang="en" dir="ltr">Canadian guidelines: assessment 1 to 3 months before Ramadan.</p>
+  <p class="nt">وضّح «الإرشادات الكندية» وخد وقفة صغيرة عند النقطتين. «بشهر لتلات شهور» زي ما هي مكتوبة.</p>
+</article>
+<article class="line" id="line-3">
+  <header class="lh"><span class="num" aria-label="سطر 3">3</span><span class="bt">مشهد 2 · <bdi dir="ltr">6–17</bdi> ث · ≈<bdi dir="ltr">4</bdi> ث</span><button type="button" class="from" data-i="2">اقرأ من هنا</button></header>
+  <p class="ar" lang="ar" dir="rtl">تصوم ولا لأ؟ ده مينفعش نجاوب عليه في فيديو…</p>
+  <p class="en" lang="en" dir="ltr">Fast or not? A video can&#x27;t answer that.</p>
+  <p class="nt">وقفة قصيرة عند الـ«…» بعد «فيديو». نبرة هادية وحاسمة، من غير تخويف.</p>
+</article>
+<article class="line" id="line-4">
+  <header class="lh"><span class="num" aria-label="سطر 4">4</span><span class="bt">مشهد 2 · <bdi dir="ltr">6–17</bdi> ث · ≈<bdi dir="ltr">3.6</bdi> ث</span><button type="button" class="from" data-i="3">اقرأ من هنا</button></header>
+  <p class="ar" lang="ar" dir="rtl">التقييم شخصي، ودكتورك ممكن ينصحك بالصيام أو لأ.</p>
+  <p class="en" lang="en" dir="ltr">The assessment is personal, and your doctor may advise you to fast or not.</p>
+  <p class="nt">هادي وواثق. «بالصيام أو لأ» بوضوح.</p>
+</article>
+<article class="line" id="line-5">
+  <header class="lh"><span class="num" aria-label="سطر 5">5</span><span class="bt">مشهد 2 · <bdi dir="ltr">6–17</bdi> ث · ≈<bdi dir="ltr">3.4</bdi> ث</span><button type="button" class="from" data-i="4">اقرأ من هنا</button></header>
+  <p class="ar" lang="ar" dir="rtl">والإرشادات دي للبالغين بسكر نوع واحد أو اتنين.</p>
+  <p class="en" lang="en" dir="ltr">These guidelines are for adults with type 1 or 2 diabetes.</p>
+  <p class="nt">اقرأ «نوع واحد أو اتنين» زي ما هو مكتوب بالحروف (مش «نوع 1 أو 2»).</p>
+</article>
+<article class="line" id="line-6">
+  <header class="lh"><span class="num" aria-label="سطر 6">6</span><span class="bt">مشهد 3 · <bdi dir="ltr">17–23</bdi> ث · ≈<bdi dir="ltr">2.7</bdi> ث</span><button type="button" class="from" data-i="5">اقرأ من هنا</button></header>
+  <p class="ar" lang="ar" dir="rtl">ليه؟ الهدف تقليل خطر هبوط السكر…</p>
+  <p class="en" lang="en" dir="ltr">Why? To lower the risk of low blood sugar.</p>
+  <p class="nt">وقفة قصيرة عند الـ«…» بعد «السكر».</p>
+</article>
+<article class="line" id="line-7">
+  <header class="lh"><span class="num" aria-label="سطر 7">7</span><span class="bt">مشهد 3 · <bdi dir="ltr">17–23</bdi> ث · ≈<bdi dir="ltr">3.3</bdi> ث</span><button type="button" class="from" data-i="6">اقرأ من هنا</button></header>
+  <p class="ar" lang="ar" dir="rtl">وفي الكشف بيتناقش معاك الأدوية والأكل وقياس السكر.</p>
+  <p class="en" lang="en" dir="ltr">At the visit you discuss medicines, meals and glucose checks.</p>
+  <p class="nt">كمّل بنفس الهدوء. «الأدوية والأكل وقياس السكر» بوضوح، واحدة واحدة.</p>
+</article>
+<article class="line" id="line-8">
+  <header class="lh"><span class="num" aria-label="سطر 8">8</span><span class="bt">مشهد 4 · <bdi dir="ltr">23–37</bdi> ث · ≈<bdi dir="ltr">2.4</bdi> ث</span><button type="button" class="from" data-i="7">اقرأ من هنا</button></header>
+  <p class="ar" lang="ar" dir="rtl">ولو في رمضان حصل هبوط سكر…</p>
+  <p class="en" lang="en" dir="ltr">If during Ramadan you have an episode of low blood sugar,</p>
+  <p class="nt">ابدأ الجزء ده بجدية هادية، من غير توتر. وقفة قصيرة عند الـ«…». ابطّئ شوية في الجزء ده كله (المشهد 4).</p>
+</article>
+<article class="line" id="line-9">
+  <header class="lh"><span class="num" aria-label="سطر 9">9</span><span class="bt">مشهد 4 · <bdi dir="ltr">23–37</bdi> ث · ≈<bdi dir="ltr">2.1</bdi> ث</span><button type="button" class="from" data-i="8">اقرأ من هنا</button></header>
+  <p class="ar" lang="ar" dir="rtl">أو ظهرت أعراض ارتفاع السكر…</p>
+  <p class="en" lang="en" dir="ltr">or symptoms of high blood sugar…</p>
+  <p class="nt">وقفة قصيرة عند الـ«…» وبعدها كمّل على طول.</p>
+</article>
+<article class="line" id="line-10">
+  <header class="lh"><span class="num" aria-label="سطر 10">10</span><span class="bt">مشهد 4 · <bdi dir="ltr">23–37</bdi> ث · ≈<bdi dir="ltr">3</bdi> ث</span><button type="button" class="from" data-i="9">اقرأ من هنا</button></header>
+  <p class="ar" lang="ar" dir="rtl">الإرشادات بتنصح إنك تفطر وتطلب مساعدة طبية فورًا.</p>
+  <p class="en" lang="en" dir="ltr">the guidelines advise breaking the fast and getting medical help right away.</p>
+  <p class="nt">واضح وبطيء شوية: «تفطر» و«مساعدة طبية فورًا».</p>
+</article>
+<article class="line digits" id="line-11">
+  <header class="lh"><span class="num" aria-label="سطر 11">11</span><span class="bt">مشهد 4 · <bdi dir="ltr">23–37</bdi> ث · ≈<bdi dir="ltr">3.6</bdi> ث</span><span class="tag">أرقام طوارئ: رقم رقم</span><button type="button" class="from" data-i="10">اقرأ من هنا</button></header>
+  <p class="ar" lang="ar" dir="rtl">ولو الأعراض شديدة: في مصر إسعاف واحد اتنين تلاتة،</p>
+  <p class="en" lang="en" dir="ltr">If symptoms are severe: Egypt ambulance 123,</p>
+  <p class="nt">أرقام الطوارئ: اقرأ الأرقام رقم رقم «واحد.. اتنين.. تلاتة» (1-2-3)، مش «مية تلاتة وعشرين». ابطّئ هنا.</p>
+</article>
+<article class="line digits" id="line-12">
+  <header class="lh"><span class="num" aria-label="سطر 12">12</span><span class="bt">مشهد 4 · <bdi dir="ltr">23–37</bdi> ث · ≈<bdi dir="ltr">2.9</bdi> ث</span><span class="tag">أرقام طوارئ: رقم رقم</span><button type="button" class="from" data-i="11">اقرأ من هنا</button></header>
+  <p class="ar" lang="ar" dir="rtl">وفي كندا وأمريكا تسعة واحد واحد.</p>
+  <p class="en" lang="en" dir="ltr">Canada and US 911.</p>
+  <p class="nt">أرقام الطوارئ: اقرأ الأرقام رقم رقم «تسعة.. واحد.. واحد» (9-1-1)، مش «تسعمية وأحد عشر». ابطّئ هنا.</p>
+</article>
+<article class="line" id="line-13">
+  <header class="lh"><span class="num" aria-label="سطر 13">13</span><span class="bt">مشهد 5 · <bdi dir="ltr">37–46</bdi> ث · ≈<bdi dir="ltr">3</bdi> ث</span><button type="button" class="from" data-i="12">اقرأ من هنا</button></header>
+  <p class="ar" lang="ar" dir="rtl">وماتغيّرش دواك لوحدك. اسأل دكتورك دلوقتي،</p>
+  <p class="en" lang="en" dir="ltr">Don&#x27;t change your medicine on your own. Ask your doctor now,</p>
+  <p class="nt">نبرة دافية وجادة. وقفة صغيرة بعد «لوحدك».</p>
+</article>
+<article class="line" id="line-14">
+  <header class="lh"><span class="num" aria-label="سطر 14">14</span><span class="bt">مشهد 5 · <bdi dir="ltr">37–46</bdi> ث · ≈<bdi dir="ltr">3.1</bdi> ث</span><button type="button" class="from" data-i="13">اقرأ من هنا</button></header>
+  <p class="ar" lang="ar" dir="rtl">حتى لو رمضان قرّب: إمتى أعمل التقييم،</p>
+  <p class="en" lang="en" dir="ltr">even if Ramadan is close: when should I be assessed,</p>
+  <p class="nt">وقفة صغيرة عند النقطتين، وبعدها السؤال الأول بنبرة سؤال حقيقية.</p>
+</article>
+<article class="line" id="line-15">
+  <header class="lh"><span class="num" aria-label="سطر 15">15</span><span class="bt">مشهد 5 · <bdi dir="ltr">37–46</bdi> ث · ≈<bdi dir="ltr">2.9</bdi> ث</span><button type="button" class="from" data-i="14">اقرأ من هنا</button></header>
+  <p class="ar" lang="ar" dir="rtl">وعلاجي محتاج يتعدّل ولا لأ؟</p>
+  <p class="en" lang="en" dir="ltr">and does my treatment need adjusting?</p>
+  <p class="nt">آخر سطر: سؤال دافي ومفتوح (ده الـ call to action الوحيد). اسكت ثانيتين بعد ما تخلص.</p>
+</article>
+  </main>
+
+  <footer class="prod">
+    <p><b>ملاحظات إنتاج (مش للقراءة):</b></p>
+    <p>النص هنا هو نص الحزمة S04 زي ما هو، متقسّم لسطور قصيرة بس. المدة المستهدفة للفيديو 46 ثانية بسرعة حوالي 2.2 كلمة في الثانية، والجزء الرابع (أرقام الطوارئ) أبطأ شوية.</p>
+    <p>موعد النشر: رمضان 2027 متوقع حوالي <bdi dir="ltr">2027-02-08</bdi> (تقدير، حسب رؤية الهلال). نافذة «شهر لتلات شهور» بتخلص حوالي <bdi dir="ltr">2027-01-08</bdi>، فالأفضل التسجيل بسرعة والنشر قبل التاريخ ده.</p>
+  </footer>
+</div>
+
+<div class="tp" id="tp" role="dialog" aria-modal="true" aria-label="تيليبرومبتر" hidden>
+  <div class="tpbar">
+    <button type="button" id="tpClose">إغلاق ✕</button>
+    <span id="tpCount" aria-live="polite"></span>
+    <span class="sp"></span>
+    <button type="button" id="tpMinus" aria-label="تصغير الخط">أ−</button>
+    <button type="button" id="tpPlus" aria-label="تكبير الخط">أ+</button>
+  </div>
+  <div class="tpbody">
+    <p class="tpar" id="tpAr" lang="ar" dir="rtl"></p>
+    <p class="tpnote" id="tpNote"></p>
+    <p class="tpen" id="tpEn" lang="en" dir="ltr"></p>
+  </div>
+  <div class="tpprog" aria-hidden="true"><i id="tpBar"></i></div>
+  <div class="tpnav">
+    <button type="button" id="tpPrev">السابق</button>
+    <button type="button" id="tpNext" class="go">التالي</button>
+  </div>
+</div>
+
+<script type="application/json" id="lines-data">[{"n": 1, "beat": 1, "ar": "عندك سكر وناوي تصوم؟", "en": "Have diabetes and plan to fast?", "approxSeconds": 2.0, "note": "الهوك: سؤال مباشر للمشاهد، بنبرة هادية ودافية. وقفة صغيرة بعد علامة الاستفهام.", "noteEn": "Hook: a direct, calm, warm question to the viewer. Small pause after the question mark.", "digits": false, "words": 4}, {"n": 2, "beat": 1, "ar": "الإرشادات الكندية: تقييم قبل رمضان بشهر لتلات شهور.", "en": "Canadian guidelines: assessment 1 to 3 months before Ramadan.", "approxSeconds": 4.0, "note": "وضّح «الإرشادات الكندية» وخد وقفة صغيرة عند النقطتين. «بشهر لتلات شهور» زي ما هي مكتوبة.", "noteEn": "Say 'الإرشادات الكندية' clearly, small pause at the colon. Read 'بشهر لتلات شهور' as written.", "digits": false, "words": 8}, {"n": 3, "beat": 2, "ar": "تصوم ولا لأ؟ ده مينفعش نجاوب عليه في فيديو…", "en": "Fast or not? A video can't answer that.", "approxSeconds": 4.0, "note": "وقفة قصيرة عند الـ«…» بعد «فيديو». نبرة هادية وحاسمة، من غير تخويف.", "noteEn": "Short pause at the '…' after 'فيديو'. Calm and firm, not alarming.", "digits": false, "words": 9}, {"n": 4, "beat": 2, "ar": "التقييم شخصي، ودكتورك ممكن ينصحك بالصيام أو لأ.", "en": "The assessment is personal, and your doctor may advise you to fast or not.", "approxSeconds": 3.6, "note": "هادي وواثق. «بالصيام أو لأ» بوضوح.", "noteEn": "Calm and confident. Say 'بالصيام أو لأ' clearly.", "digits": false, "words": 8}, {"n": 5, "beat": 2, "ar": "والإرشادات دي للبالغين بسكر نوع واحد أو اتنين.", "en": "These guidelines are for adults with type 1 or 2 diabetes.", "approxSeconds": 3.4, "note": "اقرأ «نوع واحد أو اتنين» زي ما هو مكتوب بالحروف (مش «نوع 1 أو 2»).", "noteEn": "Read 'نوع واحد أو اتنين' exactly as spelled (not as digits).", "digits": false, "words": 8}, {"n": 6, "beat": 3, "ar": "ليه؟ الهدف تقليل خطر هبوط السكر…", "en": "Why? To lower the risk of low blood sugar.", "approxSeconds": 2.7, "note": "وقفة قصيرة عند الـ«…» بعد «السكر».", "noteEn": "Short pause at the '…' after 'السكر'.", "digits": false, "words": 6}, {"n": 7, "beat": 3, "ar": "وفي الكشف بيتناقش معاك الأدوية والأكل وقياس السكر.", "en": "At the visit you discuss medicines, meals and glucose checks.", "approxSeconds": 3.3, "note": "كمّل بنفس الهدوء. «الأدوية والأكل وقياس السكر» بوضوح، واحدة واحدة.", "noteEn": "Keep the same calm. Say 'الأدوية والأكل وقياس السكر' clearly, one item at a time.", "digits": false, "words": 8}, {"n": 8, "beat": 4, "ar": "ولو في رمضان حصل هبوط سكر…", "en": "If during Ramadan you have an episode of low blood sugar,", "approxSeconds": 2.4, "note": "ابدأ الجزء ده بجدية هادية، من غير توتر. وقفة قصيرة عند الـ«…». ابطّئ شوية في الجزء ده كله (المشهد 4).", "noteEn": "Start this part with calm seriousness, no alarm. Short pause at the '…'. Slow down a little through this whole part (beat 4).", "digits": false, "words": 6}, {"n": 9, "beat": 4, "ar": "أو ظهرت أعراض ارتفاع السكر…", "en": "or symptoms of high blood sugar…", "approxSeconds": 2.1, "note": "وقفة قصيرة عند الـ«…» وبعدها كمّل على طول.", "noteEn": "Short pause at the '…', then continue.", "digits": false, "words": 5}, {"n": 10, "beat": 4, "ar": "الإرشادات بتنصح إنك تفطر وتطلب مساعدة طبية فورًا.", "en": "the guidelines advise breaking the fast and getting medical help right away.", "approxSeconds": 3.0, "note": "واضح وبطيء شوية: «تفطر» و«مساعدة طبية فورًا».", "noteEn": "Clear and a bit slower: 'تفطر' and 'مساعدة طبية فورًا'.", "digits": false, "words": 8}, {"n": 11, "beat": 4, "ar": "ولو الأعراض شديدة: في مصر إسعاف واحد اتنين تلاتة،", "en": "If symptoms are severe: Egypt ambulance 123,", "approxSeconds": 3.6, "note": "أرقام الطوارئ: اقرأ الأرقام رقم رقم «واحد.. اتنين.. تلاتة» (1-2-3)، مش «مية تلاتة وعشرين». ابطّئ هنا.", "noteEn": "Emergency number: read digit by digit, 'واحد اتنين تلاتة' (1-2-3), NOT 'مية تلاتة وعشرين' (one hundred twenty-three). Slow down.", "digits": true, "words": 9}, {"n": 12, "beat": 4, "ar": "وفي كندا وأمريكا تسعة واحد واحد.", "en": "Canada and US 911.", "approxSeconds": 2.9, "note": "أرقام الطوارئ: اقرأ الأرقام رقم رقم «تسعة.. واحد.. واحد» (9-1-1)، مش «تسعمية وأحد عشر». ابطّئ هنا.", "noteEn": "Emergency number: read digit by digit, 'تسعة واحد واحد' (9-1-1), NOT 'تسعمية وأحد عشر' (nine hundred eleven). Slow down.", "digits": true, "words": 6}, {"n": 13, "beat": 5, "ar": "وماتغيّرش دواك لوحدك. اسأل دكتورك دلوقتي،", "en": "Don't change your medicine on your own. Ask your doctor now,", "approxSeconds": 3.0, "note": "نبرة دافية وجادة. وقفة صغيرة بعد «لوحدك».", "noteEn": "Warm and serious. Small pause after 'لوحدك'.", "digits": false, "words": 6}, {"n": 14, "beat": 5, "ar": "حتى لو رمضان قرّب: إمتى أعمل التقييم،", "en": "even if Ramadan is close: when should I be assessed,", "approxSeconds": 3.1, "note": "وقفة صغيرة عند النقطتين، وبعدها السؤال الأول بنبرة سؤال حقيقية.", "noteEn": "Small pause at the colon, then the first question in a real questioning tone.", "digits": false, "words": 7}, {"n": 15, "beat": 5, "ar": "وعلاجي محتاج يتعدّل ولا لأ؟", "en": "and does my treatment need adjusting?", "approxSeconds": 2.9, "note": "آخر سطر: سؤال دافي ومفتوح (ده الـ call to action الوحيد). اسكت ثانيتين بعد ما تخلص.", "noteEn": "Last line: a warm, open question (the only call to action). Hold about 2 seconds of silence after it.", "digits": false, "words": 5}]</script>
+<script>
+(function(){
+  var L = JSON.parse(document.getElementById('lines-data').textContent);
+  var tp = document.getElementById('tp'), arEl = document.getElementById('tpAr'),
+      noteEl = document.getElementById('tpNote'), enEl = document.getElementById('tpEn'),
+      cnt = document.getElementById('tpCount'), bar = document.getElementById('tpBar'),
+      prev = document.getElementById('tpPrev'), next = document.getElementById('tpNext'),
+      opener = null, i = 0, size = 44, wake = null;
+
+  function show(){
+    var x = L[i];
+    arEl.textContent = x.ar;
+    noteEl.textContent = x.note;
+    noteEl.className = 'tpnote' + (x.digits ? ' digits' : '');
+    enEl.textContent = x.en;
+    cnt.textContent = (i + 1) + ' / ' + L.length;
+    bar.style.width = (((i + 1) / L.length) * 100) + '%';
+    prev.disabled = (i === 0);
+    next.textContent = (i === L.length - 1) ? 'خلصنا ✓' : 'التالي';
+    arEl.style.setProperty('--tpsize', size + 'px');
+    tp.querySelector('.tpbody').scrollTop = 0;
+  }
+  function getWake(){
+    try { if ('wakeLock' in navigator) navigator.wakeLock.request('screen').then(function(l){ wake = l; }).catch(function(){}); } catch(e){}
+  }
+  function dropWake(){ try { if (wake) { wake.release(); wake = null; } } catch(e){} }
+  function openTp(idx, from){
+    opener = from || null; i = idx || 0; tp.hidden = false;
+    document.body.style.overflow = 'hidden'; show(); getWake(); next.focus();
+  }
+  function closeTp(){
+    tp.hidden = true; document.body.style.overflow = ''; dropWake();
+    if (opener) { try { opener.focus(); } catch(e){} }
+  }
+  function go(d){
+    var n = i + d;
+    if (n >= L.length) { closeTp(); return; }
+    if (n < 0) return;
+    i = n; show();
+  }
+  function setSize(d){ size = Math.max(28, Math.min(80, size + d)); arEl.style.setProperty('--tpsize', size + 'px'); }
+
+  document.getElementById('tpOpen').addEventListener('click', function(e){ openTp(0, e.currentTarget); });
+  Array.prototype.forEach.call(document.querySelectorAll('button.from'), function(b){
+    b.addEventListener('click', function(e){ openTp(parseInt(b.getAttribute('data-i'), 10) || 0, e.currentTarget); });
+  });
+  document.getElementById('tpClose').addEventListener('click', closeTp);
+  prev.addEventListener('click', function(){ go(-1); });
+  next.addEventListener('click', function(){ go(1); });
+  document.getElementById('tpMinus').addEventListener('click', function(){ setSize(-4); });
+  document.getElementById('tpPlus').addEventListener('click', function(){ setSize(4); });
+  document.addEventListener('visibilitychange', function(){ if (!tp.hidden && document.visibilityState === 'visible') getWake(); });
+  document.addEventListener('keydown', function(e){
+    if (tp.hidden) return;
+    var k = e.key;
+    if (k === 'Escape') { closeTp(); }
+    else if (k === 'ArrowLeft' || k === 'ArrowDown' || k === 'PageDown' || k === ' ') { e.preventDefault(); go(1); }
+    else if (k === 'ArrowRight' || k === 'ArrowUp' || k === 'PageUp') { e.preventDefault(); go(-1); }
+  });
+})();
+</script>
+</body>
+</html>

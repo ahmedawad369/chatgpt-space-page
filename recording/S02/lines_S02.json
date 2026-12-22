@@ -1,0 +1,145 @@
+[
+ {
+  "n": 1,
+  "beat": 1,
+  "ar": "إزاي تعرف السكتة الدماغية؟",
+  "en": "How to recognize a stroke?",
+  "approxSeconds": 1.7,
+  "note": "الهوك: سؤال مباشر للمشاهد، بنبرة هادية وواثقة. وقفة صغيرة بعد علامة الاستفهام.",
+  "noteEn": "Hook: a direct question to the viewer, calm and confident. Small pause after the question mark.",
+  "digits": false,
+  "words": 4
+ },
+ {
+  "n": 2,
+  "beat": 1,
+  "ar": "أكتر علاماتها شيوعًا في كلمة… فاست.",
+  "en": "Most common signs, in one word: FAST.",
+  "approxSeconds": 2.6,
+  "note": "وقفة صغيرة عند الـ«…» بعد «كلمة»، وبعدها «فاست» بوضوح. اقرأ «فاست» ككلمة واحدة (زي fast) مش حروف.",
+  "noteEn": "Small pause at the '…' after 'كلمة', then say 'فاست' clearly. Read 'فاست' as one word (like 'fast'), not as spelled letters.",
+  "digits": false,
+  "words": 6
+ },
+ {
+  "n": 3,
+  "beat": 2,
+  "ar": "لو الوش بينزل… أو دراع مش بيترفع…",
+  "en": "If the face droops… or an arm won't lift…",
+  "approxSeconds": 3.0,
+  "note": "نبرة واضحة وهادية. وقفة قصيرة عند كل «…»، و«الوش» و«دراع» بوضوح، واحدة واحدة.",
+  "noteEn": "Clear, calm tone. Short pause at each '…'. Say 'الوش' and 'دراع' clearly, one sign at a time.",
+  "digits": false,
+  "words": 7
+ },
+ {
+  "n": 4,
+  "beat": 2,
+  "ar": "أو الكلام مش واضح أو متلخبط… اطلب الإسعاف حالًا.",
+  "en": "or speech is unclear or jumbled… call the ambulance right now.",
+  "approxSeconds": 3.9,
+  "note": "وقفة قصيرة عند الـ«…»، وبعدها «اطلب الإسعاف حالًا» بحسم ووضوح، من غير تخويف.",
+  "noteEn": "Short pause at the '…', then 'اطلب الإسعاف حالًا' firm and clear, not alarming.",
+  "digits": false,
+  "words": 9
+ },
+ {
+  "n": 5,
+  "beat": 3,
+  "ar": "فاست مش كل العلامات…",
+  "en": "FAST isn't every sign…",
+  "approxSeconds": 1.7,
+  "note": "«فاست» ككلمة واحدة مش حروف. وقفة قصيرة عند الـ«…».",
+  "noteEn": "'فاست' as one word, not letters. Short pause at the '…'.",
+  "digits": false,
+  "words": 4
+ },
+ {
+  "n": 6,
+  "beat": 3,
+  "ar": "وكمان صداع شديد مفاجئ، غالبًا مع علامات تانية… واطلب الإسعاف برضه.",
+  "en": "also a sudden severe headache, usually with other signs… call the ambulance for these too.",
+  "approxSeconds": 4.8,
+  "note": "«مفاجئ» و«غالبًا مع علامات تانية» بوضوح زي ما هم مكتوبين. وقفة صغيرة عند الـ«…»، وبعدها «اطلب الإسعاف برضه» بثقة.",
+  "noteEn": "Say 'مفاجئ' and 'غالبًا مع علامات تانية' clearly, exactly as written. Small pause at the '…', then 'اطلب الإسعاف برضه' with confidence.",
+  "digits": false,
+  "words": 11
+ },
+ {
+  "n": 7,
+  "beat": 4,
+  "ar": "في مصر الإسعاف واحد اتنين تلاتة…",
+  "en": "In Egypt the ambulance is 123…",
+  "approxSeconds": 2.6,
+  "note": "رقم طوارئ: اقرأه رقم رقم وببطء «واحد.. اتنين.. تلاتة» (1-2-3)، مش «مية تلاتة وعشرين».",
+  "noteEn": "Emergency number: read digit by digit, slowly, 'واحد اتنين تلاتة' (1-2-3), NOT 'مية تلاتة وعشرين' (one hundred twenty-three).",
+  "digits": true,
+  "words": 6
+ },
+ {
+  "n": 8,
+  "beat": 4,
+  "ar": "وفي كندا وأمريكا تسعة واحد واحد.",
+  "en": "In Canada and the US it's 911.",
+  "approxSeconds": 2.6,
+  "note": "رقم طوارئ: اقرأه رقم رقم وببطء «تسعة.. واحد.. واحد» (9-1-1)، مش «تسعمية وأحد عشر».",
+  "noteEn": "Emergency number: read digit by digit, slowly, 'تسعة واحد واحد' (9-1-1), NOT 'تسعمية وأحد عشر' (nine hundred eleven).",
+  "digits": true,
+  "words": 6
+ },
+ {
+  "n": 9,
+  "beat": 5,
+  "ar": "كل دقيقة بتفرق… ما تسوقش بنفسك…",
+  "en": "Every minute counts… Don't drive yourself…",
+  "approxSeconds": 2.6,
+  "note": "نبرة جادة ودافية، من غير توتر. وقفة عند كل «…»، و«ما تسوقش» (من السواقة) بوضوح قبل «بنفسك».",
+  "noteEn": "Serious but warm, no alarm. Pause at each '…'. Say 'ما تسوقش' (from driving) clearly before 'بنفسك'.",
+  "digits": false,
+  "words": 6
+ },
+ {
+  "n": 10,
+  "beat": 5,
+  "ar": "في كندا الإسعاف بياخدك لمستشفى فيها رعاية عاجلة للسكتة.",
+  "en": "In Canada, the ambulance takes you to a hospital with urgent stroke care.",
+  "approxSeconds": 3.9,
+  "note": "نبرة هادية ومطمئنة. «في كندا» بوضوح، و«رعاية السكتة العاجلة» واضحة وبدون استعجال.",
+  "noteEn": "Calm and reassuring. Say 'في كندا' clearly, and 'رعاية السكتة العاجلة' clearly, without rushing.",
+  "digits": false,
+  "words": 9
+ },
+ {
+  "n": 11,
+  "beat": 6,
+  "ar": "وحتى لو العلامات راحت بعد دقايق…",
+  "en": "Even if signs pass after a few minutes…",
+  "approxSeconds": 2.6,
+  "note": "بجدية هادية. «حتى لو العلامات راحت» و«بعد دقايق» بوضوح، ووقفة قصيرة عند الـ«…».",
+  "noteEn": "Calm seriousness. Say 'حتى لو العلامات راحت' and 'بعد دقايق' clearly, with a short pause at the '…'.",
+  "digits": false,
+  "words": 6
+ },
+ {
+  "n": 12,
+  "beat": 6,
+  "ar": "ما تستناش، واطلب الإسعاف برضه.",
+  "en": "don't wait: call the ambulance anyway.",
+  "approxSeconds": 2.2,
+  "note": "وقفة صغيرة بعد «ما تستناش»، وبعدها «اطلب الإسعاف برضه» بحسم ودفا، من غير تخويف.",
+  "noteEn": "Small pause after 'ما تستناش', then 'اطلب الإسعاف برضه' firm and warm, not alarming.",
+  "digits": false,
+  "words": 5
+ },
+ {
+  "n": 13,
+  "beat": 7,
+  "ar": "خد سكرين شوت للكارت ده وابعته لحد في عيلتك.",
+  "en": "Screenshot this card and send it to someone in your family.",
+  "approxSeconds": 3.9,
+  "note": "آخر سطر: نبرة دافية وودودة (ده الـ call to action الوحيد). اسكت ثانيتين بعد ما تخلص.",
+  "noteEn": "Last line: warm and friendly (the only call to action). Hold about 2 seconds of silence after it.",
+  "digits": false,
+  "words": 9
+ }
+]

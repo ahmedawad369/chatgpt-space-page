@@ -1,0 +1,426 @@
+{
+  "pack": "S06",
+  "items": [
+    {
+      "line": 1,
+      "word": "معندكش",
+      "kind": "vowel_stress",
+      "meaning_intended": "you do not have (m.)",
+      "egyptian_reading": "مَعَنْدَكْش",
+      "ipa": "/maʕanˈdakʃ/",
+      "why": "Colloquial negated form ma+ʕandak+sh; Standard TTS would say ʕinda/ʕindak; Egyptian has ʕandak with a, final -sh clitic, stress on the superheavy last syllable.",
+      "confidence": "medium"
+    },
+    {
+      "line": 1,
+      "word": "قلب",
+      "kind": "qaaf",
+      "meaning_intended": "heart",
+      "egyptian_reading": "أَلْب",
+      "ipa": "/ˈʔalb/",
+      "why": "Colloquial word: Egyptian qaaf is a glottal stop, TTS says [qalb].",
+      "confidence": "high"
+    },
+    {
+      "line": 2,
+      "word": "أسبرين",
+      "kind": "loanword",
+      "meaning_intended": "aspirin",
+      "egyptian_reading": "أَسْبِرِين",
+      "ipa": "/ʔasbiˈriːn/",
+      "why": "Drug name; Cairene stress falls on the final superheavy syllable.",
+      "confidence": "medium"
+    },
+    {
+      "line": 2,
+      "word": "يوم",
+      "kind": "vowel_stress",
+      "meaning_intended": "day",
+      "egyptian_reading": "يُوم",
+      "ipa": "/joːm/",
+      "why": "Standard TTS reads yawm (aw diphthong); Egyptian is yoom with long o.",
+      "confidence": "high"
+    },
+    {
+      "line": 3,
+      "word": "بتقول",
+      "kind": "qaaf",
+      "meaning_intended": "says (f./impersonal)",
+      "egyptian_reading": "بِتْأُول",
+      "ipa": "/biˈtʔuːl/",
+      "why": "Colloquial verb: qaaf becomes glottal stop (bit-ool); TTS would say bitaqūl.",
+      "confidence": "high"
+    },
+    {
+      "line": 4,
+      "word": "الفايدة",
+      "kind": "vowel_stress",
+      "meaning_intended": "the benefit",
+      "egyptian_reading": "الفَايْدَة",
+      "ipa": "/elˈfaːjda/",
+      "why": "Colloquial spelling of فائدة; Egyptian faayda (no vowel between y and d), article el-; TTS may insert -i- (fāyida).",
+      "confidence": "medium"
+    },
+    {
+      "line": 4,
+      "word": "بتتعادل",
+      "kind": "vowel_stress",
+      "meaning_intended": "balances out",
+      "egyptian_reading": "بِتِتْعَادِل",
+      "ipa": "/bititˈʕaːdil/",
+      "why": "Colloquial form VI imperfect with bi- prefix; TTS may vocalise as a Standard tataʕādal; stress on the long syllable.",
+      "confidence": "medium"
+    },
+    {
+      "line": 4,
+      "word": "تقريبًا",
+      "kind": "qaaf",
+      "meaning_intended": "roughly",
+      "egyptian_reading": "تَأْرِيبًا",
+      "ipa": "/taʔˈriːban/",
+      "why": "Egyptian qaaf is a glottal stop even in this adverb (ta-reeban); TTS says taqrīban with [q].",
+      "confidence": "high"
+    },
+    {
+      "line": 5,
+      "word": "مثلًا",
+      "kind": "th_dh_zh",
+      "meaning_intended": "for example",
+      "egyptian_reading": "مَسَلًا",
+      "ipa": "/ˈmasalan/",
+      "why": "Standard loan: Egyptian th becomes s (masalan); TTS would read [θ] (mathalan).",
+      "confidence": "high"
+    },
+    {
+      "line": 5,
+      "word": "تسعتاشر",
+      "kind": "vowel_stress",
+      "meaning_intended": "nineteen",
+      "egyptian_reading": "تِسْعَتَاشَر",
+      "ipa": "/tisʕaˈtaːʃar/",
+      "why": "Colloquial numeral, not Standard; TTS may mangle the vowels; Egyptian is tis3a-taashar with stress on taa.",
+      "confidence": "medium"
+    },
+    {
+      "line": 5,
+      "word": "معندهمش",
+      "kind": "vowel_stress",
+      "meaning_intended": "they do not have",
+      "egyptian_reading": "مَعَنْدُهُمْش",
+      "ipa": "/maʕandoˈhomʃ/",
+      "why": "Colloquial negated ma+ʕandohom+sh; Standard would be ʕindahum; stress on the superheavy final syllable.",
+      "confidence": "medium"
+    },
+    {
+      "line": 5,
+      "word": "قلب",
+      "kind": "qaaf",
+      "meaning_intended": "heart",
+      "egyptian_reading": "أَلْب",
+      "ipa": "/ˈʔalb/",
+      "why": "Colloquial word: qaaf becomes a glottal stop.",
+      "confidence": "high"
+    },
+    {
+      "line": 6,
+      "word": "الأسبرين",
+      "kind": "loanword",
+      "meaning_intended": "the aspirin",
+      "egyptian_reading": "الأَسْبِرِين",
+      "ipa": "/elʔasbiˈriːn/",
+      "why": "Drug name with article el-; final-syllable stress.",
+      "confidence": "medium"
+    },
+    {
+      "line": 6,
+      "word": "زوّد",
+      "kind": "vowel_stress",
+      "meaning_intended": "increased",
+      "egyptian_reading": "زَوِّد",
+      "ipa": "/ˈzawwid/",
+      "why": "Egyptian form II perfect is zawwid; TTS would read Standard zawwada.",
+      "confidence": "medium"
+    },
+    {
+      "line": 6,
+      "word": "خلال",
+      "kind": "vowel_stress",
+      "meaning_intended": "during",
+      "egyptian_reading": "خِلَال",
+      "ipa": "/xiˈlaːl/",
+      "why": "Standard TTS tends to add the case vowel (khilāla); Egyptian is khilaal with no ending.",
+      "confidence": "medium"
+    },
+    {
+      "line": 6,
+      "word": "حوالي",
+      "kind": "vowel_stress",
+      "meaning_intended": "about / around",
+      "egyptian_reading": "حَوَالِي",
+      "ipa": "/ħaˈwaːli/",
+      "why": "Standard hawālay vs Egyptian ha-waa-li with short final i and stress on waa.",
+      "confidence": "medium"
+    },
+    {
+      "line": 6,
+      "word": "خمس",
+      "kind": "homograph",
+      "meaning_intended": "five (as in five years)",
+      "egyptian_reading": "خَمَس",
+      "ipa": "/ˈxamas/",
+      "why": "Unvowelled خمس can be khums (a fifth) or khams; Egyptian before a noun is khamas.",
+      "confidence": "medium"
+    },
+    {
+      "line": 7,
+      "word": "فاصلة",
+      "kind": "vowel_stress",
+      "meaning_intended": "decimal point (comma)",
+      "egyptian_reading": "فَاصْلَة",
+      "ipa": "/ˈfaːsˤla/",
+      "why": "TTS may say fāṣila with an extra vowel; Egyptian is faasla.",
+      "confidence": "medium"
+    },
+    {
+      "line": 7,
+      "word": "تمانية",
+      "kind": "vowel_stress",
+      "meaning_intended": "eight",
+      "egyptian_reading": "تَمَانْيَة",
+      "ipa": "/taˈmanja/",
+      "why": "Colloquial numeral; Egyptian is tamanya with stress on ma, not Standard thamāniya.",
+      "confidence": "medium"
+    },
+    {
+      "line": 7,
+      "word": "المية",
+      "kind": "homograph",
+      "meaning_intended": "the hundred (percent)",
+      "egyptian_reading": "الْمِيَّة",
+      "ipa": "/elˈmijja/",
+      "why": "Homograph of الميّة (the water, el-mayya); here it is miyya (hundred); wrong reading would say water.",
+      "confidence": "high"
+    },
+    {
+      "line": 8,
+      "word": "مقابل",
+      "kind": "qaaf",
+      "meaning_intended": "versus / against",
+      "egyptian_reading": "مُأَابِل",
+      "ipa": "/muˈʔaːbil/",
+      "why": "Qaaf becomes a glottal stop in colloquial speech (mu-aabil); TTS says muqābil. Some speakers keep [q] here, so medium.",
+      "confidence": "medium"
+    },
+    {
+      "line": 8,
+      "word": "اتنين",
+      "kind": "vowel_stress",
+      "meaning_intended": "two",
+      "egyptian_reading": "إِتْنِين",
+      "ipa": "/ʔitˈneːn/",
+      "why": "Standard TTS says itnayn/ithnayn; Egyptian is itneen with e: and final stress.",
+      "confidence": "high"
+    },
+    {
+      "line": 8,
+      "word": "فاصلة",
+      "kind": "vowel_stress",
+      "meaning_intended": "decimal point (comma)",
+      "egyptian_reading": "فَاصْلَة",
+      "ipa": "/ˈfaːsˤla/",
+      "why": "TTS may say fāṣila; Egyptian is faasla.",
+      "confidence": "medium"
+    },
+    {
+      "line": 8,
+      "word": "تمانية",
+      "kind": "vowel_stress",
+      "meaning_intended": "eight",
+      "egyptian_reading": "تَمَانْيَة",
+      "ipa": "/taˈmanja/",
+      "why": "Colloquial numeral; Egyptian tamanya.",
+      "confidence": "medium"
+    },
+    {
+      "line": 9,
+      "word": "الحبة",
+      "kind": "vowel_stress",
+      "meaning_intended": "the pill",
+      "egyptian_reading": "الحَبَّة",
+      "ipa": "/elˈħabba/",
+      "why": "Gemination is not written; TTS may read it as one b (ħaba); Egyptian is ħabba.",
+      "confidence": "medium"
+    },
+    {
+      "line": 9,
+      "word": "البلاسيبو",
+      "kind": "loanword",
+      "meaning_intended": "the placebo",
+      "egyptian_reading": "البْلَاسِيبُو",
+      "ipa": "/elblaˈsiːbo/",
+      "why": "Loanword: TTS tends to read a final long ū; Egyptian ends in short o, stress on sii.",
+      "confidence": "medium"
+    },
+    {
+      "line": 10,
+      "word": "جتلك",
+      "kind": "geem",
+      "meaning_intended": "it came to you / you had",
+      "egyptian_reading": "جَتْلَك",
+      "ipa": "/ˈɡatlak/",
+      "why": "Egyptian jeem is [ɡ]; colloquial verb gat plus lak, not Standard.",
+      "confidence": "high"
+    },
+    {
+      "line": 10,
+      "word": "قلبية",
+      "kind": "qaaf",
+      "meaning_intended": "cardiac (heart attack)",
+      "egyptian_reading": "أَلْبِيَّة",
+      "ipa": "/ʔalˈbejːa/",
+      "why": "Qaaf becomes a glottal stop; feminine nisba -iyya is -eyya in Egyptian.",
+      "confidence": "high"
+    },
+    {
+      "line": 10,
+      "word": "جلطة",
+      "kind": "geem",
+      "meaning_intended": "clot / stroke",
+      "egyptian_reading": "جَلْطَة",
+      "ipa": "/ˈɡalta/",
+      "why": "Egyptian jeem is [ɡ] (galta), not [dʒ].",
+      "confidence": "high"
+    },
+    {
+      "line": 10,
+      "word": "قبل",
+      "kind": "qaaf",
+      "meaning_intended": "before",
+      "egyptian_reading": "أَبْل",
+      "ipa": "/ˈʔabl/",
+      "why": "Colloquial preposition: qaaf becomes a glottal stop and no case ending (abl, not qabla).",
+      "confidence": "high"
+    },
+    {
+      "line": 10,
+      "word": "كده",
+      "kind": "other",
+      "meaning_intended": "like that",
+      "egyptian_reading": "كِدَه",
+      "ipa": "/ˈkeda/",
+      "why": "Colloquial word; a Standard-biased TTS may guess kadah/kudah; Egyptian is keda.",
+      "confidence": "medium"
+    },
+    {
+      "line": 11,
+      "word": "والأسبرين",
+      "kind": "loanword",
+      "meaning_intended": "and the aspirin",
+      "egyptian_reading": "وِلأَسْبِرِين",
+      "ipa": "/welʔasbiˈriːn/",
+      "why": "Prefixed form needs its own entry; w+el+aspirin, final-syllable stress.",
+      "confidence": "medium"
+    },
+    {
+      "line": 11,
+      "word": "بيفيد",
+      "kind": "vowel_stress",
+      "meaning_intended": "benefits / helps",
+      "egyptian_reading": "بِيْفِيد",
+      "ipa": "/bijˈfiːd/",
+      "why": "Colloquial bi+yifiid contracted; Standard TTS reads biyufīd or bayfīd.",
+      "confidence": "medium"
+    },
+    {
+      "line": 11,
+      "word": "كتير",
+      "kind": "vowel_stress",
+      "meaning_intended": "many",
+      "egyptian_reading": "كِتِير",
+      "ipa": "/kiˈtiːr/",
+      "why": "Colloquial spelling of كثير with t; TTS reads katīr; Egyptian kiteer with final stress.",
+      "confidence": "high"
+    },
+    {
+      "line": 12,
+      "word": "تبدأش",
+      "kind": "vowel_stress",
+      "meaning_intended": "do not start (you)",
+      "egyptian_reading": "تِبْدَأْش",
+      "ipa": "/tibˈdaʔʃ/",
+      "why": "Negated colloquial verb tibda-sh with final -sh clitic; Standard TTS would read tabdaʔu/tabdaʔsh.",
+      "confidence": "medium"
+    },
+    {
+      "line": 12,
+      "word": "الأسبرين",
+      "kind": "loanword",
+      "meaning_intended": "the aspirin",
+      "egyptian_reading": "الأَسْبِرِين",
+      "ipa": "/elʔasbiˈriːn/",
+      "why": "Drug name; final-syllable stress.",
+      "confidence": "medium"
+    },
+    {
+      "line": 12,
+      "word": "توقفه",
+      "kind": "homograph",
+      "meaning_intended": "you stop it",
+      "egyptian_reading": "تِوَقَّفُه",
+      "ipa": "/tiˈwaʔʔafu/",
+      "why": "Unvowelled form can be read as the noun tawaqquf-uh (his stopping) or Standard tūqifuh; here it is Egyptian form II verb tiwaʔʔaf + u with ʔ for qaaf.",
+      "confidence": "medium"
+    },
+    {
+      "line": 13,
+      "word": "دكتورك",
+      "kind": "loanword",
+      "meaning_intended": "your doctor",
+      "egyptian_reading": "دُكْتُورَك",
+      "ipa": "/dokˈtoːrak/",
+      "why": "Loanword: Egyptian doktoor with long o, masculine -ak; TTS says duktūr and may guess -ik/-ika.",
+      "confidence": "medium"
+    },
+    {
+      "line": 13,
+      "word": "القلب",
+      "kind": "qaaf",
+      "meaning_intended": "the heart",
+      "egyptian_reading": "الأَلْب",
+      "ipa": "/elˈʔalb/",
+      "why": "Colloquial word: qaaf becomes a glottal stop.",
+      "confidence": "high"
+    },
+    {
+      "line": 13,
+      "word": "عندي",
+      "kind": "vowel_stress",
+      "meaning_intended": "I have / in my view",
+      "egyptian_reading": "عَنْدِي",
+      "ipa": "/ˈʕandi/",
+      "why": "Standard ʕindī vs Egyptian ʕandi with short final vowel.",
+      "confidence": "high"
+    },
+    {
+      "line": 13,
+      "word": "قد",
+      "kind": "homograph",
+      "meaning_intended": "how much (as in how high)",
+      "egyptian_reading": "أَدّ",
+      "ipa": "/ʔadd/",
+      "why": "Standard particle qad vs Egyptian ʔadd (size/extent) in \"ʔadd eh\"; reading qad would be wrong.",
+      "confidence": "high"
+    },
+    {
+      "line": 13,
+      "word": "إيه",
+      "kind": "vowel_stress",
+      "meaning_intended": "what",
+      "egyptian_reading": "إِيه",
+      "ipa": "/ʔeːh/",
+      "why": "Standard TTS says ʔīh; Egyptian is eh with e:.",
+      "confidence": "medium"
+    }
+  ],
+  "notes": "Audited all 13 lines token by token. No jeem occurs other than جتلك and جلطة (line 10); the phrase 'ما تسوقش' is not in S06. Deliberately skipped as fine for any Arabic TTS or too weak to risk a wrong IPA: لو معندكش-type ordinary words (مرض, شرايين, تاخد, كل, مع, ناس, منهم, روتيني, مش, لأ, يعني, ولا), and optional lower-yield words: الكندية (Egyptian /elkanaˈdejːa/), الوهمية (/elwahˈmejːa/), خطر (/ˈxatˤar/ - TTS may add a case ending), مختلف (/moxˈtalif/), الإرشادات, النزيف, تلاتة. Confidence medium items rest on Egyptian stress/vowel conventions (Cairene stress: final superheavy syllable, else heavy penult, else antepenult) and a native check is advisable, especially تسعتاشر, تمانية, مقابل, البلاسيبو, توقفه. Prefixed forms (والأسبرين, الأسبرين, القلب) are separate entries since the dictionary matches whole tokens."
+}

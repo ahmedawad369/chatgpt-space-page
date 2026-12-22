@@ -1,0 +1,326 @@
+{
+ "pack": "S08",
+ "items": [
+  {
+   "line": 2,
+   "word": "وبتتغير",
+   "kind": "vowel_stress",
+   "meaning_intended": "and it changes",
+   "egyptian_reading": "وِبِتِتْغَيَّر",
+   "ipa": "/webititˈɣajjar/",
+   "why": "Colloquial bi- imperfect of a form-V verb with doubled shadda letter; Standard-trained TTS may vocalise wa-bitataɣayyar. Egyptian: we-bititɣayyar, stress on ɣay.",
+   "confidence": "medium"
+  },
+  {
+   "line": 2,
+   "word": "سن",
+   "kind": "homograph",
+   "meaning_intended": "age (sinn)",
+   "egyptian_reading": "سِنّ",
+   "ipa": "/sinn/",
+   "why": "Unvowelled homograph (sinn age/tooth, sann to enact, letter name sin); the key fact of the line is the age, so pin the geminate sinn.",
+   "confidence": "medium"
+  },
+  {
+   "line": 4,
+   "word": "تمنتاشر",
+   "kind": "vowel_stress",
+   "meaning_intended": "eighteen",
+   "egyptian_reading": "تَمَنْتَاشَر",
+   "ipa": "/tamanˈtaːʃar/",
+   "why": "Colloquial teen numeral, not Standard (thamaniyata ashar); TTS may mangle vowels; Egyptian tamantaashar with stress on taa.",
+   "confidence": "medium"
+  },
+  {
+   "line": 4,
+   "word": "نوم",
+   "kind": "vowel_stress",
+   "meaning_intended": "sleep",
+   "egyptian_reading": "نُوم",
+   "ipa": "/ˈnoːm/",
+   "why": "Standard TTS says nawm (aw diphthong); Egyptian is noom with long o.",
+   "confidence": "high"
+  },
+  {
+   "line": 4,
+   "word": "كويس",
+   "kind": "vowel_stress",
+   "meaning_intended": "good, fine",
+   "egyptian_reading": "كِوَيِّس",
+   "ipa": "/kɪˈwajjis/",
+   "why": "Colloquial adjective; Standard TTS guesses kawīs/kuways; Egyptian kewayyis with geminate yy, stress on way.",
+   "confidence": "high"
+  },
+  {
+   "line": 4,
+   "word": "بانتظام",
+   "kind": "th_dh_zh",
+   "meaning_intended": "regularly",
+   "egyptian_reading": "بِانْتِظَام",
+   "ipa": "/bentiˈzˤaːm/",
+   "why": "Standard loan with ظ: TTS says [ðˤ]; Egyptian realises it as emphatic z, with bi- prefix before ent- giving ben-ti-zaam; stress on final superheavy syllable.",
+   "confidence": "high"
+  },
+  {
+   "line": 5,
+   "word": "لتمان",
+   "kind": "vowel_stress",
+   "meaning_intended": "to eight",
+   "egyptian_reading": "لِتَمَان",
+   "ipa": "/letaˈmaːn/",
+   "why": "Colloquial numeral eight in construct form (tamaan), not Standard thamaan/thamāniya; prefix le-; stress on the final superheavy syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 6,
+   "word": "النوم",
+   "kind": "vowel_stress",
+   "meaning_intended": "the sleep",
+   "egyptian_reading": "النُّوم",
+   "ipa": "/enˈnoːm/",
+   "why": "Standard TTS says an-nawm (aw diphthong); Egyptian en-noom, lam assimilated, stress on the final superheavy syllable.",
+   "confidence": "high"
+  },
+  {
+   "line": 6,
+   "word": "وجمعية",
+   "kind": "geem",
+   "meaning_intended": "and the society (association)",
+   "egyptian_reading": "وِجَمْعِيَّة",
+   "ipa": "/weɡamʕeˈjːa/",
+   "why": "Egyptian jeem is hard g: we-gamʕeyya, not wa-jamʕiyya; prefixed form needs its own entry (the owner already heard this error).",
+   "confidence": "high"
+  },
+  {
+   "line": 6,
+   "word": "أبحاث",
+   "kind": "th_dh_zh",
+   "meaning_intended": "research",
+   "egyptian_reading": "أَبْحَاس",
+   "ipa": "/ʔabˈħaːs/",
+   "why": "Standard word with ث: TTS says abḥāth with [θ]; Egyptian says abhaas (th becomes s); stress on final superheavy syllable.",
+   "confidence": "high"
+  },
+  {
+   "line": 6,
+   "word": "النوم",
+   "kind": "vowel_stress",
+   "meaning_intended": "the sleep",
+   "egyptian_reading": "النُّوم",
+   "ipa": "/enˈnoːm/",
+   "why": "Standard TTS says an-nawm (aw diphthong); Egyptian en-noom, lam assimilated, stress on the final superheavy syllable.",
+   "confidence": "high"
+  },
+  {
+   "line": 6,
+   "word": "بيقولوا",
+   "kind": "qaaf",
+   "meaning_intended": "they say",
+   "egyptian_reading": "بِيْأُولُوا",
+   "ipa": "/biˈʔuːlu/",
+   "why": "Colloquial verb: qaaf becomes glottal stop (bi-oolu); TTS would say biyaquluuna/biqūlū with [q]; final -uu shortens.",
+   "confidence": "high"
+  },
+  {
+   "line": 7,
+   "word": "النوم",
+   "kind": "vowel_stress",
+   "meaning_intended": "the sleep",
+   "egyptian_reading": "النُّوم",
+   "ipa": "/enˈnoːm/",
+   "why": "Standard TTS says an-nawm (aw diphthong); Egyptian en-noom, lam assimilated, stress on the final superheavy syllable.",
+   "confidence": "high"
+  },
+  {
+   "line": 7,
+   "word": "أقل",
+   "kind": "qaaf",
+   "meaning_intended": "less",
+   "egyptian_reading": "أَأَلّ",
+   "ipa": "/ʔaˈʔall/",
+   "why": "Everyday comparative: Egyptian qaaf is a glottal stop (a-all), TTS says aqall with [q]; stress on the superheavy final syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 7,
+   "word": "بانتظام",
+   "kind": "th_dh_zh",
+   "meaning_intended": "regularly",
+   "egyptian_reading": "بِانْتِظَام",
+   "ipa": "/bentiˈzˤaːm/",
+   "why": "Standard loan with ظ: TTS says [ðˤ]; Egyptian realises it as emphatic z, with bi- prefix before ent- giving ben-ti-zaam; stress on final superheavy syllable.",
+   "confidence": "high"
+  },
+  {
+   "line": 8,
+   "word": "زي",
+   "kind": "vowel_stress",
+   "meaning_intended": "like, such as",
+   "egyptian_reading": "زَيّ",
+   "ipa": "/zajj/",
+   "why": "Colloquial word for like; unvowelled it can be read as zī (letter name or Standard ziyy uniform); Egyptian is zayy.",
+   "confidence": "medium"
+  },
+  {
+   "line": 8,
+   "word": "والسكر",
+   "kind": "homograph",
+   "meaning_intended": "and diabetes (sugar)",
+   "egyptian_reading": "وِسُّكَّر",
+   "ipa": "/wesˈsokkar/",
+   "why": "Unvowelled homograph (sukkar sugar vs sakar intoxication vs sakkar closed); here sugar/diabetes, Egyptian we-ssokkar with geminate kk and o vowels; stress on sok.",
+   "confidence": "medium"
+  },
+  {
+   "line": 8,
+   "word": "القلب",
+   "kind": "qaaf",
+   "meaning_intended": "the heart",
+   "egyptian_reading": "الْأَلْب",
+   "ipa": "/elˈʔalb/",
+   "why": "Colloquial word: Egyptian qaaf is a glottal stop (el-alb), TTS says al-qalb with [q]; stress on final superheavy syllable.",
+   "confidence": "high"
+  },
+  {
+   "line": 9,
+   "word": "أرقام",
+   "kind": "qaaf",
+   "meaning_intended": "numbers",
+   "egyptian_reading": "أَرْأَام",
+   "ipa": "/ʔarˈʔaːm/",
+   "why": "Colloquial word: Egyptian qaaf is a glottal stop (ar-aam), TTS says arqām with [q]; stress on final superheavy syllable.",
+   "confidence": "high"
+  },
+  {
+   "line": 9,
+   "word": "عامة",
+   "kind": "vowel_stress",
+   "meaning_intended": "general",
+   "egyptian_reading": "عَامَّة",
+   "ipa": "/ˈʕaːmma/",
+   "why": "Unvowelled word with shadda on mim; TTS may drop the gemination (aama); Egyptian aamma with stress on the first syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 9,
+   "word": "مش",
+   "kind": "vowel_stress",
+   "meaning_intended": "not",
+   "egyptian_reading": "مِش",
+   "ipa": "/miʃ/",
+   "why": "Colloquial negation; unvowelled it may be voiced mash/mush; Egyptian is mish.",
+   "confidence": "medium"
+  },
+  {
+   "line": 10,
+   "word": "نومك",
+   "kind": "vowel_stress",
+   "meaning_intended": "your sleep",
+   "egyptian_reading": "نُومَك",
+   "ipa": "/ˈnoːmak/",
+   "why": "Standard TTS says nawmak (aw diphthong); Egyptian noomak with stress on noo.",
+   "confidence": "high"
+  },
+  {
+   "line": 10,
+   "word": "مستمرة",
+   "kind": "vowel_stress",
+   "meaning_intended": "ongoing",
+   "egyptian_reading": "مُسْتَمِرَّة",
+   "ipa": "/mustaˈmirra/",
+   "why": "Unvowelled word with shadda on ra; TTS may drop the gemination (mustamira); stress on the heavy penult.",
+   "confidence": "medium"
+  },
+  {
+   "line": 10,
+   "word": "عندك",
+   "kind": "vowel_stress",
+   "meaning_intended": "you (m.) have",
+   "egyptian_reading": "عَنْدَك",
+   "ipa": "/ˈʕandak/",
+   "why": "Standard TTS says ʕindaka/ʕindak; Egyptian has ʕandak with a in the first syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 10,
+   "word": "أرق",
+   "kind": "qaaf",
+   "meaning_intended": "insomnia",
+   "egyptian_reading": "أَرَأ",
+   "ipa": "/ˈʔaraʔ/",
+   "why": "Qaaf word: Egyptian glottal stop (ara-) where TTS says araq with [q]; also a homograph of the comparative araqq (thinner), here insomnia.",
+   "confidence": "medium"
+  },
+  {
+   "line": 11,
+   "word": "قلقان",
+   "kind": "qaaf",
+   "meaning_intended": "worried (m.)",
+   "egyptian_reading": "أَلْأَان",
+   "ipa": "/ʔalˈʔaːn/",
+   "why": "Colloquial adjective with two qaafs, both glottal stops (al-aan) in Egyptian; TTS says qalqān with [q]; stress on final superheavy syllable.",
+   "confidence": "high"
+  },
+  {
+   "line": 11,
+   "word": "إنه",
+   "kind": "vowel_stress",
+   "meaning_intended": "that it",
+   "egyptian_reading": "إِنُّه",
+   "ipa": "/ˈʔennu/",
+   "why": "Colloquial complementizer enno with Egyptian -u; Standard TTS says innahu (extra syllable); stress on the geminate heavy syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 11,
+   "word": "قليل",
+   "kind": "qaaf",
+   "meaning_intended": "little, few",
+   "egyptian_reading": "أَلِيل",
+   "ipa": "/ʔaˈliːl/",
+   "why": "Egyptian qaaf is a glottal stop (aleel), TTS says qalīl with [q]; stress on final superheavy syllable.",
+   "confidence": "high"
+  },
+  {
+   "line": 11,
+   "word": "كتير",
+   "kind": "vowel_stress",
+   "meaning_intended": "a lot, too much",
+   "egyptian_reading": "كِتِير",
+   "ipa": "/keˈtiːr/",
+   "why": "Colloquial spelling of kathīr with ت; TTS may say katīr/kathīr; Egyptian is kiteer with stress on the long vowel.",
+   "confidence": "medium"
+  },
+  {
+   "line": 12,
+   "word": "اسأل",
+   "kind": "homograph",
+   "meaning_intended": "ask! (imperative)",
+   "egyptian_reading": "إِسْأَل",
+   "ipa": "/ˈʔesʔal/",
+   "why": "Without hamza on the alif it can be read asʔal (I ask) or asaʔala (he asked); here imperative isʔal (Egyptian es-al).",
+   "confidence": "medium"
+  },
+  {
+   "line": 12,
+   "word": "دكتورك",
+   "kind": "loanword",
+   "meaning_intended": "your doctor",
+   "egyptian_reading": "دُكْتُورَك",
+   "ipa": "/dokˈtoːrak/",
+   "why": "Loanword plus -ak suffix; Standard TTS says duktūrak/diktūrak; Egyptian doktoorak with long o in the stressed syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 12,
+   "word": "نوم",
+   "kind": "vowel_stress",
+   "meaning_intended": "sleep",
+   "egyptian_reading": "نُوم",
+   "ipa": "/ˈnoːm/",
+   "why": "Standard TTS says nawm (aw diphthong); Egyptian is noom with long o.",
+   "confidence": "high"
+  }
+ ],
+ "notes": "Only one token with jeem in this pack (line 6 وجمعية, fits the draft dictionary entry). Deliberately LEFT OUT because Standard reading is acceptable or my Egyptian IPA is uncertain: formal words (الإرشادات, الكندية, الأكاديمية, الأمريكية, تشخيص, مرتبط, مشكلة, بمشاكل, الضغط, الوزن, زيادة), plain numerals (سبع, لتسع, خمسة, وستين, أربعة, وعشرين), كام, تكفيني, ومن, وأكتر. Uncertain, not listed: بتوصي (line 1) may be Form II bitwassi /bitˈwasˤsˤi/ or MSA form IV bitūsi /bitˈuːsˤi/, so I did not guess; ask the owner which he says, and if he says bitwassi add /bitˈwasˤsˤi/. Lower-priority entries (confidence medium) are the gemination ones عامة and مستمرة, plus سن, لتمان, اسأل, زي, مش. Dictionary entries must be whole-token matches; النوم and نوم appear several times but are one entry each."
+}

@@ -1,0 +1,22 @@
+{
+ "pack": "S08",
+ "gen": {
+  "tagAr": "مقدّم وصوت بالذكاء الاصطناعي",
+  "tagEn": "AI-generated presenter & voice",
+  "footer": "معلومات عامة للتثقيف، مش بديل لدكتورك",
+  "credential": "د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)",
+  "desc": "S08 - Read your number: how many hours of sleep do adults need? | Dr. Ahmed Awad - Family Physician | AI-generated presenter and voice"
+ },
+ "beats": [
+  {"beat": 1, "rows": [{"kind": "hero", "text": "نوم البالغين \u206618-64\u2069:\n7 إلى 9 ساعات", "static": true}],
+   "band": {"kind": "src", "text": "Canadian 24-Hour Movement Guidelines (CSEP, 2020)"}},
+  {"beat": 2, "rows": [{"kind": "pill", "text": "إرشادات الحركة على مدار 24 ساعة", "line": 3, "f": 0.1}, {"kind": "hero", "text": "18-64 سنة: نوم كويس بانتظام", "line": 4, "f": 0.05}],
+   "band": {"kind": "src", "text": "Adults aged 18-64 (CSEP, 2020)"}},
+  {"beat": 3, "rows": [{"kind": "pill", "text": "18-64 | 7-9 ساعات", "line": 5, "f": 0.15}, {"kind": "hero", "text": "\u206665+\u2069 | 7-8 ساعات", "line": 5, "f": 0.4}],
+   "band": {"kind": "src", "text": "Adults aged 65 years and older (CSEP, 2020)"}},
+  {"beat": 4, "rows": [{"kind": "hero", "text": "النوم أقل من سبع ساعات بانتظام\nارتباط، مش إثبات سبب", "line": 6, "f": 0.85}, {"kind": "pill", "text": "زيادة الوزن والسكر\nوالضغط العالي وأمراض القلب", "line": 8, "f": 0.3}],
+   "band": {"kind": "src", "text": "Joint consensus statement, 2015 (adults 18-60)"}},
+  {"beat": 5, "rows": [{"kind": "pill", "text": "نومك مشكلة مستمرة؟ | أرق؟", "line": 10, "f": 0.05}, {"kind": "ask", "label": "اسأل دكتورك:", "text": "كام ساعة نوم تكفيني؟", "line": 12, "f": 0.3}],
+   "band": {"kind": "text", "text": "أرقام عامة، مش تشخيص"}}
+ ]
+}

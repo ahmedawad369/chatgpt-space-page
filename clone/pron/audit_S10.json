@@ -1,0 +1,286 @@
+{
+ "pack": "S10",
+ "items": [
+  {
+   "line": 1,
+   "word": "القرفة",
+   "kind": "qaaf",
+   "meaning_intended": "cinnamon",
+   "egyptian_reading": "الْقِرْفَة",
+   "ipa": "/elˈʔerfa/",
+   "why": "Colloquial word: ق=[ʔ] (not [q]); stress on the heavy penult ʔer; the article is el-.",
+   "confidence": "high"
+  },
+  {
+   "line": 1,
+   "word": "والحلبة",
+   "kind": "vowel_stress",
+   "meaning_intended": "and the fenugreek",
+   "egyptian_reading": "وِالْحِلْبَة",
+   "ipa": "/welˈħelba/",
+   "why": "Egyptian ħelba (Standard would give ḥulba/ḥalba); و+ال is we-l-; stress on the heavy penult ħel.",
+   "confidence": "medium"
+  },
+  {
+   "line": 1,
+   "word": "بتعالج",
+   "kind": "geem",
+   "meaning_intended": "(it) treats (cures)",
+   "egyptian_reading": "بِتْعَالِج",
+   "ipa": "/bitˈʕaːleɡ/",
+   "why": "ج=[ɡ]; bi-t- prefix, stress on the long penult ʕaa (Cairene rule).",
+   "confidence": "high"
+  },
+  {
+   "line": 1,
+   "word": "لسه",
+   "kind": "other",
+   "meaning_intended": "still / yet",
+   "egyptian_reading": "لِسَّه",
+   "ipa": "/ˈlissa/",
+   "why": "Purely colloquial word with a final -a, geminate s; a Standard reading would give la-sa-h(u).",
+   "confidence": "medium"
+  },
+  {
+   "line": 2,
+   "word": "فيه",
+   "kind": "homograph",
+   "meaning_intended": "there is / there are (existential)",
+   "egyptian_reading": "فِيهْ",
+   "ipa": "/ˈfiːh/",
+   "why": "Unvowelled it can be read Standard fiːhi (in it); Egyptian gives fiːh for both meanings, with no final vowel.",
+   "confidence": "medium"
+  },
+  {
+   "line": 2,
+   "word": "لقت",
+   "kind": "qaaf",
+   "meaning_intended": "(they) found, fem. sg. agreeing with دراسات",
+   "egyptian_reading": "لَقِتْ",
+   "ipa": "/ˈlaʔet/",
+   "why": "Colloquial verb لقى: ق=[ʔ] (not laqat); stress on the first syllable.",
+   "confidence": "high"
+  },
+  {
+   "line": 3,
+   "word": "القرفة",
+   "kind": "qaaf",
+   "meaning_intended": "cinnamon",
+   "egyptian_reading": "الْقِرْفَة",
+   "ipa": "/elˈʔerfa/",
+   "why": "Same as line 1: ق=[ʔ]; stress on ʔer.",
+   "confidence": "high"
+  },
+  {
+   "line": 3,
+   "word": "لقتش",
+   "kind": "qaaf",
+   "meaning_intended": "did not find (la-ʔet + negative -sh)",
+   "egyptian_reading": "لَقِتْش",
+   "ipa": "/laˈʔetʃ/",
+   "why": "ق=[ʔ] and the final syllable is superheavy, so stress is final. The -sh is the negation suffix: t + ʃ as two sounds, not an affricate. Compare تسوقش /tiˈsuːʔʃ/.",
+   "confidence": "high"
+  },
+  {
+   "line": 4,
+   "word": "ومعظم",
+   "kind": "th_dh_zh",
+   "meaning_intended": "and most of",
+   "egyptian_reading": "وِمُعْظَم",
+   "ipa": "/weˈmuʕzˤam/",
+   "why": "ظ is read zˤ in Egyptian (Standard ðˤ); the ʕ is kept; و before CC is we-; stress on the heavy penult muʕ.",
+   "confidence": "medium"
+  },
+  {
+   "line": 4,
+   "word": "جمعية",
+   "kind": "geem",
+   "meaning_intended": "association (Diabetes Canada = جمعية السكري الكندية)",
+   "egyptian_reading": "جَمْعِيَّة",
+   "ipa": "/ɡamʕeˈjːa/",
+   "why": "ج=[ɡ]; same IPA the task gives for جمعية. Cairene penult stress would more precisely be ɡamˈʕejːa, but the stress mark is kept as the task specified.",
+   "confidence": "high"
+  },
+  {
+   "line": 4,
+   "word": "الكندية",
+   "kind": "homograph",
+   "meaning_intended": "Canadian (fem.)",
+   "egyptian_reading": "الْكَنَدِيَّة",
+   "ipa": "/elkanaˈdejːa/",
+   "why": "Unvowelled it can be taken as al-kindiyya (from Al-Kindi/Kinda). It means Canadian, kanadi, with the stress on the penult dej.",
+   "confidence": "medium"
+  },
+  {
+   "line": 4,
+   "word": "بتقول",
+   "kind": "qaaf",
+   "meaning_intended": "(it/they) say(s)",
+   "egyptian_reading": "بِتْقُول",
+   "ipa": "/bitˈʔuːl/",
+   "why": "Colloquial verb: ق=[ʔ]; the final syllable is superheavy, so stress is final.",
+   "confidence": "high"
+  },
+  {
+   "line": 5,
+   "word": "مفيش",
+   "kind": "vowel_stress",
+   "meaning_intended": "there is no / there isn't",
+   "egyptian_reading": "مَفِيش",
+   "ipa": "/maˈfiːʃ/",
+   "why": "Colloquial contraction of ma+fiːʃ; could be read mufiːsh or with a different vowel; stress on the long vowel.",
+   "confidence": "medium"
+  },
+  {
+   "line": 6,
+   "word": "دوا",
+   "kind": "other",
+   "meaning_intended": "medicine (colloquial for دواء)",
+   "egyptian_reading": "دَوَا",
+   "ipa": "/ˈdawa/",
+   "why": "Colloquial spelling of دواء; read Standard it becomes the long dawaː with a final stress; Egyptian is short, stressed on the first syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 6,
+   "word": "تتداخل",
+   "kind": "vowel_stress",
+   "meaning_intended": "(it) interacts (with)",
+   "egyptian_reading": "تِتْدَاخِل",
+   "ipa": "/titˈdaːxel/",
+   "why": "Form VI in Egyptian is titdaːxel (Standard tatadāxalu); stress on the long penult daa.",
+   "confidence": "medium"
+  },
+  {
+   "line": 7,
+   "word": "والحلبة",
+   "kind": "vowel_stress",
+   "meaning_intended": "and the fenugreek",
+   "egyptian_reading": "وِالْحِلْبَة",
+   "ipa": "/welˈħelba/",
+   "why": "Same as line 1.",
+   "confidence": "medium"
+  },
+  {
+   "line": 7,
+   "word": "تعمل",
+   "kind": "vowel_stress",
+   "meaning_intended": "(it) can cause / make",
+   "egyptian_reading": "تِعْمِل",
+   "ipa": "/ˈtiʕmel/",
+   "why": "Egyptian tiʕmel (Standard taʕmalu, and could also be mistaken for تُعَمِّل); stress on the heavy first syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 8,
+   "word": "لسه",
+   "kind": "other",
+   "meaning_intended": "still / yet",
+   "egyptian_reading": "لِسَّه",
+   "ipa": "/ˈlissa/",
+   "why": "Same as line 1.",
+   "confidence": "medium"
+  },
+  {
+   "line": 8,
+   "word": "مش",
+   "kind": "other",
+   "meaning_intended": "not",
+   "egyptian_reading": "مِشْ",
+   "ipa": "/ˈmiʃ/",
+   "why": "Colloquial negation: a Standard reader may give mush/mash; Egyptian is miʃ.",
+   "confidence": "medium"
+  },
+  {
+   "line": 8,
+   "word": "للعلاج",
+   "kind": "geem",
+   "meaning_intended": "for treatment",
+   "egyptian_reading": "لِلْعِلَاج",
+   "ipa": "/lelʕeˈlaːɡ/",
+   "why": "ج=[ɡ]; the final syllable is superheavy, so stress is final; the prefix is lel- (matches the geem draft).",
+   "confidence": "high"
+  },
+  {
+   "line": 9,
+   "word": "الدوا",
+   "kind": "other",
+   "meaning_intended": "the medicine",
+   "egyptian_reading": "الدَّوَا",
+   "ipa": "/edˈdawa/",
+   "why": "Colloquial for الدواء: the article assimilates to d (ed-dawa); short final a, stress on da.",
+   "confidence": "medium"
+  },
+  {
+   "line": 9,
+   "word": "بيتقرر",
+   "kind": "qaaf",
+   "meaning_intended": "gets decided (bi + yitʔarrar)",
+   "egyptian_reading": "بِيِتْقَرَّر",
+   "ipa": "/bijitˈʔarrar/",
+   "why": "ق=[ʔ] in the colloquial verb with the bi- prefix; stress on the heavy penult ʔar. Educated speakers might keep [q]; kept as [ʔ] since it is a colloquial verb form.",
+   "confidence": "medium"
+  },
+  {
+   "line": 9,
+   "word": "دكتورك",
+   "kind": "loanword",
+   "meaning_intended": "your doctor",
+   "egyptian_reading": "دُكْتُورَك",
+   "ipa": "/dokˈtoːrak/",
+   "why": "Loanword: Egyptian doktoːr with a mid o (not diktuːr); -ak suffix; stress on the long penult toː.",
+   "confidence": "high"
+  },
+  {
+   "line": 9,
+   "word": "بس",
+   "kind": "homograph",
+   "meaning_intended": "only / but (not bus)",
+   "egyptian_reading": "بَسّ",
+   "ipa": "/ˈbass/",
+   "why": "Unvowelled it can be read bus (vehicle) or bi-s; Egyptian is geminate bass.",
+   "confidence": "medium"
+  },
+  {
+   "line": 10,
+   "word": "قبل",
+   "kind": "qaaf",
+   "meaning_intended": "before",
+   "egyptian_reading": "قَبْل",
+   "ipa": "/ˈʔabl/",
+   "why": "Colloquial word: ق=[ʔ] (not [q]); one syllable.",
+   "confidence": "high"
+  },
+  {
+   "line": 10,
+   "word": "دكتورك",
+   "kind": "loanword",
+   "meaning_intended": "your doctor",
+   "egyptian_reading": "دُكْتُورَك",
+   "ipa": "/dokˈtoːrak/",
+   "why": "Same as line 9.",
+   "confidence": "high"
+  },
+  {
+   "line": 11,
+   "word": "تتداخل",
+   "kind": "vowel_stress",
+   "meaning_intended": "(it) interacts (with)",
+   "egyptian_reading": "تِتْدَاخِل",
+   "ipa": "/titˈdaːxel/",
+   "why": "Same as line 6.",
+   "confidence": "medium"
+  },
+  {
+   "line": 11,
+   "word": "باخدها",
+   "kind": "vowel_stress",
+   "meaning_intended": "I take it (fem. obj.: the herb)",
+   "egyptian_reading": "بَاخُدْهَا",
+   "ipa": "/baːˈxodha/",
+   "why": "Colloquial ba- + aːxod (I take) + -ha; a Standard reader would split bi-/ba- + akhudha. Egyptian is baːxodha with a long first a and stress on xod.",
+   "confidence": "medium"
+  }
+ ],
+ "notes": "All 11 lines audited token by token. Not listed because a Standard reading is close enough: السكر, الدليل, ضعيف, دراسات, التراكمي, وفي, صغيرة, كفاية, عشان, نوصي, مشاكل, الهضم, ولأن, ممكن, اللي, الأدوية, عشبة, الصيدلي, اسأل, وإرشادات, تغيير, النوع. The only ج tokens are بتعالج, جمعية and للعلاج. ق colloquial words: القرفة, لقت, لقتش, بتقول, قبل, بيتقرر. Conventions follow the existing geem_ipa_draft.json: we-/el-/lel- clitics, ɡ for ج, no tie bar. For جمعية the stress mark follows the task's own example; the more precise Cairene stress would be ɡamˈʕejːa. The line 3 token لقتش carries the negation -sh: t+ʃ as two sounds; if the engine voices tʃ as an English ch, the result is still close to Egyptian."
+}

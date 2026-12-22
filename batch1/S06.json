@@ -1,0 +1,174 @@
+{
+ "id": "S06",
+ "series": "qa",
+ "status": "READY",
+ "titleAr": "هل آخد أسبرين كل يوم لحماية قلبي؟",
+ "titleEn": "Should I take a daily aspirin to protect my heart?",
+ "targetSeconds": 39,
+ "hook": {
+  "screen": "Graphic-first first frame, no prop: a typed scope card fills the upper two-thirds on a plain calm background. A large flat white capsule icon (plain outline, no text, no logo, no brand, no box) sits at the centre with the typed hook text across the top from frame one; under the capsule two typed lines with small grey empty-circle bullets read 'مرض قلب: لأ' and 'مرض شرايين: لأ' (no red cross, no tick). Dr. Ahmed (AI avatar, waist-up, calm, hands still, speaking to camera) fills the lower third and is already speaking. Small steady tag \"مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice\" stays on screen for the whole video (first frame to last), on one line, outside the right 15% and bottom 22% platform UI zones. No credential in the first frame.",
+  "spoken": "لو معندكش مرض قلب أو شرايين.. تاخد أسبرين كل يوم؟",
+  "onScreen": "أسبرين يومي.. بدون مرض قلب أو شرايين؟"
+ },
+ "beats": [
+  {
+   "start": 0,
+   "end": 4,
+   "spokenAr": "لو معندكش مرض قلب أو شرايين.. تاخد أسبرين كل يوم؟",
+   "captionEn": "No heart or artery disease.. should you take aspirin every day?",
+   "onScreen": "أسبرين يومي.. بدون مرض قلب أو شرايين؟",
+   "visual": "First frame is graphic-first and carries no prop: across the upper two-thirds of the 9:16 frame an animated typed scope card on a plain calm background shows a large flat white capsule icon (plain outline, no text, no logo, no brand, no packaging) at the centre, the hook text typed across the top from the very first frame, and under the capsule two typed lines with small grey empty-circle bullets, 'مرض قلب: لأ' and 'مرض شرايين: لأ' (no red cross, no tick, no number). Dr. Ahmed (AI avatar, waist-up, calm, hands still, speaking to camera) fills the lower third and is already speaking; he does not hold, point at or touch anything. Small steady tag \"مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice\" stays on screen for the whole video (first frame to last), on one line, outside the right 15% and bottom 22% platform UI zones. No credential and no footer in this first beat; every object is a flat animated graphic and all text is a typed overlay."
+  },
+  {
+   "start": 4,
+   "end": 10,
+   "spokenAr": "الإرشادات الكندية بتقول: لأ.. مش بشكل روتيني. الفايدة بتتعادل تقريبًا مع خطر النزيف.",
+   "captionEn": "Canadian guidelines say: no.. not routinely. // The benefit roughly balances out the risk of bleeding.",
+   "onScreen": "الإرشادات الكندية: مش بشكل روتيني",
+   "visual": "Dr. Ahmed (AI avatar) to camera, waist-up, calm, hands still. The capsule card slides aside and an animated flat balance-scale graphic appears beside him: a heart icon on one pan and a blood-drop icon on the other, roughly level (a drawn illustration, no numbers on it). Plain-text source tag typed under the scale: CCS/CAIC 2023 (no organisation logo). Standard footer typed steadily above the bottom 22% UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك. Small steady tag \"مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice\" stays on screen for the whole video (first frame to last), on one line, outside the right 15% and bottom 22% platform UI zones."
+  },
+  {
+   "start": 10,
+   "end": 24,
+   "spokenAr": "مثلًا، في دراسة على تسعتاشر ألف شخص معندهمش مرض قلب أو شرايين، الأسبرين زوّد النزيف الكبير خلال حوالي خمس سنين: تلاتة فاصلة تمانية في المية مقابل اتنين فاصلة تمانية مع الحبة الوهمية، يعني البلاسيبو.",
+   "captionEn": "For example, in a study of 19,000 people with no heart or artery disease, // aspirin increased major bleeding over about 5 years: // 3.8% versus 2.8% with the dummy pill (placebo).",
+   "onScreen": "نزيف كبير خلال حوالي 5 سنين: 3.8% أسبرين | 2.8% بلاسيبو",
+   "visual": "Animated two-bar chart drawn from an exact zero baseline with bar heights in the ratio 3.8 to 2.8: bar 1 'أسبرين 3.8%', bar 2 'حبة وهمية (بلاسيبو) 2.8%', both value labels typed. Chart title typed: نزيف كبير خلال حوالي 5 سنين (متوسط المتابعة 4.7 سنة). Typed source tag under the chart: ASPREE · NEJM 2018 · 19,114 older adults with no heart or artery disease, median age 74. Real trial data, not a sample. Dr. Ahmed (AI avatar) speaks to camera in a small corner frame, waist-up, calm, hands still. Standard footer typed steadily above the bottom 22% UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك. Small steady tag \"مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice\" stays on screen for the whole video (first frame to last), on one line, outside the right 15% and bottom 22% platform UI zones."
+  },
+  {
+   "start": 24,
+   "end": 32,
+   "spokenAr": "لكن لو جتلك أزمة قلبية أو جلطة في المخ قبل كده.. الوضع مختلف، والأسبرين بيفيد ناس كتير منهم.",
+   "captionEn": "But if you've already had a heart attack or a clot-type stroke.. // it's different, and aspirin helps many of those people.",
+   "onScreen": "أزمة قلبية أو جلطة في المخ سابقة؟ الوضع مختلف",
+   "visual": "Dr. Ahmed (AI avatar) to camera, waist-up, calm, hands still, with a plain two-box typed text card beside him: left box 'من غير مرض قلب أو شرايين', right box 'أزمة قلبية أو جلطة في المخ سابقة'; the right box is highlighted (soft outline, no tick or cross) as he says it. Text only: no patient images, no data, no logos. Standard footer typed steadily above the bottom 22% UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك. Small steady tag \"مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice\" stays on screen for the whole video (first frame to last), on one line, outside the right 15% and bottom 22% platform UI zones."
+  },
+  {
+   "start": 32,
+   "end": 39,
+   "spokenAr": "ما تبدأش الأسبرين ولا توقفه من نفسك. اسأل دكتورك: خطر القلب وخطر النزيف عندي قد إيه؟",
+   "captionEn": "Don't start or stop aspirin on your own. // Ask your doctor: how high are my heart risk and my bleeding risk?",
+   "onScreen": "ما تبدأش ولا توقف من نفسك.. // اسأل دكتورك: خطر القلب وخطر النزيف عندي قد إيه؟",
+   "visual": "Dr. Ahmed (AI avatar) to camera, waist-up, calm and direct, hands still; a typed question card beside him reads 'ما تبدأش ولا توقف من نفسك' and, below it, 'اسأل دكتورك: خطر القلب وخطر النزيف عندي قد إيه؟' (typed overlay, flat heart and blood-drop icons only). For the last 4 seconds only (35 to 39 s), a typed lower third with the credential exactly: د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP). Standard footer typed steadily above the bottom 22% UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك. Small steady tag \"مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice\" stays on screen for the whole video (first frame to last), on one line, outside the right 15% and bottom 22% platform UI zones. No clinic name, contact details, booking info, logo or brand anywhere; the only call to action is the question to ask your own doctor."
+  }
+ ],
+ "captions": {
+  "ytTitle": "أسبرين يومي من غير مرض قلب أو شرايين؟ الإرشادات الكندية",
+  "ytDescription": "أسبرين يومي لحماية القلب لو معندكش مرض قلب أو شرايين: الإرشادات الكندية بتقول إيه، والوضع بعد أزمة قلبية أو جلطة في المخ.\n\nCanadian guidance (CCS/CAIC 2023) recommends against routine daily aspirin for primary prevention in people without established heart or artery disease (ASCVD). It does not cover people who already had a heart attack or a stroke from a clot, where aspirin helps many. In the ASPREE trial (19,114 adults without cardiovascular disease, median age 74), aspirin did not significantly lower cardiovascular events and raised major bleeding (3.8% vs 2.8% over a median 4.7 years).\nالمقدّم وصوته في الفيديو ده معمولين بالذكاء الاصطناعي (AI) — نسخة رقمية من د. أحمد عوض.\nThe presenter and voice in this video are AI-generated (a digital likeness of Dr. Ahmed Awad).\n\nالفيديو عن الوقاية، مش الطوارئ. أعراض عاجلة (ألم في الصدر أو علامات سكتة دماغية): 123 (مصر) / 911 (كندا وأمريكا)، أو رقم الطوارئ في بلدك.\n\nالمصادر:\n- CCS/CAIC 2023 focused update, Can J Cardiol 2024;40(2):160-181: https://pubmed.ncbi.nlm.nih.gov/38104631/\n- Press release on the update (Elsevier): https://www.elsevier.com/about/press-releases/updated-canadian-cardiovascular-society-guidelines-advise-against-routinely\n- U of Alberta (Dr. Bainey): https://www.ualberta.ca/en/folio/2023/10/new-guidelines-if-youve-never-had-heart-attack-dont-take-daily-aspirin.html\n- Hypertension Canada 2020: https://www.hypertension.ca/wp-content/uploads/2023/05/2020-Guidelines-Highlights.pdf\n- JAMA 2019 meta-analysis: https://pubmed.ncbi.nlm.nih.gov/30667501/\n- ASPREE, NEJM 2018: https://pubmed.ncbi.nlm.nih.gov/30221596/ and https://pubmed.ncbi.nlm.nih.gov/30221597/\n- ATT Collaboration, Lancet 2009: https://pubmed.ncbi.nlm.nih.gov/19482214/\n- USPSTF 2022: https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/aspirin-to-prevent-cardiovascular-disease-preventive-medication\n- Egypt emergency numbers (GOV.UK travel advice): https://www.gov.uk/foreign-travel-advice/egypt/getting-help\n\nالمعلومات دي عامة للتوعية، ومش بديل عن الكشف أو الاستشارة الطبية.\nد. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP).\n\n#أسبرين #صحة_القلب #معلومة_طبية #Shorts",
+  "instagram": "لو معندكش مرض قلب أو شرايين.. تاخد أسبرين كل يوم؟ الإرشادات الكندية بتقول: مش بشكل روتيني.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nالفايدة بتتعادل تقريبًا مع خطر النزيف.\nمثلًا، في دراسة ASPREE على 19 ألف شخص (متوسط عمرهم 74): الأسبرين ما قللش مشاكل القلب والسكتة الدماغية بشكل ملحوظ، وزوّد النزيف الكبير خلال حوالي 5 سنين (3.8% مقابل 2.8%).\nوبعد أزمة قلبية أو جلطة في المخ.. الوضع مختلف، والأسبرين بيفيد ناس كتير منهم.\n\nما تبدأش الأسبرين ولا توقفه من نفسك. القرار بيعتمد على خطر القلب وخطر النزيف عندك.. اسأل دكتورك: خطر القلب وخطر النزيف عندي قد إيه؟\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\nالفيديو عن الأسبرين اليومي للوقاية، مش عن الطوارئ. أعراض عاجلة (ألم في الصدر أو علامات سكتة دماغية): 123 (مصر) / 911 (كندا وأمريكا)، أو رقم الطوارئ في بلدك.\nالمصادر: الجمعية الكندية لأمراض القلب 2023، Hypertension Canada 2020، ASPREE (NEJM 2018).\n\n#أسبرين #صحة_القلب #معلومة_طبية",
+  "tiktok": "أسبرين يومي لحماية القلب؟ لو معندكش مرض قلب أو شرايين، الإرشادات الكندية: مش بشكل روتيني.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\nولو جتلك أزمة قلبية أو جلطة في المخ، الوضع مختلف. ما تبدأش ولا توقف من نفسك.. اسأل دكتورك: خطر القلب وخطر النزيف عندي قد إيه؟\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\nللطوارئ (ألم في الصدر أو علامات سكتة دماغية): 123 (مصر) / 911 (كندا وأمريكا)، أو رقم الطوارئ في بلدك.\n#أسبرين #صحة_القلب #معلومة_طبية",
+  "facebook": "الأسبرين اليومي لحماية القلب.. تاخده ولا لأ؟\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nلو معندكش مرض قلب أو شرايين، الإرشادات الكندية بتقول: مش بشكل روتيني، لأن الفايدة بتتعادل تقريبًا مع خطر النزيف. وبعد أزمة قلبية أو جلطة في المخ، الوضع مختلف، والأسبرين بيفيد ناس كتير منهم.\n\nما تبدأش الأسبرين ولا توقفه من نفسك.. اسأل دكتورك: خطر القلب وخطر النزيف عندي قد إيه؟\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\nالفيديو عن الوقاية، مش عن الطوارئ. أعراض عاجلة (ألم في الصدر أو علامات سكتة دماغية): 123 (مصر) / 911 (كندا وأمريكا)، أو رقم الطوارئ في بلدك.\n\n#أسبرين #صحة_القلب #معلومة_طبية"
+ },
+ "claims": [
+  {
+   "claim": "The 2023 CCS/CAIC antiplatelet focused update recommends against the routine use of aspirin (ASA) for primary prevention of ASCVD regardless of sex, age or diabetes, in patients WITHOUT ASCVD (Strong Recommendation; High-Quality Evidence). A Best Practice Statement adds that aspirin 'might be appropriate in certain individuals deemed to be at high ASCVD risk but with low bleeding risk' through shared decision-making. Spoken: hook 'لو معندكش مرض قلب أو شرايين.. تاخد أسبرين كل يوم؟' and beat 2 'الإرشادات الكندية بتقول: لأ.. مش بشكل روتيني.' (the scope is 'without ASCVD', wider than 'never had a heart attack').",
+   "source": "Bainey KR et al., Canadian Cardiovascular Society/CAIC 2023 Focused Update of the Guidelines for the Use of Antiplatelet Therapy, Can J Cardiol 2024;40(2):160-181 (PubMed 38104631). Full text opened in Review 2 via an open-access copy (ordemfarmaceuticos.pt PDF), p.162, Recommendation 1 quoted verbatim: 'We recommend against the routine use of ASA for primary prevention of ASCVD regardless of sex, age, or diabetes, in patients without ASCVD (Strong Recommendation; High-Quality Evidence).' The erratum bound into that PDF (Can J Cardiol 2024;40(7):1367, doi 10.1016/j.cjca.2024.05.001) was also opened: it corrects the ticagrelor hazard-ratio order on p.168 and 'dual OAC' to 'direct OAC' and does not touch the aspirin recommendation. Elsevier press release (Dec 14, 2023, opened in Review 2) quotes the lead author: 'We now recommend against routine use of aspirin for primary prevention.'",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38104631/",
+   "status": "VERIFIED (guideline full text and erratum opened in Review 2)"
+  },
+  {
+   "claim": "The guideline text and its lead author describe the benefit and the bleeding harm in people without ASCVD as roughly offsetting each other. Spoken: الفايدة بتتعادل تقريبًا مع خطر النزيف. (Wording 'roughly balances', not 'outweighs'; do not upgrade it.)",
+   "source": "Guideline text, p.162 (opened in Review 2): the reduction in major adverse cardiac events with aspirin (RR 0.90) 'were offset by an increase in extracranial major bleeding' (RR 1.67); about 4 fewer MACE and 5 more extracranial major bleeds per 1000 treated over 5 years (these numbers are not spoken). University of Alberta Folio, Oct 30, 2023 (opened in Review 2): 'The evidence shows the bleeding risk balances the benefits in those who have never had a heart attack,' Dr. Kevin Bainey.",
+   "url": "https://www.ualberta.ca/en/folio/2023/10/new-guidelines-if-youve-never-had-heart-attack-dont-take-daily-aspirin.html",
+   "status": "VERIFIED (opened in Review 2)"
+  },
+  {
+   "claim": "Hypertension Canada no longer recommends low-dose aspirin for primary prevention of cardiovascular disease in people with hypertension in the absence of manifest vascular disease (supports the plural 'الإرشادات الكندية').",
+   "source": "Hypertension 2020 Highlights: A Practical Guide informed by the Hypertension Canada Guidelines (full guideline: Rabi et al., Can J Cardiol 2020;36(5):596-624), Hypertension Canada. Text opened in Review 2: 'The use of a low-dose acetylsalicylic acid (ASA) for primary prevention of cardiovascular disease is no longer recommended in people with hypertension in the absence of manifest vascular disease.'",
+   "url": "https://www.hypertension.ca/wp-content/uploads/2023/05/2020-Guidelines-Highlights.pdf",
+   "status": "VERIFIED (opened in Review 2)"
+  },
+  {
+   "claim": "Across randomized trials of aspirin for primary prevention in people without known cardiovascular disease, the absolute reduction in cardiovascular events (0.38%) and the absolute increase in major bleeding (0.47%) were of similar size (supports 'تتعادل تقريبًا'; the figures are not spoken).",
+   "source": "Association of Aspirin Use for Primary Prevention With Cardiovascular Events and Bleeding Events: A Systematic Review and Meta-analysis (Zheng SL, Roddick AJ, JAMA 2019;321(3):277-287), via PubMed 30667501 (abstract opened in Review 2: ARR 0.38% [95% CI 0.20-0.55], ARI 0.47% [95% CI 0.34-0.62])",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30667501/",
+   "status": "VERIFIED (abstract opened in Review 2)"
+  },
+  {
+   "claim": "ASPREE enrolled 19,114 older adults (median age 74; aged 70 or older, or 65 or older among Black and Hispanic participants in the US; Australia and US) with no cardiovascular disease, dementia or physical disability; 9525 got 100 mg/day enteric-coated aspirin and 9589 got placebo. Spoken: في دراسة على تسعتاشر ألف شخص معندهمش مرض قلب أو شرايين. Median age 74 is no longer spoken; it stays in the chart source tag and the captions.",
+   "source": "Effect of Aspirin on Disability-free Survival in the Healthy Elderly (ASPREE), N Engl J Med 2018;379:1499-1508, via PubMed 30221596 (abstract opened in Review 2)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30221596/",
+   "status": "VERIFIED (abstract opened in Review 2)"
+  },
+  {
+   "claim": "CAPTIONS ONLY (no longer spoken after the trim): in ASPREE, daily low-dose aspirin did not significantly lower the rate of cardiovascular disease (fatal coronary heart disease, nonfatal heart attack, fatal or nonfatal stroke, hospitalization for heart failure): 10.7 vs 11.3 events per 1000 person-years, HR 0.95 (95% CI 0.83 to 1.08). Used in the YouTube description and Instagram caption as 'did not significantly lower'.",
+   "source": "Effect of Aspirin on Cardiovascular Events and Bleeding in the Healthy Elderly (ASPREE), N Engl J Med 2018;379:1509-1518, via PubMed 30221597 (abstract opened in Review 2)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30221597/",
+   "status": "VERIFIED (abstract opened in Review 2)"
+  },
+  {
+   "claim": "In ASPREE, major hemorrhage occurred in 3.8% of the aspirin group vs 2.8% of the placebo group (HR 1.38, 95% CI 1.18 to 1.62), cumulative over a median 4.7 years of follow-up (about 5 years), not a yearly rate. Spoken: الأسبرين زوّد النزيف الكبير خلال حوالي خمس سنين: تلاتة فاصلة تمانية في المية مقابل اتنين فاصلة تمانية مع الحبة الوهمية. The chart title and the Instagram caption carry the time frame 'حوالي 5 سنين'.",
+   "source": "Effect of Aspirin on Disability-free Survival in the Healthy Elderly (ASPREE), N Engl J Med 2018;379:1499-1508, via PubMed 30221596 (abstract opened in Review 2: 'The trial was terminated at a median of 4.7 years... The rate of major hemorrhage was higher in the aspirin group than in the placebo group (3.8% vs. 2.8%; hazard ratio, 1.38; 95% CI, 1.18 to 1.62; P<0.001)'); companion paper 30221597 gives 8.6 vs 6.2 events per 1000 person-years.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30221596/",
+   "status": "VERIFIED (abstract opened in Review 2)"
+  },
+  {
+   "claim": "The USPSTF 2022 primary-prevention recommendation applies to adults 40 or older without signs or symptoms of cardiovascular disease or known cardiovascular disease (including a history of heart attack or stroke) and not at increased bleeding risk, so people with established disease are a separate group (corroborates the scope 'معندكش مرض قلب أو شرايين' in the hook and beat 3).",
+   "source": "Aspirin Use to Prevent Cardiovascular Disease: US Preventive Services Task Force Recommendation Statement (JAMA 2022;327(16):1577-1584, PubMed 35471505), US Preventive Services Task Force. Recommendation page and PubMed abstract opened in Review 2.",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/aspirin-to-prevent-cardiovascular-disease-preventive-medication",
+   "status": "VERIFIED (opened in Review 2)"
+  },
+  {
+   "claim": "For people who already have occlusive vascular disease (for example after a heart attack or a stroke from a clot), low-dose aspirin has a definite and substantial net benefit for many of them, unlike in primary prevention. Spoken: لكن لو جتلك أزمة قلبية أو جلطة في المخ قبل كده.. الوضع مختلف، والأسبرين بيفيد ناس كتير منهم. The lead author also says 'if you have had a heart attack it is very clear it makes sense to take antiplatelet agents, including Aspirin'.",
+   "source": "Aspirin in the primary and secondary prevention of vascular disease: collaborative meta-analysis of individual participant data from randomised trials (Lancet 2009;373:1849-60, PubMed 19482214), Antithrombotic Trialists' (ATT) Collaboration (abstract opened in Review 2: 'Low-dose aspirin is of definite and substantial net benefit for many people who already have occlusive vascular disease'). University of Alberta Folio (opened in Review 2) for the lead-author quote.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19482214/",
+   "status": "VERIFIED (opened in Review 2)"
+  },
+  {
+   "claim": "The decision to use low-dose aspirin for primary prevention is individual and depends on benefit versus bleeding risk, and people already taking aspirin should not stop it without consulting their clinician. Spoken: ما تبدأش الأسبرين ولا توقفه من نفسك. and the closing question about heart risk and bleeding risk (the sentence 'القرار بيعتمد على خطر القلب وخطر النزيف عندك' is now carried by the question, the end-card text and the captions).",
+   "source": "USPSTF Recommendation Statement (April 2022, PubMed 35471505), US Preventive Services Task Force: 'Persons who are taking aspirin should not discontinue using it without consulting their clinician.' (page opened in Review 2). CCS/CAIC 2023 p.162 (opened in Review 2): 'we endorse a patient-centred, informed shared decision-making approach... weighing the individual risks and benefits.'",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/aspirin-to-prevent-cardiovascular-disease-preventive-medication",
+   "status": "VERIFIED (opened in Review 2)"
+  },
+  {
+   "claim": "The CCS/CAIC guideline includes a decision-aid tool and its lead author advises patients to talk with their doctor. Spoken: اسأل دكتورك: خطر القلب وخطر النزيف عندي قد إيه؟",
+   "source": "Updated Canadian Cardiovascular Society guidelines advise against routinely taking aspirin daily for primary prevention of heart attack or death (press release, Dec 14, 2023), Elsevier. Opened in Review 2: 'The guidelines include a new decision-aid tool to guide those conversations in an evidence-based format.' and 'The key is to talk to your doctor to decide what's best for you.'",
+   "url": "https://www.elsevier.com/about/press-releases/updated-canadian-cardiovascular-society-guidelines-advise-against-routinely",
+   "status": "VERIFIED (opened in Review 2)"
+  },
+  {
+   "claim": "Emergency numbers used in the captions: ambulance 123 in Egypt; 911 in Canada and the United States. Appears in captions only (not on screen for this pack).",
+   "source": "GOV.UK foreign travel advice, Egypt, Getting help (opened in Review 2): 'Ambulance: 123'; GOV.UK Canada and USA, Getting help (opened in Review 2): 'Telephone: 911 (ambulance, fire, police)'.",
+   "url": "https://www.gov.uk/foreign-travel-advice/egypt/getting-help",
+   "status": "VERIFIED (opened in Review 2)"
+  }
+ ],
+ "openChecks": [
+  "Production QC, non-blocking and batch-wide (not a content check): before upload, check every exported frame for generated text, logos, brand-like marks or readable digits on the avatar render and on the flat icons (capsule, balance scale, heart, blood drop); the bar chart must start at zero and carry the 'حوالي 5 سنين' time frame; all text is a typed overlay.",
+  "Upload step, non-blocking and batch-wide: set each platform's AI/synthetic-content label in the upload flow (check the current name of the setting in each app; the platform pages were not opened).",
+  "Voice test, non-blocking: render the decimals 'تلاتة فاصلة تمانية في المية' and 'اتنين فاصلة تمانية' in the avatar voice and confirm they are read as spoken Egyptian numbers; if not, respell them and move one second from beat 4 or beat 5 to beat 3.",
+  "Currency note, non-blocking: the resolved check from Review 1 (guideline recommendation grade and erratum) is closed in Review 2; the ASPREE long-term follow-up (ASPREE-XT) and the Diabetes Canada 2018 statement were seen only as search summaries by the medical reviewer and are not used in the script or captions. Re-check the Canadian guidance only if a new CCS update appears."
+ ],
+ "changesFromDraft": [
+  "Fact-check compliance fix (beat 5 on-screen text and end card): 'ماتبدأش ولا توقف.. اسأل دكتورك' now reads 'ماتبدأش ولا توقف من نفسك.. اسأل دكتورك' (7 words), so the text alone never reads as an order not to start or stop a medicine.",
+  "Beat 4: 'جلطة' alone is gone. Speech, on-screen text, text-card box and English caption now say 'أزمة قلبية أو جلطة في المخ' (stroke from a clot), keeping the 'many of them' hedge.",
+  "Scope widened: 'مرض قلب' became 'مرض قلب أو شرايين' in beat 4 speech, the left text-card box and the caption, and in the beat 3 description of the ASPREE participants.",
+  "Beat 3: the chart label now carries the time frame (نزيف كبير خلال حوالي 5 سنين, median follow-up 4.7 years; zero baseline kept), so the bars cannot be read as a yearly risk. Spoken 'خلال الدراسة' kept.",
+  "Beat 3: 'بلاسيبو' is now explained in speech ('الحبة الوهمية (البلاسيبو)'), and each percentage is tied to its group ('3.8% مع الأسبرين، و2.8% مع الحبة الوهمية').",
+  "Beat 3: 'والجلطات' changed to 'والسكتة الدماغية' so the word 'جلطة' is not ambiguous and the wording matches the ASPREE stroke outcome (fatal or nonfatal stroke).",
+  "Emergency and scope note added to the YouTube description and to the Instagram, TikTok and Facebook captions (video is about daily aspirin for prevention, not emergencies; Egypt ambulance 123, Canada and US 911). Nothing added inside the video, so there is still exactly one call to action.",
+  "Hook candidates 3, 4 and 5 are not used and not carried forward: the 'Canadian guidelines changed' claim is unsupported (the CCS-affiliated review says the 2010 CCS guidance already advised against routine aspirin), '19,000 people tried aspirin' is wrong (only 9,525 did), and the 'not a vitamin' line has no scope. The chosen hook is unchanged (10 spoken words, 6 on-screen words).",
+  "Claim 12 (ACC/AHA 2026): date corrected to Dec 10, 2026 (ACC page header and AHA release; the 'Dec 9' appears only in the ACC URL path). Kept as background only, nothing from it is spoken, no age cut-off or class is used.",
+  "Re-timed: targetSeconds 39 to 43 and beats now 0-4, 4-10, 10-25, 25-36, 36-43. Spoken Arabic is 99 words (10, 13, 35, 25, 16), about 2.3 words per second.",
+  "Claims table rewritten to match the final wording (scope, stroke, time frame, 'many of them'); claim 9 also carries the lead author's heart-attack quote re-opened in the University of Alberta article.",
+  "Not reinstated: ESC 2021, Canadian stroke guideline details, USPSTF age tiers, ASPREE mortality and cancer signal, 2026 ACC/AHA age cut-offs, dose and coating advice. All stay out of the script, as in the draft.",
+  "Review 2: Hook scope fixed (medical FIX). The hook and beat 1 now read 'لو معندكش مرض قلب أو شرايين.. تاخد أسبرين كل يوم؟' (10 words) instead of 'لو عمرك ما جتلك أزمة قلبية', because the CCS recommendation covers patients without ASCVD, not only people who never had a heart attack; the on-screen hook is 'أسبرين يومي.. بدون مرض قلب أو شرايين؟' (7 words, within the batch limit; the reviewer's 8-word version was shortened), the English caption, the Instagram first sentence, the YouTube title and descriptions, and the TikTok and Facebook captions use the same scope.",
+  "Review 2: Trim applied (editorial, one of the six trimmed packs): targetSeconds 43 to 39. Beat 3 now gives only the study size, the participants' scope, the time frame and the two bleeding percentages ('متوسط عمرهم 74' and the heart-outcome sentence are no longer spoken; median age 74 stays in the chart source tag and the captions); the scope sentence at the start of beat 4 ('الكلام ده لو معندكش مرض قلب أو شرايين') was dropped because the hook and beat 3 now carry it. Beat 4 keeps 'if you already had a heart attack or stroke it is different' with the 'many of them' hedge; beat 5 keeps 'ما تبدأش ولا توقفه من نفسك'. New timings 0-4, 4-10, 10-24, 24-32, 32-39; Arabic words 10, 13, 34, 18, 16 (about 2.5, 2.2, 2.4, 2.3 and 2.3 words per second).",
+  "Review 2: Beat 3 opens with 'مثلًا،' (medical NIT) so the single trial reads as an example, not as 'aspirin does nothing for the heart'; the percentages are tied to bleeding and group ('...زوّد النزيف الكبير خلال حوالي خمس سنين: تلاتة فاصلة تمانية في المية مقابل اتنين فاصلة تمانية مع الحبة الوهمية، يعني البلاسيبو'); the bracketed '(البلاسيبو)' is replaced by 'يعني البلاسيبو'; 19,000 and the decimals are spelled as Egyptian words with no digits in speech.",
+  "Review 2: Time frame in the Instagram caption (medical FIX): 'وزوّد النزيف الكبير خلال حوالي 5 سنين (3.8% مقابل 2.8%)'. The time frame is also spoken in beat 3 and typed in the chart title.",
+  "Review 2: TikTok caption fixed (medical FIX): the missing 'ش' is restored ('ما تبدأش'), and the scope now reads 'لو معندكش مرض قلب أو شرايين' plus 'ولو جتلك أزمة قلبية أو جلطة في المخ، الوضع مختلف'.",
+  "Review 2: Source labels fixed (medical FIX): the YouTube description now lists the guideline record (PubMed 38104631, Can J Cardiol 2024;40(2):160-181) and separately 'Press release on the update (Elsevier)'; the Egypt emergency-number source is added.",
+  "Review 2: Emergency wording (medical NIT): the YouTube description line now says 'أعراض عاجلة (ألم في الصدر أو علامات سكتة دماغية): 123 (مصر) / 911 (كندا وأمريكا)، أو رقم الطوارئ في بلدك' (same wording in the other captions, standard number order). The line stays in captions only; S06 is not an emergency pack, so nothing is added on screen.",
+  "Review 2: Disclaimer in the video (medical NIT) is met by the standard on-screen footer 'معلومات عامة للتثقيف، مش بديل لدكتورك' from beat 2 to the end; the short disclaimer in the captions uses the same wording and the YouTube description keeps its long disclaimer.",
+  "Review 2: AI-presenter disclosure added (batch rule, covers the medical and language NITs): the exact Arabic and English lines in the YouTube description after the English summary paragraph, the short Arabic line directly after the hook sentence in the Instagram, TikTok and Facebook captions, and the steady on-screen tag 'مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice' for the whole video (beat 1 visual).",
+  "Review 2: YouTube title changed to 'أسبرين يومي من غير مرض قلب أو شرايين؟ الإرشادات الكندية' so the scope is in the title (language FIX and medical scope combined).",
+  "Review 2: Caption cues split with ' // ' and shortened to about 17 characters per second or less (beats 1 to 5), same hedges ('roughly balances', 'many of those people', 'not routinely').",
+  "Review 2: Spelling: 'ما تبدأش' and 'ما قللش' written as two words in speech, on-screen text and captions; 'جلطة في المخ' used everywhere (not 'جلطة مخ'); '#Shorts' removed from the Instagram hashtags (kept in the YouTube description only).",
+  "Review 2: One call to action, as the last spoken line, is now a concrete question: 'اسأل دكتورك: خطر القلب وخطر النزيف عندي قد إيه؟' (typed on the end card and repeated in the captions); the separate spoken sentence 'القرار بيعتمد على خطر القلب وخطر النزيف عندك' is folded into the question and stays in the Instagram caption.",
+  "Review 2: Visuals rewritten in English for an AI avatar plus graphics: the hand-held pill is a flat capsule icon in a typed scope card (graphic-first first frame, no prop, no 'put it down' action); the balance scale, the zero-based bar chart (bars 3.8 to 2.8, time frame on the chart), the two-box text card and the end question card are all animated graphics; the avatar only speaks to camera, waist-up, hands still.",
+  "Review 2: Credential moved from the first frame to the last beat only (last 4 seconds, 35 to 39 s) and removed from every caption except the YouTube description; the standard footer runs from beat 2 to the end; no clinic name, booking text, URL, QR code, logo or handle.",
+  "Review 2: Claims table updated: claim 1 now states the 'patients without ASCVD' scope with the verbatim recommendation grade (guideline full text and erratum opened in Review 2; the earlier open check is closed); every other row was re-opened in this pass (ASPREE, ATT, JAMA 2019, USPSTF, Alberta, Elsevier, Hypertension Canada); a row for the emergency numbers is added. Removed: the ACC/AHA 2026 background row (not spoken or shown; its journal citation could not be verified) and the unverified remarks about the 2025 Hypertension Canada guideline and 'post-erratum' JAMA values.",
+  "Review 2: filmingNote rewritten as the AI-avatar production note."
+ ],
+ "filmingNote": "AI-avatar production note. Dr. Ahmed is an AI avatar with a generated voice, waist-up, vertical 9:16, plain calm background, speaking to camera in Egyptian colloquial, calm and direct, hands still; he does not hold, point at, show or put down anything, and no nod, smile or other expression is requested (the earlier hand-held pill is now a graphic). Every object is an animated flat graphic placed beside or over him: the first frame is graphic-first (a typed scope card with a flat white capsule icon, the typed hook text and the lines 'مرض قلب: لأ' and 'مرض شرايين: لأ'; no credential and no footer yet), then the flat balance scale (heart and blood drop, no numbers), the zero-based two-bar chart (3.8% and 2.8%, title 'نزيف كبير خلال حوالي 5 سنين', source tag ASPREE · NEJM 2018), the two-box text card and the end question card; all text is a typed overlay, nothing is generated text, no brand names, no realistic product photo. On screen: the small tag 'مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice' for the whole video, outside the right 15% and bottom 22% platform UI zones; the standard footer 'معلومات عامة للتثقيف، مش بديل لدكتورك' from beat 2 to the end; in the last beat only, the credential lower third exactly 'د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)' for the last 4 seconds (35 to 39 s). No emergency line on screen (not an emergency pack; the numbers are in the captions). Voice: Egyptian colloquial, calm, about 2.3 words per second; pauses are written as '..'; the decimals 'تلاتة فاصلة تمانية' and 'اتنين فاصلة تمانية' must be tested in the avatar voice. One call to action only, as the last spoken line. Check exported frames for generated text or marks before upload and set each platform's AI-content label."
+}

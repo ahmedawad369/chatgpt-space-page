@@ -1,0 +1,35 @@
+{
+ "pack": "S07",
+ "gen": {
+  "tagAr": "مقدّم وصوت بالذكاء الاصطناعي",
+  "tagEn": "AI-generated presenter & voice",
+  "footer": "معلومات عامة للتثقيف، مش بديل لدكتورك",
+  "credential": "د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)",
+  "desc": "S07 - Honey instead of sugar for diabetes: myth or fact? | Dr. Ahmed Awad - Family Physician | AI-generated presenter and voice"
+ },
+ "beats": [
+  {"beat": 1, "rows": [{"kind": "hero", "text": "فكرة: العسل مش بيرفع\nسكر الدم؟ خرافة", "static": true}]},
+  {"beat": 2, "rows": [
+    {"kind": "pill", "text": "سكر أبيض · عسل · عسل أسود", "line": 2, "f": 0.4},
+    {"kind": "hero", "text": "كلهم بيرفعوا السكر في الدم", "line": 3, "f": 0.1}
+   ], "band": {"kind": "src", "text": "المصدر: جمعية السكر الكندية"}},
+  {"beat": 3, "rows": [
+    {"kind": "hero", "text": "مفيش ميزة في نوع\nسكر عن تاني", "line": 4, "f": 0.1}
+   ], "band": {"kind": "src", "text": "المصدر: جمعية السكر الكندية"}},
+  {"beat": 4, "rows": [
+    {"kind": "pill", "text": "حتى لو العسل طبيعي..", "line": 5, "f": 0.15},
+    {"kind": "hero", "text": "سكر العسل من السكريات الحرة", "line": 6, "f": 0.35}
+   ], "band": {"kind": "src", "text": "المصدر: منظمة الصحة العالمية"}},
+  {"beat": 5, "rows": [
+    {"kind": "pill", "text": "دراسات صغيرة، أغلبها على ناس\nمش مرضى سكر", "line": 7, "f": 0.2},
+    {"kind": "hero", "text": "نزول بسيط.. دليل ضعيف ومش ثابت", "line": 8, "f": 0.3}
+   ], "band": {"kind": "src", "text": "المصدر: Nutrition Reviews"}},
+  {"beat": 6, "rows": [
+    {"kind": "pill", "text": "الكمية الكلية للسكر\nالمضاف في يومك", "line": 10, "f": 0.12},
+    {"kind": "hero", "text": "الكمية أهم من النوع", "line": 10, "f": 0.78}
+   ]},
+  {"beat": 7, "rows": [
+    {"kind": "ask", "label": "اسأل دكتورك أو أخصائي التغذية:", "text": "كمية السكر المضاف\nالمناسبة ليك كام؟"}
+   ]}
+ ]
+}

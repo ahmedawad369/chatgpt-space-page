@@ -1,0 +1,189 @@
+[
+  {
+    "n": 1,
+    "beat": 1,
+    "ar": "أكل السُّكَّر بيجيب السُّكَّري؟",
+    "en": "Does eating sugar cause diabetes?",
+    "approxSeconds": 1.7,
+    "note": "الهوك: سؤال مباشر بنبرة دافية، وقفة صغيرة بعد علامة الاستفهام. وضّح «السُّكَّر» و«السُّكَّري»، وانطق الياء في آخر «السُّكَّري» بوضوح.",
+    "noteEn": "Hook: a direct, warm question, small pause after the question mark. Say 'السُّكَّر' and 'السُّكَّري' clearly, and sound the final ي of 'السُّكَّري' so the two words come out different.",
+    "digits": false,
+    "words": 4
+  },
+  {
+    "n": 2,
+    "beat": 1,
+    "ar": "الجواب: نص الحقيقة..",
+    "en": "Half the truth…",
+    "approxSeconds": 1.3,
+    "note": "خد نَفَس صغير بعد السؤال وقول «الجواب» بنبرة واثقة وهادية، وركّز على «نص الحقيقة». وقفة قصيرة عند «..» في الآخر.",
+    "noteEn": "Take a small breath after the question, say 'الجواب' in a calm, confident tone and stress 'نص الحقيقة'. Short pause at the '..' at the end.",
+    "digits": false,
+    "words": 3
+  },
+  {
+    "n": 3,
+    "beat": 2,
+    "ar": "أول نص: أكل السُّكَّر لوحده مش سبب السُّكَّري..",
+    "en": "First half: eating sugar alone isn't the cause of diabetes…",
+    "approxSeconds": 3.5,
+    "note": "ابدأ «أول نص» بنبرة هادية، وركّز على «لوحده» و«مش سبب». وضّح «السُّكَّر» و«السُّكَّري»، ووقفة صغيرة عند «..».",
+    "noteEn": "Start 'أول نص' calmly and stress 'لوحده' and 'مش سبب'. Say 'السُّكَّر' and 'السُّكَّري' clearly, with a small pause at the '..'.",
+    "digits": false,
+    "words": 8
+  },
+  {
+    "n": 4,
+    "beat": 2,
+    "ar": "النوع الأول مرض مناعة ذاتية.",
+    "en": "Type 1 is autoimmune.",
+    "approxSeconds": 2.2,
+    "note": "اقرأ «الأول» بوضوح زي ما هي مكتوبة بالحروف (مش «1»)، عشان ما تتخلطش مع «التاني». «مناعة ذاتية» بهدوء وبوضوح.",
+    "noteEn": "Read 'الأول' clearly, exactly as spelled in letters (not '1'), so it is not mixed up with 'التاني'. Say 'مناعة ذاتية' calmly and clearly.",
+    "digits": true,
+    "words": 5
+  },
+  {
+    "n": 5,
+    "beat": 2,
+    "ar": "المناعة بتهاجم الخلايا اللي بتعمل الإنسولين.",
+    "en": "The immune system attacks the cells that make insulin.",
+    "approxSeconds": 2.6,
+    "note": "كمّل بنفس الهدوء، من غير تهويل. «بتهاجم» و«الإنسولين» بوضوح.",
+    "noteEn": "Keep the same calm, no drama. Say 'بتهاجم' and 'الإنسولين' clearly.",
+    "digits": false,
+    "words": 6
+  },
+  {
+    "n": 6,
+    "beat": 3,
+    "ar": "النوع التاني ليه عوامل خطر..",
+    "en": "Type 2 has several risk factors…",
+    "approxSeconds": 2.2,
+    "note": "اقرأ «التاني» بوضوح زي ما هي مكتوبة بالحروف، وبعدها «عوامل خطر» بنبرة هادية. وقفة صغيرة عند «..».",
+    "noteEn": "Read 'التاني' clearly, exactly as spelled in letters, then 'عوامل خطر' in a calm tone. Small pause at the '..'.",
+    "digits": true,
+    "words": 5
+  },
+  {
+    "n": 7,
+    "beat": 3,
+    "ar": "منها اللي مش بيتغير، زي تاريخ العيلة والسن..",
+    "en": "Some that can't be changed, like family history and age…",
+    "approxSeconds": 3.5,
+    "note": "وقفة صغيرة عند الفاصلة بعد «بيتغير». «تاريخ العيلة والسن» بوضوح وبنبرة هادية من غير لوم.",
+    "noteEn": "Small pause at the comma after 'بيتغير'. Say 'تاريخ العيلة والسن' clearly, calm and with no blame.",
+    "digits": false,
+    "words": 8
+  },
+  {
+    "n": 8,
+    "beat": 3,
+    "ar": "ومنها اللي ممكن يتغير، زي الوزن وقلة الحركة.",
+    "en": "and some that can, like weight and low physical activity.",
+    "approxSeconds": 3.5,
+    "note": "ركّز على الفرق: «ممكن يتغير» بعد «مش بيتغير». «الوزن وقلة الحركة» بوضوح وبنبرة دافية من غير لوم.",
+    "noteEn": "Stress the contrast: 'ممكن يتغير' after 'مش بيتغير'. Say 'الوزن وقلة الحركة' clearly, warm and with no blame.",
+    "digits": false,
+    "words": 8
+  },
+  {
+    "n": 9,
+    "beat": 4,
+    "ar": "والنص التاني: المشروبات السكرية.",
+    "en": "The other half: sugary drinks.",
+    "approxSeconds": 1.7,
+    "note": "وقفة صغيرة عند النقطتين. وضّح «المشروبات السكرية» واحدة واحدة.",
+    "noteEn": "Small pause at the colon. Say 'المشروبات السكرية' clearly, word by word.",
+    "digits": false,
+    "words": 4
+  },
+  {
+    "n": 10,
+    "beat": 4,
+    "ar": "مراجعة لسبعتاشر دراسة: كل كوباية منها في اليوم..",
+    "en": "A review of 17 cohort studies: each cup a day…",
+    "approxSeconds": 3.5,
+    "note": "«لسبعتاشر» اقرأها زي ما هي مكتوبة بالحروف وبوضوح (سبعتاشر = 17)، مش بأرقام. وقفة صغيرة عند النقطتين، وتانية عند «..» بعد «اليوم».",
+    "noteEn": "Read 'لسبعتاشر' exactly as spelled in letters and clearly (سبعتاشر = 17), not as digits. Small pause at the colon, another at the '..' after 'اليوم'.",
+    "digits": true,
+    "words": 8
+  },
+  {
+    "n": 11,
+    "beat": 4,
+    "ar": "مرتبطة بزيادة نسبية حوالي تلاتاشر في المية",
+    "en": "is linked to a relative increase of about 13%",
+    "approxSeconds": 3.0,
+    "note": "«نسبية» و«تلاتاشر» (13) بوضوح، زي ما هم مكتوبين بالحروف. «في المية» هنا معناها النسبة، وبعدها كمّل على طول بنفس النَّفَس.",
+    "noteEn": "Say 'نسبية' and 'تلاتاشر' (13) clearly, exactly as spelled in letters. 'في المية' here means percent; then carry straight on in the same breath.",
+    "digits": true,
+    "words": 7
+  },
+  {
+    "n": 12,
+    "beat": 4,
+    "ar": "في خطر السُّكَّري من النوع التاني..",
+    "en": "in the risk of type 2 diabetes…",
+    "approxSeconds": 2.6,
+    "note": "كمّل على طول من اللي قبله. وضّح «السُّكَّري» بالياء و«التاني» زي ما هي مكتوبة، ووقفة صغيرة عند «..».",
+    "noteEn": "Carry straight on from the previous line. Say 'السُّكَّري' with its final ي and 'التاني' as spelled; small pause at the '..'.",
+    "digits": true,
+    "words": 6
+  },
+  {
+    "n": 13,
+    "beat": 4,
+    "ar": "حتى بعد ما نحسب تأثير الوزن.",
+    "en": "even after accounting for body weight.",
+    "approxSeconds": 2.6,
+    "note": "بنبرة هادية وثابتة، وركّز على «حتى بعد». آخر سطر في المشهد، سيب وقفة صغيرة بعده.",
+    "noteEn": "Calm and steady, stress 'حتى بعد'. Last line of the beat, leave a small pause after it.",
+    "digits": false,
+    "words": 6
+  },
+  {
+    "n": 14,
+    "beat": 5,
+    "ar": "ده ارتباط، مش إثبات..",
+    "en": "That's an association, not proof…",
+    "approxSeconds": 1.7,
+    "note": "الجملة دي مهمة: وقفة صغيرة بعد «ارتباط»، و«مش إثبات» بوضوح وبنبرة هادية وحاسمة. وقفة صغيرة عند «..» (مش نقطة كاملة)، عشان «بس» في السطر اللي بعده تيجي على طول.",
+    "noteEn": "This sentence matters: small pause after 'ارتباط', then 'مش إثبات' clearly, calm and firm. Small pause at the '..' (not a full stop), so 'بس' in the next line follows straight on.",
+    "digits": false,
+    "words": 4
+  },
+  {
+    "n": 15,
+    "beat": 5,
+    "ar": "بس جمعية السُّكَّري الكندية بتوصي بشرب المَيّة بدل المشروبات السكرية.",
+    "en": "but Diabetes Canada recommends water instead of sugary drinks.",
+    "approxSeconds": 4.3,
+    "note": "ابدأ «بس» على طول بعد الوقفة الصغيرة بنفس النبرة الهادية، عشان التناقض مع «مش إثبات» يبان. وضّح «السُّكَّري» بالياء و«جمعية السُّكَّري الكندية». «المَيّة» هنا معناها الماء (مش «في المية» بتاعة النسبة)، فوضّحها.",
+    "noteEn": "Start 'بس' straight after the small pause, in the same calm tone, so the contrast with 'مش إثبات' comes through. Say 'السُّكَّري' with its final ي and 'جمعية السُّكَّري الكندية' clearly. 'المَيّة' here means water (not the percent 'في المية'), so say it clearly.",
+    "digits": false,
+    "words": 10
+  },
+  {
+    "n": 16,
+    "beat": 6,
+    "ar": "لو إنت أو حد في عيلتك عنده السُّكَّري..",
+    "en": "If you or someone in your family has diabetes…",
+    "approxSeconds": 3.5,
+    "note": "بنبرة دافية وقريبة، كأنك بتكلم حد تعرفه. وضّح «السُّكَّري» بالياء، ووقفة صغيرة عند «..».",
+    "noteEn": "A warm, close tone, as if talking to someone you know. Say 'السُّكَّري' with its final ي; small pause at the '..'.",
+    "digits": false,
+    "words": 8
+  },
+  {
+    "n": 17,
+    "beat": 6,
+    "ar": "اسأل دكتورك: آكل وأشرب إيه في حالتي؟",
+    "en": "Ask your own doctor: what should I eat and drink in my situation?",
+    "approxSeconds": 3.0,
+    "note": "آخر سطر: سؤال دافي ومفتوح (ده الـ call to action الوحيد). وقفة صغيرة عند النقطتين، و«آكل» بمدّة الألف، واسكت ثانيتين بعد ما تخلص.",
+    "noteEn": "Last line: a warm, open question (the only call to action). Small pause at the colon, say 'آكل' with the long alef, and hold about 2 seconds of silence after it.",
+    "digits": false,
+    "words": 7
+  }
+]

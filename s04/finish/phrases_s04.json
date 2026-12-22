@@ -1,0 +1,296 @@
+[
+ {
+  "n": 1,
+  "phrases": [
+   {
+    "ar": "عندك سكر وناوي تصوم؟",
+    "en": "Have diabetes and plan to fast?"
+   }
+  ],
+  "spans": [
+   [
+    0.26,
+    1.925
+   ]
+  ],
+  "span_source": "ASR word times (faster-whisper large) aligned to the pack words + audio pauses / level valleys; seconds of the original (1.0x) clip"
+ },
+ {
+  "n": 3,
+  "phrases": [
+   {
+    "ar": "تصوم ولا لأ؟",
+    "en": "Fast or not?"
+   },
+   {
+    "ar": "ده مينفعش نجاوب عليه",
+    "en": "A video can't answer that."
+   },
+   {
+    "ar": "في فيديو…",
+    "en": ""
+   }
+  ],
+  "spans": [
+   [
+    0.33,
+    1.065
+   ],
+   [
+    1.43,
+    2.81
+   ],
+   [
+    2.81,
+    3.155
+   ]
+  ],
+  "span_source": "ASR word times (faster-whisper large) aligned to the pack words + audio pauses / level valleys; seconds of the original (1.0x) clip"
+ },
+ {
+  "n": 4,
+  "phrases": [
+   {
+    "ar": "التقييم شخصي،",
+    "en": "The assessment is personal,"
+   },
+   {
+    "ar": "ودكتورك ممكن ينصحك",
+    "en": "and your doctor may advise you"
+   },
+   {
+    "ar": "بالصيام أو لأ.",
+    "en": "to fast or not."
+   }
+  ],
+  "spans": [
+   [
+    0.27,
+    1.61
+   ],
+   [
+    1.61,
+    3.08
+   ],
+   [
+    3.08,
+    5.105
+   ]
+  ],
+  "span_source": "ASR word times (faster-whisper large) aligned to the pack words + audio pauses / level valleys; seconds of the original (1.0x) clip"
+ },
+ {
+  "n": 5,
+  "phrases": [
+   {
+    "ar": "الإرشادات دي للبالغين",
+    "en": "These guidelines are for adults"
+   },
+   {
+    "ar": "بسكر من النوع الأول أو التاني.",
+    "en": "with type 1 or type 2 diabetes."
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "phrases": [
+   {
+    "ar": "ليه؟ الهدف",
+    "en": "Why? To lower"
+   },
+   {
+    "ar": "تقليل خطر",
+    "en": "the risk"
+   },
+   {
+    "ar": "هبوط السكر…",
+    "en": "of low blood sugar."
+   }
+  ],
+  "spans": [
+   [
+    0.26,
+    0.625
+   ],
+   [
+    0.91,
+    2.695
+   ],
+   [
+    3.1,
+    4.535
+   ]
+  ],
+  "span_source": "ASR word times (faster-whisper large) aligned to the pack words + audio pauses / level valleys; seconds of the original (1.0x) clip"
+ },
+ {
+  "n": 7,
+  "phrases": [
+   {
+    "ar": "وفي الكشف",
+    "en": "At the visit"
+   },
+   {
+    "ar": "بيتناقش معاك الأدوية",
+    "en": "you discuss medicines,"
+   },
+   {
+    "ar": "والأكل وقياس السكر.",
+    "en": "meals and glucose checks."
+   }
+  ],
+  "spans": [
+   [
+    0.26,
+    0.805
+   ],
+   [
+    1.09,
+    2.14
+   ],
+   [
+    2.14,
+    4.265
+   ]
+  ],
+  "span_source": "ASR word times (faster-whisper large) aligned to the pack words + audio pauses / level valleys; seconds of the original (1.0x) clip"
+ },
+ {
+  "n": 8,
+  "phrases": [
+   {
+    "ar": "ولو في رمضان",
+    "en": "If during Ramadan"
+   },
+   {
+    "ar": "حصل هبوط سكر…",
+    "en": "you have an episode of low blood sugar,"
+   }
+  ],
+  "spans": [
+   [
+    0.26,
+    1.355
+   ],
+   [
+    1.73,
+    3.025
+   ]
+  ],
+  "span_source": "ASR word times (faster-whisper large) aligned to the pack words + audio pauses / level valleys; seconds of the original (1.0x) clip"
+ },
+ {
+  "n": 9,
+  "phrases": [
+   {
+    "ar": "أو ظهرت أعراض",
+    "en": "or symptoms"
+   },
+   {
+    "ar": "ارتفاع السكر…",
+    "en": "of high blood sugar…"
+   }
+  ],
+  "spans": [
+   [
+    0.26,
+    2.035
+   ],
+   [
+    2.15,
+    4.035
+   ]
+  ],
+  "span_source": "ASR word times (faster-whisper large) aligned to the pack words + audio pauses / level valleys; seconds of the original (1.0x) clip"
+ },
+ {
+  "n": 10,
+  "phrases": [
+   {
+    "ar": "الإرشادات بتنصح",
+    "en": "the guidelines advise"
+   },
+   {
+    "ar": "إنك تفطر",
+    "en": "breaking the fast"
+   },
+   {
+    "ar": "وتطلب مساعدة طبية فورًا.",
+    "en": "and getting medical help right away."
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "phrases": [
+   {
+    "ar": "وماتغيّرش دواك لوحدك.",
+    "en": "Don't change your medicine on your own."
+   },
+   {
+    "ar": "اسأل دكتورك دلوقتي،",
+    "en": "Ask your doctor now,"
+   }
+  ],
+  "spans": [
+   [
+    0.26,
+    1.775
+   ],
+   [
+    1.94,
+    4.105
+   ]
+  ],
+  "span_source": "ASR word times (faster-whisper large) aligned to the pack words + audio pauses / level valleys; seconds of the original (1.0x) clip"
+ },
+ {
+  "n": 14,
+  "phrases": [
+   {
+    "ar": "حتى لو رمضان قرّب:",
+    "en": "even if Ramadan is close:"
+   },
+   {
+    "ar": "إمتى أعمل التقييم،",
+    "en": "when should I be assessed,"
+   }
+  ],
+  "spans": [
+   [
+    0.48,
+    2.035
+   ],
+   [
+    2.69,
+    4.615
+   ]
+  ],
+  "span_source": "ASR word times (faster-whisper large) aligned to the pack words + audio pauses / level valleys; seconds of the original (1.0x) clip"
+ },
+ {
+  "n": 15,
+  "phrases": [
+   {
+    "ar": "وعلاجي محتاج",
+    "en": "and does my treatment"
+   },
+   {
+    "ar": "يتعدّل ولا لأ؟",
+    "en": "need adjusting?"
+   }
+  ],
+  "spans": [
+   [
+    0.24,
+    1.8
+   ],
+   [
+    1.8,
+    2.855
+   ]
+  ],
+  "span_source": "ASR word times (faster-whisper large) aligned to the pack words + audio pauses / level valleys; seconds of the original (1.0x) clip"
+ }
+]

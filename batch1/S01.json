@@ -1,0 +1,223 @@
+{
+  "id": "S01",
+  "series": "myth",
+  "status": "NEEDS_CHECK",
+  "titleAr": "خرافة ولا حقيقة؟ المضاد الحيوي للبرد والإنفلونزا",
+  "titleEn": "Myth or Fact: Do Antibiotics Treat Colds and Flu?",
+  "targetSeconds": 43,
+  "hook": {
+    "screen": "Graphic-first question card over the upper two-thirds of the frame: a flat capsule icon next to a flat virus icon with a large question mark, hook text typed on it from the first frame; Dr. Ahmed (AI avatar, waist-up, speaking to camera) in the lower part. Small steady AI tag 'مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice' for the whole video.",
+    "spoken": "هو المضاد الحيوي للبرد والإنفلونزا، بينفع ولا لأ؟",
+    "onScreen": "مضاد حيوي للبرد والإنفلونزا؟ خرافة ولا حقيقة؟"
+  },
+  "beats": [
+    {
+      "start": 0,
+      "end": 4,
+      "spokenAr": "هو المضاد الحيوي للبرد والإنفلونزا، بينفع ولا لأ؟",
+      "captionEn": "Do antibiotics work for colds and flu, or not?",
+      "onScreen": "مضاد حيوي للبرد والإنفلونزا؟ خرافة ولا حقيقة؟",
+      "visual": "First frame is graphic-first (question card): the upper two-thirds of the 9:16 frame is an animated card with a flat capsule icon on one side, a flat virus icon on the other and a large question mark between them, with the hook text typed on it from the very first frame. Dr. Ahmed (AI avatar, waist-up, calm, hands still, speaking to camera) fills the lower part of the frame and is already speaking. Small steady tag \"مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice\" stays on screen for the whole video, outside the right 15% and bottom 22% platform UI zones. All icons are flat, simple and unbranded, with no generated text; all text is typed overlay."
+    },
+    {
+      "start": 4,
+      "end": 9,
+      "spokenAr": "لأ، خرافة. البرد والإنفلونزا سببهم فيروسات، والمضاد الحيوي بيشتغل على البكتيريا بس.",
+      "captionEn": "No, myth. Colds and flu come from viruses, and antibiotics only work on bacteria.",
+      "onScreen": "خرافة | المضاد للبكتيريا بس",
+      "visual": "A red \"خرافة\" stamp animates onto the question card (the myth-series signature). Then a simple split graphic beside Dr. Ahmed: on one side a virus icon with a crossed-out capsule icon, on the other a bacteria icon next to a capsule icon with a tick. Dr. Ahmed stays on camera, waist-up, calm, hands still. Standard footer stays on screen: \"معلومات عامة للتثقيف، مش بديل لدكتورك\"."
+    },
+    {
+      "start": 9,
+      "end": 16,
+      "spokenAr": "حتى لو المخاط أخضر أو أصفر في نزلة البرد، مراجعة كوكرين ما لقتش دليل إن المضاد بيفيد.",
+      "captionEn": "Even when mucus in a cold is green or yellow, // a Cochrane review found no evidence that antibiotics help.",
+      "onScreen": "كوكرين: مافيش دليل إن المضاد بيفيد نزلة البرد",
+      "visual": "Flat illustration of a tissue with green and yellow stains, labelled \"نزلة برد\" (illustration only, no person, never a photo), animates in beside Dr. Ahmed. Then a text-only source tag: \"Cochrane review of randomised trials\" (no logo). Dr. Ahmed stays on camera between the two graphics, waist-up, hands still. Standard footer stays on screen: \"معلومات عامة للتثقيف، مش بديل لدكتورك\"."
+    },
+    {
+      "start": 16,
+      "end": 24,
+      "spokenAr": "ومش من غير أعراض جانبية: زي الإسهال، وساعات حساسية خطيرة. واستخدامه من غير لزوم بيزوّد خطر مقاومة البكتيريا للمضادات.",
+      "captionEn": "Not without side effects: diarrhea, sometimes serious allergic reactions. // Unneeded use raises the risk of antibiotic resistance.",
+      "onScreen": "أعراض جانبية + مقاومة المضادات",
+      "visual": "Three flat icons animate in turn beside Dr. Ahmed: a stomach-discomfort icon labelled \"إسهال\", a warning-triangle icon labelled \"حساسية خطيرة\", then a bacteria icon with a shield labelled \"مقاومة\". Dr. Ahmed speaks to camera, waist-up, hands still, for the last sentence. Standard footer stays on screen: \"معلومات عامة للتثقيف، مش بديل لدكتورك\"."
+    },
+    {
+      "start": 24,
+      "end": 31,
+      "spokenAr": "بس فيه حالات ممكن تحتاج مضاد، زي التهاب الحلق العقدي، أو أعراض بتطول. والدكتور هو اللي يحدد.",
+      "captionEn": "Some cases may need an antibiotic: strep throat, // or symptoms that drag on. The doctor decides.",
+      "onScreen": "ممكن تحتاج مضاد: strep throat // أو أعراض بتطول أو بتسوء // الدكتور هو اللي يحدد",
+      "visual": "Dr. Ahmed to camera, calm and warm, waist-up, hands still. Three animated cards appear beside him in turn: a flat throat icon with the label \"strep throat\" (typed text, Latin term last, no brackets); a flat calendar icon (no number on it) with the card text \"أو أعراض بتطول أو بتسوء\"; then a flat doctor icon with \"الدكتور هو اللي يحدد\". No patient, no real throat image. Standard footer stays on screen: \"معلومات عامة للتثقيف، مش بديل لدكتورك\"."
+    },
+    {
+      "start": 31,
+      "end": 37,
+      "spokenAr": "من علامات الخطر: ضيق نفس، أو ألم أو ضغط مستمر في الصدر. اتصل بالإسعاف فورًا.",
+      "captionEn": "Danger signs include trouble breathing, or ongoing chest pain or pressure. // Call an ambulance now.",
+      "onScreen": "من علامات الخطر: // ضيق نفس أو ألم/ضغط مستمر في الصدر // طوارئ: 123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك",
+      "visual": "Dr. Ahmed to camera, calm and serious, waist-up, hands still (if the avatar voice cannot shift tone, the on-screen text carries the seriousness). A small header card \"من علامات الخطر\" with a flat lungs icon and a flat chest icon appears beside him (icons only, no person, no real medical imagery). Then a separate large emergency card inside the safe area: \"طوارئ: 123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك\" with each number set as its own left-to-right run next to its country label so the digits and brackets do not flip in the right-to-left layout. Standard footer stays on screen: \"معلومات عامة للتثقيف، مش بديل لدكتورك\"."
+    },
+    {
+      "start": 37,
+      "end": 43,
+      "spokenAr": "ولو كاتب لك مضاد، اتبع تعليمات دكتورك. واسأله: ده فيروس ولا بكتيريا؟",
+      "captionEn": "Prescribed an antibiotic? Follow your doctor's directions. // Then ask: is this a virus or bacteria?",
+      "onScreen": "اسأل دكتورك: ده فيروس ولا بكتيريا؟ // عندك مضاد من دكتورك؟ اتبع تعليماته",
+      "visual": "Dr. Ahmed to camera, waist-up, calm, hands still, closing the video. An animated question card beside him shows a virus icon and a bacteria icon with the text \"اسأل دكتورك: ده فيروس ولا بكتيريا؟\", and a smaller line \"عندك مضاد من دكتورك؟ اتبع تعليماته\". For the last 4 seconds only (39 to 43 s): lower third with the credential exactly: د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP). Small line above the footer: \"حالة طارئة: 123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك\". Standard footer stays on screen: \"معلومات عامة للتثقيف، مش بديل لدكتورك\". No clinic name, no logo, no brand, no handle, no URL, no QR code, no booking details. Everything sits above the bottom 22% and left of the right 15% of the frame."
+    }
+  ],
+  "captions": {
+    "ytTitle": "مضاد حيوي للبرد والإنفلونزا: خرافة ولا حقيقة؟",
+    "ytDescription": "المضاد الحيوي للبرد والإنفلونزا بينفع ولا لأ؟ في أقل من دقيقة: ليه المضاد مش علاج للبرد، ومتى تسأل دكتورك.\n\nEnglish summary: Antibiotics do not treat colds or flu, which are caused by viruses; they can cause side effects and add to antibiotic resistance, so ask your own doctor.\n\nالمقدّم وصوته في الفيديو ده معمولين بالذكاء الاصطناعي (AI) — نسخة رقمية من د. أحمد عوض.\nThe presenter and voice in this video are AI-generated (a digital likeness of Dr. Ahmed Awad).\n\nالإنفلونزا ممكن يكون ليها دواء مضاد للفيروسات لبعض الناس لو اتبدأ بدري، والدكتور هو اللي يحدد.\nFor some people, an antiviral medicine started early may help with flu; your doctor decides.\n\nمن علامات الخطر: ضيق نفس، أو ألم أو ضغط مستمر في الصدر. ده طوارئ: 123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك.\n\nالمصادر:\n- Health Canada, Fact sheet on antimicrobial medications: https://www.canada.ca/en/health-canada/services/publications/drugs-health-products/antimicrobial-yes-no-fact-sheet.html\n- Public Health Agency of Canada, Antibiotic resistance Q&A: https://www.canada.ca/en/public-health/services/antimicrobial-resistance/awareness-resources/antibiotic-resistance-questions-answers.html\n- CDC, Antibiotic Do's and Don'ts: https://www.cdc.gov/antibiotic-use/about.html\n- Cochrane review (Kenealy, Arroll), Cochrane Database Syst Rev 2025;11:CD000247 (trials searched up to 2013), PubMed: https://pubmed.ncbi.nlm.nih.gov/41277585/\n- Choosing Wisely Canada, Colds, Flu, and Other Respiratory Illnesses: https://choosingwiselycanada.org/download/3667\n- CDC, About Respiratory Illnesses: https://www.cdc.gov/respiratory-viruses/about/index.html\n- MyHealth.Alberta.ca, Influenza (Alberta Health Services adaptation): https://myhealth.alberta.ca/health/Pages/conditions.aspx?hwid=hw122012\n- Alberta.ca, When to call 911: https://www.alberta.ca/when-to-call-911\n\nالمعلومات دي عامة للتوعية، ومش بديل عن الكشف أو الاستشارة الطبية.\nد. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP).\n\n#مضاد_حيوي #خرافة_ولا_حقيقة #صحة #Shorts",
+    "instagram": "المضاد الحيوي للبرد والإنفلونزا؟ خرافة. السبب فيروس، والمضاد الحيوي بيشتغل على البكتيريا بس.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nاللي بتقوله المصادر الصحية (Health Canada، PHAC، CDC، Cochrane):\n- البرد والإنفلونزا سببهم فيروسات، والمضاد الحيوي بيشتغل على البكتيريا بس.\n- حتى لو المخاط أخضر أو أصفر في نزلة البرد، مراجعة كوكرين ما لقتش دليل إن المضاد بيفيد.\n- للمضاد أعراض جانبية زي الإسهال، وساعات حساسية خطيرة. واستخدامه من غير لزوم بيزوّد خطر مقاومة البكتيريا للمضادات.\n- فيه حالات ممكن تحتاج مضاد زي التهاب الحلق العقدي (strep throat) أو أعراض بتطول أو بتسوء، والدكتور هو اللي يحدد.\n\nمن علامات الخطر: ضيق نفس، أو ألم أو ضغط مستمر في الصدر. ده طوارئ: 123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك.\n\nولو كاتب لك مضاد، اتبع تعليمات دكتورك. واسأله: ده فيروس ولا بكتيريا؟\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n\n#مضاد_حيوي #البرد #الإنفلونزا #خرافة_ولا_حقيقة #صحة",
+    "tiktok": "مضاد حيوي للبرد والإنفلونزا: بينفع ولا لأ؟\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\nالبرد والإنفلونزا سببهم فيروسات، والمضاد للبكتيريا بس. فيه حالات (زي التهاب الحلق العقدي أو أعراض بتطول) ممكن تحتاج مضاد، والدكتور هو اللي يحدد.\nمن علامات الخطر: ضيق نفس، أو ألم أو ضغط مستمر في الصدر. ده طوارئ: 123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك.\nولو كاتب لك مضاد، اتبع تعليمات دكتورك. واسأله: ده فيروس ولا بكتيريا؟\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n#مضاد_حيوي #البرد #الإنفلونزا #صحة",
+    "facebook": "المضاد الحيوي بيعالج البرد والإنفلونزا؟ خرافة.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nالبرد والإنفلونزا سببهم فيروسات، والمضاد الحيوي بيشتغل على البكتيريا بس. واستخدامه من غير لزوم بيزوّد خطر مقاومة البكتيريا للمضادات. فيه حالات زي التهاب الحلق العقدي أو أعراض بتطول ممكن تحتاج مضاد، والدكتور هو اللي يحدد.\n\nمن علامات الخطر: ضيق نفس، أو ألم أو ضغط مستمر في الصدر. ده طوارئ: 123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك.\n\nولو كاتب لك مضاد، اتبع تعليمات دكتورك. واسأله: ده فيروس ولا بكتيريا؟\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n\n#مضاد_حيوي #البرد #صحة"
+  },
+  "claims": [
+    {
+      "claim": "Colds and flu are caused by viruses.",
+      "source": "Colds, Flu, and Other Respiratory Illnesses: Don't Rush to Antibiotics (patient pamphlet), Choosing Wisely Canada. Raw PDF text opened in Review 2: 'Viruses cause: All colds and flu.'",
+      "url": "https://choosingwiselycanada.org/download/3667",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Antibiotics work on infections caused by bacteria and do not work on viruses such as common colds and flu, so the myth is false.",
+      "source": "Fact sheet: What you need to know about antimicrobial medications like antibiotics, Health Canada (2024; carried over from the earlier fact-check, wording unchanged). Review 2 also read, in the Choosing Wisely Canada pamphlet: 'Antibiotics kill bacteria, not viruses.'",
+      "url": "https://www.canada.ca/en/health-canada/services/publications/drugs-health-products/antimicrobial-yes-no-fact-sheet.html",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Antibiotics do not treat colds and runny noses even if the mucus is thick, yellow or green.",
+      "source": "Healthy Habits: Antibiotic Do's and Don'ts, CDC (page dated Sept. 23, 2025; carried over, wording unchanged). US source; the biology is general.",
+      "url": "https://www.cdc.gov/antibiotic-use/about.html",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "A Cochrane systematic review found no evidence of benefit from antibiotics for the common cold (and none for persisting acute purulent rhinitis). Spoken without a year and not called new or latest: the abstract says 'For this 2013 update' (searches to February 2013) although the PubMed record is dated 24 Nov 2025; the YouTube description says 'trials searched up to 2013'. The review covers colds and purulent rhinitis, not flu, and the Short ties it to a cold only.",
+      "source": "Antibiotics for the common cold and acute purulent rhinitis (Kenealy T, Arroll B). Cochrane Database Syst Rev 2025;11(11):CD000247, DOI 10.1002/14651858.CD000247.pub4. PMID 41277585. Record and abstract opened in Review 2 through the PubMed metadata tool: 'There is no evidence of benefit from antibiotics for the common cold or for persisting acute purulent rhinitis in children or adults.'",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41277585/",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Antibiotics can cause side effects, including diarrhea.",
+      "source": "Healthy Habits: Antibiotic Do's and Don'ts, CDC (page dated Sept. 23, 2025; carried over). Review 2 also read in the Choosing Wisely Canada pamphlet: 'Nausea, vomiting, and severe diarrhea.'",
+      "url": "https://www.cdc.gov/antibiotic-use/about.html",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Antibiotics can sometimes cause severe, life-threatening allergic reactions (no frequency stated).",
+      "source": "Healthy Habits: Antibiotic Do's and Don'ts, CDC (page dated Sept. 23, 2025; carried over). Review 2 also read in the Choosing Wisely Canada pamphlet: 'Life-threatening allergic reactions.'",
+      "url": "https://www.cdc.gov/antibiotic-use/about.html",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Any use of antibiotics can increase the risk of bacteria developing resistance, so using them when not needed adds risk.",
+      "source": "Fact sheet: What you need to know about antimicrobial medications like antibiotics, Health Canada (2024; carried over, wording unchanged).",
+      "url": "https://www.canada.ca/en/health-canada/services/publications/drugs-health-products/antimicrobial-yes-no-fact-sheet.html",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Overuse and misuse of antibiotics (including using them when they are not needed) is a major contributor to antibiotic resistance.",
+      "source": "Antibiotic resistance questions and answers, Public Health Agency of Canada (page details 2017-11-10; carried over, wording unchanged).",
+      "url": "https://www.canada.ca/en/public-health/services/antimicrobial-resistance/awareness-resources/antibiotic-resistance-questions-answers.html",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Some infections, such as strep throat, may need an antibiotic, and this is a decision for the treating health care provider.",
+      "source": "Colds, Flu, and Other Respiratory Illnesses: Don't Rush to Antibiotics (patient pamphlet), Choosing Wisely Canada. Raw PDF text opened in Review 2: 'You may need an antibiotic if you have specific symptoms' ... 'Strep throat' ... 'If your health care provider does prescribe antibiotics...'. Earlier fact-check also cited CDC 'Strep throat' (Jan. 15, 2026): 'Healthcare providers treat strep throat with antibiotics.' (not reopened in Review 2).",
+      "url": "https://choosingwiselycanada.org/download/3667",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "New in Review 2. Symptoms that drag on or get worse can be a reason to see a doctor, who may decide that an antibiotic is needed. Spoken as 'أعراض بتطول' (symptoms that drag on); on the card and in the Instagram bullet as 'أعراض بتطول أو بتسوء'. The Short gives no number of days for symptoms in general: the 7-day mark in the pamphlet applies to a sinus infection only and is not used anywhere in the Short.",
+      "source": "Choosing Wisely Canada pamphlet (raw PDF text opened in Review 2): 'A sinus infection that doesn't get better in 7 days. Or it gets better and then suddenly gets worse.' MyHealth.Alberta.ca Influenza (opened in Review 2; adaptation date 12/01/2025): 'Watch closely for symptoms of a bacterial infection, such as nasal drainage that changes from clear to coloured' and 'Symptoms don't go away, even with home treatment' as a reason to call the doctor. CDC About Respiratory Illnesses (opened in Review 2, Sept. 10, 2026) lists 'Fever or cough that improve but then return or worsen' among warning signs. These three pages were not reopened in the repair pass.",
+      "url": "https://choosingwiselycanada.org/download/3667",
+      "status": "NEEDS_CHECK: the three sources support 'symptoms that don't go away' and 'return or worsen' as reasons to see a doctor, and a sinus infection that is not better in 7 days as an example that may need an antibiotic. None of them says in so many words that lingering symptoms in general 'may need an antibiotic'. The generalisation rests on the medical reviewer's wording, the hedge 'ممكن' and 'والدكتور هو اللي يحدد'. Confirm with the medical reviewer that the spoken 'أو أعراض بتطول' and the card 'أو أعراض بتطول أو بتسوء' are acceptable."
+    },
+    {
+      "claim": "If a health care provider prescribes an antibiotic, follow the provider's directions (spoken 'اتبع تعليمات دكتورك'). It tells nobody to start, stop or change a medicine.",
+      "source": "Choosing Wisely Canada pamphlet (raw PDF text opened in Review 2): 'If your health care provider does prescribe antibiotics, follow the directions carefully and take all your pills.'",
+      "url": "https://choosingwiselycanada.org/download/3667",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Difficulty breathing or shortness of breath, and persistent pain or pressure in the chest, are among the emergency warning signs for which medical care should be sought immediately. The list is not exhaustive (it also includes confusion, seizures, not urinating, and fever or cough that improve but then return or worsen), which is why the Short says 'من علامات الخطر' (some of the danger signs).",
+      "source": "About Respiratory Illnesses, CDC (page dated Sept. 10, 2026; reopened in Review 2): 'Difficulty breathing or shortness of breath', 'Persistent pain or pressure in the chest or abdomen', ... 'Seek medical care immediately if you experience these warning signs.' The page lists chest or abdomen; the script says chest only, which is a subset.",
+      "url": "https://www.cdc.gov/respiratory-viruses/about/index.html",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "In Alberta (Canada), chest pain is a reason to call 911.",
+      "source": "When to call 911, Alberta.ca (no last-updated date; opened in the Review 2 repair pass): under 'Medical emergency', 'Call 911 if you or someone is in medical distress. This includes: any major injuries or medical trauma, heavy bleeding, chest pain, loss of consciousness, seizures or stroke symptoms'.",
+      "url": "https://www.alberta.ca/when-to-call-911",
+      "status": "VERIFIED (Alberta.ca page opened in the Review 2 repair pass)"
+    },
+    {
+      "claim": "In the United States, 911 is the number to call for a medical emergency such as a suspected heart attack with chest pain.",
+      "source": "Heart Attack - Symptoms, NHLBI, NIH (page opened in the Review 2 repair pass): 'Call 9-1-1 for emergency medical care, even if you are not sure that you're having a heart attack' and 'If you don't know whether your chest pain is angina or a heart attack, call 9-1-1.' Also MedlinePlus Medical Encyclopedia, Heart attack (opened in the same pass): 'If you have symptoms of a heart attack, call 911 or your local emergency number right away.' Scope: both pages are about chest pain and heart attack; the on-screen emergency card gives 911 as the number for the danger signs listed. usa.gov (404), 911.gov (403) and fcc.gov (403) could not be opened.",
+      "url": "https://www.nhlbi.nih.gov/health/heart-attack/symptoms",
+      "status": "VERIFIED (NHLBI, NIH page opened in the Review 2 repair pass; second page: https://medlineplus.gov/ency/article/000195.htm)"
+    },
+    {
+      "claim": "In Alberta, trouble breathing is a reason to call 911 or other emergency services.",
+      "source": "MyHealth.Alberta.ca Influenza (Alberta Health Services adaptation, 12/01/2025; opened in Review 2): 'Call 911 or other emergency services if: You are having trouble breathing, or you feel very short of breath.' The Alberta.ca 911 page does not list breathing trouble, which is why this second Alberta source was added.",
+      "url": "https://myhealth.alberta.ca/health/Pages/conditions.aspx?hwid=hw122012",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "The ambulance number in Egypt is 123.",
+      "source": "Egypt travel advice: Getting help, UK Foreign, Commonwealth and Development Office ('Ambulance: 123'; secondary source, opened in the earlier fact-check and the Review 2 medical review). A 3 Aug 2026 Egypt Telegraph report quoting the head of the Egyptian Ambulance Authority also refers to the 123 line (per the medical review). No official Egyptian page was opened (the Egyptian Ambulance Organization site was not reachable from this session).",
+      "url": "https://www.gov.uk/foreign-travel-advice/egypt/getting-help",
+      "status": "VERIFIED (secondary source only; official Egyptian confirmation still open)"
+    },
+    {
+      "claim": "Description only (not spoken): for some people, an antiviral medicine started early may help with flu, and the doctor decides.",
+      "source": "MyHealth.Alberta.ca Influenza (Alberta Health Services adaptation, 12/01/2025; opened in Review 2): 'Early treatment with an antiviral medicine may reduce the severity of influenza' and 'These antiviral medicines are often given to people who are very sick with the flu'. Single source.",
+      "url": "https://myhealth.alberta.ca/health/Pages/conditions.aspx?hwid=hw122012",
+      "status": "VERIFIED (single Alberta Health Services source opened)"
+    }
+  ],
+  "openChecks": [
+    "Egypt ambulance 123 (shown on screen and in captions): 123 is supported by the UK FCDO travel advice (page opened) and a 3 Aug 2026 news report (per the medical review), and the medical review found no source saying 123 was retired (a unified 112 network was reported in search summaries, not opened). No official Egyptian page was opened: the Egyptian Ambulance Organization site was not reachable from this session. Low risk; the avatar can be generated now, but confirm one official page for 123 before publishing. Canada 911 (Alberta.ca) and US 911 (NHLBI, NIH) were opened in the Review 2 repair pass.",
+    "Symptoms-that-drag-on safety net (spoken beat 5 'أو أعراض بتطول', card 'أو أعراض بتطول أو بتسوء'): the claims row is NEEDS_CHECK because the sources give the 7-day mark only for a sinus infection and do not state in so many words that lingering symptoms in general may need an antibiotic. The 'after a week' wording was removed from the card and from the Instagram bullet. Ask the medical reviewer to confirm the wording; the spoken line is hedged ('ممكن', 'والدكتور هو اللي يحدد').",
+    "Upload step: switch on each platform's own AI / synthetic-content label for YouTube, TikTok, Instagram and Facebook. The current name and location of each setting was not checked in this pass.",
+    "Production QA on the generated video: check every exported frame for invented labels or brand text on the flat icons; check that the digits and brackets in the emergency card read in the right order in the right-to-left layout; check that the avatar voice can sound slower and more serious on beat 6 (if not, the on-screen text carries it) and that it pronounces كوكرين, العقدي and الإسعاف naturally.",
+    "Optional: the antiviral line in the YouTube description rests on one Alberta Health Services source; add a second source if the line is kept. It is not spoken and does not affect the script."
+  ],
+  "changesFromDraft": [
+    "Ending rebuilt for safety (fact-check scriptIssue 1 and complianceIssue 1). The vague 'لو تعبان أو حالتك بتسوء' is gone. A new spoken beat (31-37s) ties urgent symptoms (trouble breathing, ongoing chest pain or pressure) to the emergency call, with 123 (Egypt) / 911 (Canada and US) on screen next to those symptoms, not only in the footer. Three new claim rows were added, each with a source opened in this revision (CDC About Respiratory Illnesses, Alberta.ca When to call 911, UK FCDO for 123).",
+    "Pharmacist removed from the virus-or-bacteria question (fact-check scriptIssue 2). The spoken line and on-screen text now say 'اسأل دكتورك' only, because in Egypt antibiotics can be bought without a prescription and a pharmacist asked 'virus or bacteria?' may just sell one.",
+    "Added a line for viewers who already hold a prescription (fact-check scriptIssue 3): 'ولو كاتب لك مضاد.. ما تقررش لوحدك', plus an on-screen line. It sends them back to the prescriber and tells nobody to start, stop or change anything. It is part of the single call to action (ask your doctor).",
+    "Beat 5: dropped 'بس' so it reads 'والدكتور هو اللي يحدد'. It now matches the on-screen text and no longer conflicts with the end beat (fact-check scriptIssue 4).",
+    "Beat 3: added a cold anchor, 'حتى لو المخاط أخضر أو أصفر في نزلة البرد' (fact-check scriptIssue 5). 'مراجعة كوكرين' stays with no year and is not called new or latest.",
+    "Beat 4: replaced 'وليه تمن' with 'ومش ببلاش' so it cannot be misheard as 'and why' (fact-check scriptIssue 6). English caption changed to 'And it is not free'.",
+    "Hook unchanged (8 spoken words, 7 on-screen words, same graphic in the first frame). Unused hook candidates 4 and 5 are not carried forward, as the fact-check advised. No claim was UNVERIFIED or WRONG, so none was removed.",
+    "Re-timed from 37 s and 84 words to 43 s and 97 spoken words (about 2.26 words per second), because of the new safety beat. The draft's single call to action (ask your own doctor) is kept; the emergency line is safety guidance, not a second call to action.",
+    "Captions written for YouTube, Instagram, TikTok and Facebook. The credential line appears only on the end card, in the YouTube description and in the Instagram caption, exactly as required.",
+    "Review 2: Hook spoken re-skeletoned from '[claim].. خرافة ولا حقيقة؟' to 'هو المضاد الحيوي للبرد والإنفلونزا، بينفع ولا لأ؟' (editorial hook_score, so it no longer matches S03 word for word). The leading 'هو' keeps beat 1 at 8 words in 4 s (2.0 words/s); the hook is 8 spoken words. The first-frame on-screen text 'مضاد حيوي للبرد والإنفلونزا؟ خرافة ولا حقيقة؟' (7 words) is kept as the editorial asked, so the series question and the red stamp stay the signature.",
+    "Review 2: Beat 2 now opens 'لأ، خرافة.' so the answer follows the new spoken question; the '=' on screen is removed ('خرافة | المضاد للبكتيريا بس'); the English caption says 'No, myth.' (language NIT).",
+    "Review 2: Beat 3 on-screen made colloquial and shorter: 'مراجعة كوكرين: مافيش دليل على فايدة المضاد' (language FIX). The cold scope stays in the spoken line and on the tissue graphic label 'نزلة برد'. English caption split into two cues. Spoken pause marker '..' replaced by a comma.",
+    "Review 2: Beat 4 'ومش ببلاش' replaced by 'ومش من غير أعراض جانبية:' because 'ببلاش' can be heard as a comment on price (language FIX); the hedge 'ساعات' and the word 'خطيرة' are kept. English caption rewritten as two cues: 'Not without side effects: diarrhea, sometimes serious allergic reactions. // Unneeded use raises the risk of antibiotic resistance.' Total 19 words in 8 s.",
+    "Review 2: Beat 5 safety net added (medical FIX): spoken 'زي التهاب الحلق العقدي، أو أعراض بتطول. والدكتور هو اللي يحدد' (17 words in 7 s). 'strep throat' is no longer spoken, which also closes the Latin-script-in-speech item; it stays on screen as 'ممكن تحتاج مضاد: strep throat' with the Latin term last and no brackets, then 'أو أعراض مش بتتحسن بعد أسبوع' and 'الدكتور هو اللي يحدد' as separate cards. Captions and the Instagram, TikTok and Facebook bullets carry the same line. New claim row added with sources opened in this pass.",
+    "Review 2: Beat 6 now reads 'من علامات الخطر: ضيق نفس، أو ألم أو ضغط مستمر في الصدر. اتصل بالإسعاف فورًا.' (medical NIT, 15 words in 6 s) so the list is not read as exhaustive; the emergency card adds 'أو رقم الطوارئ في بلدك' after '123 (مصر) / 911 (كندا وأمريكا)', and the same wording is used in all captions. Symptoms and numbers are on separate cards (language FIX); the standard number string and order are kept as the batch rule requires, and the visual note asks for each number to be typeset as its own left-to-right run. Added a second Alberta source row for trouble breathing.",
+    "Review 2: Beat 7 reordered so the single call to action is the last spoken line: 'ولو كاتب لك مضاد، اتبع تعليمات دكتورك. واسأله: ده فيروس ولا بكتيريا؟' ('ما تقررش لوحدك' replaced by the medical NIT wording 'اتبع تعليمات دكتورك'; the instruction to follow the prescriber is safety guidance, the question to the doctor is the one call to action). On-screen second line is now 'عندك مضاد من دكتورك؟ اتبع تعليماته'.",
+    "Review 2: AI-presenter disclosure added everywhere using the batch wording (it replaces the medical reviewer's shorter wording): on-screen tag 'مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice' for the whole video from beat 1, outside the right 15% and bottom 22% UI zones; the Arabic and English lines in the YouTube description right after the English summary; the short Arabic line directly after the hook line in the Instagram, TikTok and Facebook captions. The language reviewer's 'avatar and voice' line was not used because the batch lines apply to every pack.",
+    "Review 2: One standard on-screen footer 'معلومات عامة للتثقيف، مش بديل لدكتورك' from beat 2 to the end (replaces 'للتثقيف العام فقط، مش بديل لدكتورك'); the captions use the same wording. The emergency line is kept in this order: 123 (مصر) / 911 (كندا وأمريكا).",
+    "Review 2: Credential lower third now appears only in the last 4 seconds (39 to 43 s) of beat 7 and in the YouTube description; it is removed from the Instagram caption (batch rule).",
+    "Review 2: Every visual note rewritten for an AI avatar plus animated graphics: the avatar only speaks to camera (waist-up, calm, still hands) and every icon, card, stamp and text is an animated graphic beside or over him, in English. First frame is now graphic-first (a question card over the upper two-thirds with the avatar in the lower part). The tissue stays a flat illustration. The red stamp is kept as the myth-series signature only; no red X over a number.",
+    "Review 2: English captions split into short cues (' // ' marks a new cue) to keep each cue at two lines or fewer and about 17 characters per second or less; the two-dot pause marker was removed from English captions and from the spoken Arabic (commas and full stops are used instead).",
+    "Review 2: YouTube description: Cochrane line now reads 'Cochrane Database Syst Rev 2025;11:CD000247 (trials searched up to 2013)'; MyHealth.Alberta.ca Influenza added to the sources; the Arabic and English antiviral line was added after the disclosure (medical NIT, description only, 'لبعض الناس ... والدكتور هو اللي يحدد'); #Shorts added to the YouTube description only.",
+    "Review 2: Instagram bullets now say 'اللي بتقوله المصادر الصحية (Health Canada، PHAC، CDC، Cochrane):' (medical NIT changes 'الجهات' to 'المصادر' because Cochrane is not a health authority; language FIX names the sources). The first line is a complete hook of about 95 characters, followed by the AI line. Facebook now says 'واستخدامه من غير لزوم بيزوّد خطر مقاومة البكتيريا للمضادات' (language NIT) and carries 3 hashtags; TikTok also carries the emergency line and the first-line hook 'بينفع ولا لأ؟'.",
+    "Review 2: claims[] updated to what is now spoken or shown: unchanged claims keep their earlier VERIFIED status, claims whose sources were opened in this pass say so, and three rows were added (symptoms that drag on or worsen, follow the prescriber's directions, trouble breathing in Alberta) plus one description-only row (antiviral). References to sources nobody opened (PHAC 'Germs and antibiotics', AHS 'Common Cold', WHO AMR fact sheet) were removed from the source notes. The ITU 2019 / 112 note and the 'live-page re-check' open check were replaced: the medical review closed the wording re-check, and the 123 and 911 check is restated.",
+    "Review 2: No trim for this pack (it is not one of the six trim packs). Timings are unchanged: 0-4-9-16-24-31-37-43 s, 43 s target, 100 spoken words (about 2.33 words per second; beats run 2.0 to 2.5).",
+    "Review 2: filmingNote rewritten as the AI-avatar production note. Status stays NEEDS_CHECK because the official Egyptian page for 123 and a US page for 911 are not opened.",
+    "Review 2: Beat 3 on-screen card rescoped to the cold: 'كوكرين: مافيش دليل إن المضاد بيفيد نزلة البرد' (7 words, still colloquial), so the card alone no longer reads as 'Cochrane found no evidence that antibiotics help at all'. The review covers the common cold and persisting acute purulent rhinitis only. This replaces the earlier Review 2 card text 'مراجعة كوكرين: مافيش دليل على فايدة المضاد', which had lost the scope.",
+    "Review 2: Beat 5 card and the Instagram bullet now say 'أو أعراض بتطول أو بتسوء' instead of 'أو أعراض مش بتتحسن بعد أسبوع'. The week figure is sourced only for a sinus infection (Choosing Wisely Canada), not as a rule for any symptoms, and an ordinary cold can last about that long. The new wording matches the spoken 'أعراض بتطول' and the Alberta ('Symptoms don't go away') and CDC ('return or worsen') wording. unverifiedRemoved: the 'after a week' interval for symptoms in general. The claims row is rewritten and now carries NEEDS_CHECK (it was marked VERIFIED although the generalisation is not in the sources); an openChecks line was added.",
+    "Review 2: The 911 claims row was split. The Canada row is VERIFIED (Alberta.ca opened in this pass: 'chest pain' under 'Medical emergency'). The US row is VERIFIED from the NHLBI (NIH) heart-attack page and MedlinePlus, both opened in this pass ('call 9-1-1' / 'call 911 or your local emergency number'). The openChecks emergency-number item now leaves only the official Egyptian page for 123 open.",
+    "Review 2: Beat 7 visual: the doubled percent signs ('22%%', '15%%') were a leftover format escape and are now single '%'.",
+    "Review 2: Reading note: the first nine changesFromDraft lines are the original draft's history. Where they differ from the final pack (the credential in the Instagram caption, 'ومش ببلاش', 'Hook unchanged', 'ما تقررش لوحدك', the on-screen card 'مراجعة كوكرين: مافيش دليل على فايدة المضاد', the 'after a week' card), the later Review 2 lines are what applies."
+  ],
+  "filmingNote": "AI-avatar production note. Dr. Ahmed is an AI avatar with a generated voice, waist-up, vertical 9:16, plain background, speaking to camera, calm and warm, hands still; he does not hold, point at or touch anything, and no expression or gesture is requested. Beat 6 (31-37 s) should sound slower and more serious: test whether the generated voice can do that, and if not, let the on-screen card carry it. Spoken Arabic is Egyptian colloquial with no Latin-script words and no digits; pauses are written as commas and full stops (use the avatar tool's own pause marker if it documents one). Every object is an animated flat graphic placed beside or over him: the capsule, virus and bacteria icons, the red stamp 'خرافة' (myth-series signature), the tissue illustration, the three side-effect icons, the throat and calendar icons, the lungs and chest icons, and the typed cards. The first frame is a graphic-first question card (capsule + virus + question mark) over the upper two-thirds with the avatar below. No real medicine boxes, no brands, no logos, no generated text on icons (all text is typed overlay), no patient. Always on screen: from frame one a small steady tag 'مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice' outside the right 15% and bottom 22% UI zones; from beat 2 the footer 'معلومات عامة للتثقيف، مش بديل لدكتورك'. Beat 6 shows the emergency card '123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك' with each number as its own left-to-right run. Credential lower third exactly 'د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)' in the last 4 seconds only (39-43 s). Before upload, check each exported frame for invented text or brand marks, and switch on each platform's AI / synthetic-content label."
+}

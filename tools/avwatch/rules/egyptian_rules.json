@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "language": "Egyptian colloquial Arabic (Cairo)",
+  "how_to_extend": "Add an object to `rules`. `check` picks the measurement: jeem | qaf | interdental | homograph. A rule fires on every script word (or, without --expect, every transcript word) that contains one of `letters` or equals one of `words` after normalisation (tashkeel removed, alef/ya variants unified, ة=ه). `skip_words` are exempt (e.g. words that are legitimately MSA-style). The thresholds that decide ok/suspect live in calibration.json, not here.",
+  "verdicts": {
+    "ok": "the measurements agree with the expected sound",
+    "suspect": "the measurements point to a different sound than expected; look at the PNG and the numbers",
+    "unknown": "not enough evidence either way (this is the normal outcome for ق: no model here can confirm [ʔ])"
+  },
+  "rules": [
+    {
+      "id": "jeem_g",
+      "check": "jeem",
+      "letters": ["ج"],
+      "expect": "[g]",
+      "expect_phone": "ɡ",
+      "forbid_phone": "dʒ",
+      "description": "ج is [g] in Egyptian colloquial (جلطة = galta, جمعية = gam'eyya, حاجة = ħaːga, جرام = graːm). [dʒ] is the MSA / Levantine / Gulf realisation.",
+      "skip_words": [],
+      "evidence": "phone model P(ɡ) vs P(dʒ) in the word window (primary) + signal check for voiced palatal frication (second opinion)",
+      "calibrated": "partly: clip-level human verdict on 2 clips (4 vs 5), word-level labels inferred"
+    },
+    {
+      "id": "qaf_glottal",
+      "check": "qaf",
+      "letters": ["ق"],
+      "expect": "[ʔ] (glottal stop) in colloquial words",
+      "expect_phone": "ʔ",
+      "forbid_phone": "q k ɡ",
+      "description": "ق is usually a glottal stop in colloquial words (دقيقة = daˈʔiːʔa, بتفرق = bitfaˈrraʔ). It is [q] only in MSA-style words, [g] is Upper-Egyptian / Bedouin.",
+      "skip_words": ["قرآن", "القرآن", "قران", "القران"],
+      "evidence": "phone model: a velar/uvular stop read at the ق is a flag. Absence of one does NOT confirm [ʔ] (the espeak models cannot emit it). With --deep a second model that does emit ʔ is consulted.",
+      "calibrated": "no: 1 clip pair, descriptors only"
+    },
+    {
+      "id": "tisuqsh_dont_drive",
+      "check": "homograph",
+      "words": ["تسوقش", "متسوقش"],
+      "expect": "/ma tisuːʔʃ/  (don't drive)",
+      "expect_phone": "ʔ",
+      "description": "«ما تسوقش» = /ma tisuːʔʃ/ 'don't drive' (يسوق). The ق is a glottal stop and the vowel is long. If the ق is not pronounced the word collapses to «تسوش», which is not the intended sentence.",
+      "evidence": "ASR spelling (does Whisper keep the ق?), velar/uvular stop read at ق, closure descriptors; with --deep the glottal model's ʔ token",
+      "calibrated": "no: 3 clips (1 approved, 3 not chosen), the ASR cue is fitted on them"
+    },
+    {
+      "id": "th_to_t_s",
+      "check": "interdental",
+      "letters": ["ث"],
+      "expect": "[t] or [s] (colloquial)",
+      "expect_phone": "t s",
+      "forbid_phone": "θ",
+      "description": "ث is [t] or [s] in colloquial words (ثلاثة → tlaːta, كثير → kteːr). [θ] belongs to MSA-style words; some educated-speech words keep it, so add exceptions to skip_words.",
+      "skip_words": [],
+      "evidence": "phone model P(θ) in the word window",
+      "calibrated": "no: never tested on labelled audio"
+    },
+    {
+      "id": "dh_to_d_z",
+      "check": "interdental",
+      "letters": ["ذ"],
+      "expect": "[d] or [z] (colloquial)",
+      "expect_phone": "d z",
+      "forbid_phone": "ð",
+      "description": "ذ is [d] or [z] in colloquial words (ذكر → dakar, هذا → da). [ð] belongs to MSA-style words.",
+      "skip_words": [],
+      "evidence": "phone model P(ð) in the word window",
+      "calibrated": "no: never tested on labelled audio"
+    }
+  ]
+}

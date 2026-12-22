@@ -1,0 +1,19 @@
+{
+ "pack": "S03",
+ "gen": {
+  "tagAr": "مقدّم وصوت بالذكاء الاصطناعي",
+  "tagEn": "AI-generated presenter & voice",
+  "footer": "معلومات عامة للتثقيف، مش بديل لدكتورك",
+  "credential": "د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)",
+  "desc": "S03 - Can the flu shot give you the flu? | Dr. Ahmed Awad - Family Physician | AI-generated presenter and voice"
+ },
+ "beats": [
+  {"beat": 1, "rows": [{"kind": "hero", "text": "الحقنة بتجيب لك الإنفلونزا؟\nخرافة ولا حقيقة؟", "static": true}]},
+  {"beat": 2, "rows": [{"kind": "stamp", "text": "خرافة", "line": 2, "f": 0.2}, {"kind": "pill", "text": "الحقنة مش ممكن تعدّيك بالإنفلونزا", "line": 2, "f": 0.5}]},
+  {"beat": 3, "rows": [{"kind": "pill", "text": "مفيش فيروس حي", "line": 3, "f": 0.45}, {"kind": "pill", "text": "أغلب الحقن: فيروس ميت\ninactivated", "line": 4, "f": 0.15}]},
+  {"beat": 4, "rows": [{"kind": "pill", "text": "وجع دراع", "line": 6, "f": 0.25}, {"kind": "pill", "text": "حرارة خفيفة · صداع", "line": 6, "f": 0.6}, {"kind": "hero", "text": "غالبا بتخلص لوحدها في كام يوم", "line": 7, "f": 0.1}], "band": {"kind": "emerg", "text": "صعوبة تنفس أو دوخة بعد التطعيم؟ إسعاف: 123 (مصر) / 911 (كندا وأمريكا)"}},
+  {"beat": 5, "rows": [{"kind": "pill", "text": "حقنة وهمية: \u200e35%", "line": 9, "f": 0.6}, {"kind": "pill", "text": "تطعيم حقيقي: \u200e34%", "line": 11, "f": 0.1}, {"kind": "hero", "text": "مفيش فرق ملحوظ في الدراسة دي", "line": 11, "f": 0.35}], "band": {"kind": "emerg", "text": "صعوبة تنفس أو دوخة بعد التطعيم؟ إسعاف: 123 (مصر) / 911 (كندا وأمريكا)"}},
+  {"beat": 6, "rows": [{"kind": "hero", "text": "التعب بعد الحقنة\nمش معناه إنها عديتك"}], "band": {"kind": "emerg", "text": "صعوبة تنفس أو دوخة بعد التطعيم؟ إسعاف: 123 (مصر) / 911 (كندا وأمريكا)"}},
+  {"beat": 7, "rows": [{"kind": "ask", "label": "لو الأعراض طولت", "text": "اسأل دكتورك: الأعراض دي\nمن الحقنة ولا حاجة تانية؟"}], "band": {"kind": "emerg", "text": "صعوبة تنفس أو دوخة بعد التطعيم؟ إسعاف: 123 (مصر) / 911 (كندا وأمريكا)"}}
+ ]
+}

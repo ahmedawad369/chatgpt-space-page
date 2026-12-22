@@ -1,0 +1,506 @@
+{
+ "pack": "S14",
+ "items": [
+  {
+   "line": 1,
+   "word": "الهيمالايا",
+   "kind": "loanword",
+   "meaning_intended": "the Himalayas",
+   "egyptian_reading": "الْهِيمَالَايَا",
+   "ipa": "/elhimaˈlaːja/",
+   "why": "Foreign place name; unvowelled it is easy to voice with Standard long vowels and a long final aː. Egyptian: el-himaalaya, 3 short-ish syllables then stress on the heavy penult laː, final a short.",
+   "confidence": "medium"
+  },
+  {
+   "line": 1,
+   "word": "فيه",
+   "kind": "homograph",
+   "meaning_intended": "it has / there is in it",
+   "egyptian_reading": "فِيهْ",
+   "ipa": "/ˈfiːh/",
+   "why": "Unvowelled it can be read Standard fiːhi (in it); Egyptian gives fiːh with no final vowel.",
+   "confidence": "medium"
+  },
+  {
+   "line": 1,
+   "word": "صوديوم",
+   "kind": "loanword",
+   "meaning_intended": "sodium",
+   "egyptian_reading": "صُودْيُوم",
+   "ipa": "/sˤoːˈdjoːm/",
+   "why": "Loanword: Egyptian has mid [o] (soodyoom) where a Standard reader gives suːdiːjuːm; emphatic sˤ from ص; final CVVC is superheavy so stress is final.",
+   "confidence": "medium"
+  },
+  {
+   "line": 1,
+   "word": "أقل",
+   "kind": "qaaf",
+   "meaning_intended": "less",
+   "egyptian_reading": "أَقَلّ",
+   "ipa": "/ʔaˈʔall/",
+   "why": "Colloquial word: ق=[ʔ] (aʔall), not aqal; geminate final ll (shadda not written); final CVCC syllable is superheavy so stress is final.",
+   "confidence": "medium"
+  },
+  {
+   "line": 1,
+   "word": "لأ",
+   "kind": "vowel_stress",
+   "meaning_intended": "no",
+   "egyptian_reading": "لَأْ",
+   "ipa": "/ˈlaʔ/",
+   "why": "Colloquial no: short a plus final glottal stop (laʔ); unvowelled it is easily read as long Standard laː or as a two-syllable la-a.",
+   "confidence": "medium"
+  },
+  {
+   "line": 2,
+   "word": "الصوديوم",
+   "kind": "loanword",
+   "meaning_intended": "the sodium",
+   "egyptian_reading": "الصُّودْيُوم",
+   "ipa": "/essˤoːˈdjoːm/",
+   "why": "Same loanword as line 1 with the article: ال assimilates to the sun letter ص (essˤ-), Egyptian mid [o] not [u], stress on the final superheavy syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 2,
+   "word": "والهيمالايا",
+   "kind": "loanword",
+   "meaning_intended": "and Himalayan",
+   "egyptian_reading": "وِلْهِيمَالَايَا",
+   "ipa": "/welhimaˈlaːja/",
+   "why": "Same as الهيمالايا with the prefixed و (we-); needs its own entry because the dictionary matches whole tokens.",
+   "confidence": "medium"
+  },
+  {
+   "line": 2,
+   "word": "تقريباً",
+   "kind": "qaaf",
+   "meaning_intended": "approximately",
+   "egyptian_reading": "تَقْرِيبًا",
+   "ipa": "/taʔˈriːban/",
+   "why": "Colloquial-used adverb: ق=[ʔ] (taʔriiban), a Standard reader says taqrīban with [q]; stress on the heavy penult riː.",
+   "confidence": "high"
+  },
+  {
+   "line": 2,
+   "word": "زي",
+   "kind": "vowel_stress",
+   "meaning_intended": "like / the same as",
+   "egyptian_reading": "زَيّ",
+   "ipa": "/ˈzajj/",
+   "why": "Colloquial word for like: unvowelled it can be read zī (the letter name); Egyptian is zayy, one syllable with geminate y.",
+   "confidence": "medium"
+  },
+  {
+   "line": 3,
+   "word": "واللون",
+   "kind": "vowel_stress",
+   "meaning_intended": "and the colour",
+   "egyptian_reading": "وِاللُّون",
+   "ipa": "/welˈloːn/",
+   "why": "Cairene aw -> oː: the colour is loon, not Standard lawn; و is we- and the article assimilates (we-l-loon); stress on the final superheavy syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 3,
+   "word": "بكميات",
+   "kind": "vowel_stress",
+   "meaning_intended": "in quantities",
+   "egyptian_reading": "بِكَمِّيَّات",
+   "ipa": "/bekammiˈjaːt/",
+   "why": "Geminate m (and y) are not written, so a reader may say bikamiyyaat with a single m; Egyptian be-kammiyyaat with stress on the final superheavy syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 4,
+   "word": "مش",
+   "kind": "vowel_stress",
+   "meaning_intended": "not",
+   "egyptian_reading": "مِشْ",
+   "ipa": "/ˈmiʃ/",
+   "why": "Colloquial negation; unvowelled it may be voiced mash/mush; Egyptian is mish.",
+   "confidence": "medium"
+  },
+  {
+   "line": 4,
+   "word": "تعمل",
+   "kind": "vowel_stress",
+   "meaning_intended": "(you) make",
+   "egyptian_reading": "تِعْمِل",
+   "ipa": "/ˈteʕmel/",
+   "why": "Colloquial present 2nd person tiʕmil; a Standard reader says taʕmal(u). Stress on the heavy first syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 4,
+   "word": "فرق",
+   "kind": "qaaf",
+   "meaning_intended": "difference",
+   "egyptian_reading": "فَرْق",
+   "ipa": "/ˈfarʔ/",
+   "why": "Colloquial word: ق=[ʔ] (farʔ), not farq; one heavy syllable with final cluster.",
+   "confidence": "high"
+  },
+  {
+   "line": 4,
+   "word": "الفايدة",
+   "kind": "vowel_stress",
+   "meaning_intended": "the benefit",
+   "egyptian_reading": "الْفَايْدَة",
+   "ipa": "/elˈfaːjda/",
+   "why": "Colloquial spelling of فائدة: Egyptian fayda has two syllables (faa-yda); a Standard reader splits it faa-yi-da with an extra vowel. Stress on the heavy first syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 4,
+   "word": "الغذائية",
+   "kind": "th_dh_zh",
+   "meaning_intended": "nutritional (adj.)",
+   "egyptian_reading": "الْغِذَائِيَّة",
+   "ipa": "/elɣezaːˈʔejja/",
+   "why": "MSA-origin word: Egyptian turns ذ into [z] (ɣezaaʔeyya), whereas a Standard reader gives interdental [ð]; hamza ئ kept as [ʔ]; stress on the heavy penult ʔej.",
+   "confidence": "high"
+  },
+  {
+   "line": 5,
+   "word": "هيلث",
+   "kind": "loanword",
+   "meaning_intended": "Health (as in Health Canada)",
+   "egyptian_reading": "هِيلْث",
+   "ipa": "/ˈhelθ/",
+   "why": "English word \"health\" written in Arabic: a reader would say hīlath/haylath. Meant English-like [helθ], one syllable; he would say the brand name in English form, so θ is kept (a fully Arabized speaker might say helt/hels).",
+   "confidence": "medium"
+  },
+  {
+   "line": 5,
+   "word": "كندا",
+   "kind": "loanword",
+   "meaning_intended": "Canada",
+   "egyptian_reading": "كَنَدَا",
+   "ipa": "/ˈkanada/",
+   "why": "Unvowelled كندا is easily read as two syllables kandā or kunda; Egyptian is ka-na-da, stress on the first syllable, short final a.",
+   "confidence": "high"
+  },
+  {
+   "line": 6,
+   "word": "كندا",
+   "kind": "loanword",
+   "meaning_intended": "Canada",
+   "egyptian_reading": "كَنَدَا",
+   "ipa": "/ˈkanada/",
+   "why": "Same as line 5.",
+   "confidence": "high"
+  },
+  {
+   "line": 6,
+   "word": "الصوديوم",
+   "kind": "loanword",
+   "meaning_intended": "the sodium",
+   "egyptian_reading": "الصُّودْيُوم",
+   "ipa": "/essˤoːˈdjoːm/",
+   "why": "Same as line 2.",
+   "confidence": "medium"
+  },
+  {
+   "line": 6,
+   "word": "مش",
+   "kind": "vowel_stress",
+   "meaning_intended": "not",
+   "egyptian_reading": "مِشْ",
+   "ipa": "/ˈmiʃ/",
+   "why": "Same as line 4.",
+   "confidence": "medium"
+  },
+  {
+   "line": 6,
+   "word": "الملّاحة",
+   "kind": "homograph",
+   "meaning_intended": "the salt shaker",
+   "egyptian_reading": "الْمَلَّاحَة",
+   "ipa": "/elmalˈlaːħa/",
+   "why": "Without the shadda الملاحة is \"navigation\" (al-milaaħa); with the shadda it is the salt shaker (il-mallaaħa), which is meant. Stress on the heavy penult laː.",
+   "confidence": "high"
+  },
+  {
+   "line": 7,
+   "word": "المية",
+   "kind": "homograph",
+   "meaning_intended": "the hundred (as in per cent)",
+   "egyptian_reading": "الْمِيَّة",
+   "ipa": "/elˈmijja/",
+   "why": "Unvowelled المية is also \"the water\" (Egyptian il-mayya); here it is miyya = hundred (في المية = percent). A wrong reading would be a clear semantic error.",
+   "confidence": "high"
+  },
+  {
+   "line": 7,
+   "word": "المصنّع",
+   "kind": "homograph",
+   "meaning_intended": "the processed (food)",
+   "egyptian_reading": "الْمُصَنَّع",
+   "ipa": "/elmoˈsˤannaʕ/",
+   "why": "Without the shadda it is read المصنع = the factory (al-maṣnaʕ); here it is the participle musannaʕ = processed. Emphatic sˤ, geminate n, stress on the heavy penult sˤan.",
+   "confidence": "high"
+  },
+  {
+   "line": 7,
+   "word": "والجاهز",
+   "kind": "geem",
+   "meaning_intended": "and the ready-made (prepared food)",
+   "egyptian_reading": "وِالْجَاهِز",
+   "ipa": "/welˈɡaːhez/",
+   "why": "ج=[ɡ]; prefix و plus article; stress on the heavy penult ɡaa.",
+   "confidence": "high"
+  },
+  {
+   "line": 8,
+   "word": "بنضيفه",
+   "kind": "homograph",
+   "meaning_intended": "(we) add it",
+   "egyptian_reading": "بِنْضِيفُهْ",
+   "ipa": "/benˈdˤiːfu/",
+   "why": "Colloquial b-+n-+dˤiif+u. A Standard reader may parse it as a noun (ضيفه = his guest) or give wrong vowels; Egyptian bi-ndˤiif-u with stress on the long penult iː.",
+   "confidence": "medium"
+  },
+  {
+   "line": 8,
+   "word": "حداشر",
+   "kind": "vowel_stress",
+   "meaning_intended": "eleven",
+   "egyptian_reading": "حِدَاشَر",
+   "ipa": "/ħeˈdaːʃar/",
+   "why": "Colloquial number eleven (ħidaashar); not a Standard word so vowels will be guessed. Stress on the heavy penult daa.",
+   "confidence": "high"
+  },
+  {
+   "line": 8,
+   "word": "المية",
+   "kind": "homograph",
+   "meaning_intended": "the hundred (as in per cent)",
+   "egyptian_reading": "الْمِيَّة",
+   "ipa": "/elˈmijja/",
+   "why": "Same as line 7: hundred, not water (mayya).",
+   "confidence": "high"
+  },
+  {
+   "line": 8,
+   "word": "بس",
+   "kind": "homograph",
+   "meaning_intended": "only",
+   "egyptian_reading": "بَسّ",
+   "ipa": "/ˈbass/",
+   "why": "Unvowelled it can be read bus (vehicle) or bi-s; Egyptian is geminate bass.",
+   "confidence": "medium"
+  },
+  {
+   "line": 9,
+   "word": "سيدات",
+   "kind": "vowel_stress",
+   "meaning_intended": "ladies / women",
+   "egyptian_reading": "سَيِّدَات",
+   "ipa": "/sajjeˈdaːt/",
+   "why": "Geminate y is not written, so a reader may say siidaat; Egyptian sayyedaat with stress on the final superheavy syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 9,
+   "word": "مدن",
+   "kind": "homograph",
+   "meaning_intended": "cities",
+   "egyptian_reading": "مُدُن",
+   "ipa": "/ˈmodon/",
+   "why": "Unvowelled it can be read madan or madana; meant: plural of مدينة (mudun), Egyptian modon, stress on the first heavy syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 9,
+   "word": "مصر",
+   "kind": "vowel_stress",
+   "meaning_intended": "Egypt",
+   "egyptian_reading": "مَصْر",
+   "ipa": "/ˈmasˤr/",
+   "why": "Standard reads Miṣr; Egyptians say Maṣr (one syllable, emphatic sˤ).",
+   "confidence": "high"
+  },
+  {
+   "line": 10,
+   "word": "الجبنة",
+   "kind": "geem",
+   "meaning_intended": "the cheese",
+   "egyptian_reading": "الْجِبْنَة",
+   "ipa": "/elˈɡebna/",
+   "why": "ج=[ɡ]; Egyptian il-gibna with the heavy first syllable stressed.",
+   "confidence": "high"
+  },
+  {
+   "line": 10,
+   "word": "البيضاء",
+   "kind": "vowel_stress",
+   "meaning_intended": "the white (f.)",
+   "egyptian_reading": "الْبِيضَا",
+   "ipa": "/elˈbeːdˤa/",
+   "why": "Egyptian ay -> eː and the final hamza drops: il-beeda (not al-bayḍaaʔ); ض=[dˤ]; stress on the heavy penult beː.",
+   "confidence": "medium"
+  },
+  {
+   "line": 11,
+   "word": "كندا",
+   "kind": "loanword",
+   "meaning_intended": "Canada",
+   "egyptian_reading": "كَنَدَا",
+   "ipa": "/ˈkanada/",
+   "why": "Same as line 5.",
+   "confidence": "high"
+  },
+  {
+   "line": 11,
+   "word": "الأقصى",
+   "kind": "qaaf",
+   "meaning_intended": "the maximum (الحد الأقصى)",
+   "egyptian_reading": "الْأَقْصَى",
+   "ipa": "/elˈʔaʔsˤa/",
+   "why": "Common phrase il-ħadd il-aʔsˤa: ق=[ʔ] in colloquial speech (a Standard reader says aqṣā with [q]); some educated speakers keep [q], so medium.",
+   "confidence": "medium"
+  },
+  {
+   "line": 11,
+   "word": "لمعظم",
+   "kind": "th_dh_zh",
+   "meaning_intended": "for most (of)",
+   "egyptian_reading": "لِمُعْظَم",
+   "ipa": "/leˈmoʕzˤam/",
+   "why": "ظ=[zˤ] in Egyptian (a Standard reader gives interdental ðˤ); stress on the heavy first syllable moʕ.",
+   "confidence": "high"
+  },
+  {
+   "line": 12,
+   "word": "ألفين",
+   "kind": "vowel_stress",
+   "meaning_intended": "two thousand",
+   "egyptian_reading": "أَلْفِين",
+   "ipa": "/ʔalˈfeːn/",
+   "why": "Egyptian ay -> eː (alfeen), not Standard dual alfayn; stress on the final superheavy syllable.",
+   "confidence": "high"
+  },
+  {
+   "line": 12,
+   "word": "وتلتمية",
+   "kind": "vowel_stress",
+   "meaning_intended": "and three hundred",
+   "egyptian_reading": "وِتُلْتُمِيَّة",
+   "ipa": "/wetoltoˈmijja/",
+   "why": "Cairene hundreds compound tultumiyya (talat+miyya); not a Standard word so vowels will be guessed. Stress on the heavy penult mij.",
+   "confidence": "medium"
+  },
+  {
+   "line": 12,
+   "word": "مللي",
+   "kind": "loanword",
+   "meaning_intended": "milli- (prefix of milligram)",
+   "egyptian_reading": "مِلِّي",
+   "ipa": "/ˈmilli/",
+   "why": "Unit prefix: Egyptian milli (geminate l), a reader may say malalii or mulli.",
+   "confidence": "medium"
+  },
+  {
+   "line": 12,
+   "word": "جرام",
+   "kind": "geem",
+   "meaning_intended": "gram",
+   "egyptian_reading": "جِرَام",
+   "ipa": "/ɡeˈraːm/",
+   "why": "ج=[ɡ]; loanword gram with Egyptian epenthetic vowel; stress on the final superheavy syllable.",
+   "confidence": "high"
+  },
+  {
+   "line": 12,
+   "word": "صوديوم",
+   "kind": "loanword",
+   "meaning_intended": "sodium",
+   "egyptian_reading": "صُودْيُوم",
+   "ipa": "/sˤoːˈdjoːm/",
+   "why": "Same as line 1.",
+   "confidence": "medium"
+  },
+  {
+   "line": 12,
+   "word": "اليوم",
+   "kind": "vowel_stress",
+   "meaning_intended": "the day (per day)",
+   "egyptian_reading": "الْيُوم",
+   "ipa": "/elˈjoːm/",
+   "why": "Cairene aw -> oː: el-yoom, Standard says al-yawm.",
+   "confidence": "high"
+  },
+  {
+   "line": 12,
+   "word": "كله",
+   "kind": "vowel_stress",
+   "meaning_intended": "all of it",
+   "egyptian_reading": "كُلُّه",
+   "ipa": "/ˈkullu/",
+   "why": "Egyptian kullu (suffix -u, geminate l); unvowelled it can be read kalaha/kulluhu/kullihi.",
+   "confidence": "medium"
+  },
+  {
+   "line": 13,
+   "word": "دكتورك",
+   "kind": "loanword",
+   "meaning_intended": "your doctor",
+   "egyptian_reading": "دُكْتُورَك",
+   "ipa": "/dokˈtoːrak/",
+   "why": "Loanword: Egyptian doktoor with mid o and long oː (Standard duktūr), masculine suffix -ak; stress on the heavy penult toː.",
+   "confidence": "high"
+  },
+  {
+   "line": 13,
+   "word": "كمية",
+   "kind": "vowel_stress",
+   "meaning_intended": "amount",
+   "egyptian_reading": "كَمِّيَّة",
+   "ipa": "/kamˈmijja/",
+   "why": "Geminate m (and y) are not written, so a reader may say kamiyya; Egyptian kammiyya, stress on the heavy penult mij.",
+   "confidence": "medium"
+  },
+  {
+   "line": 13,
+   "word": "الصوديوم",
+   "kind": "loanword",
+   "meaning_intended": "the sodium",
+   "egyptian_reading": "الصُّودْيُوم",
+   "ipa": "/essˤoːˈdjoːm/",
+   "why": "Same as line 2.",
+   "confidence": "medium"
+  },
+  {
+   "line": 13,
+   "word": "المناسبة",
+   "kind": "homograph",
+   "meaning_intended": "the suitable (f.)",
+   "egyptian_reading": "الْمُنَاسِبَة",
+   "ipa": "/elmoˈnaːseba/",
+   "why": "Unvowelled it is also المناسَبة = \"the occasion\" (munaasaba); meant the adjective munaasiba (suitable, modifying the amount). Penult is light so stress goes to the antepenult naa.",
+   "confidence": "high"
+  },
+  {
+   "line": 13,
+   "word": "ليا",
+   "kind": "vowel_stress",
+   "meaning_intended": "for me",
+   "egyptian_reading": "لِيَّا",
+   "ipa": "/ˈlijja/",
+   "why": "Colloquial liyya (geminate y, not written); unvowelled it is easily read layaa/liyaa.",
+   "confidence": "medium"
+  },
+  {
+   "line": 13,
+   "word": "اليوم",
+   "kind": "vowel_stress",
+   "meaning_intended": "the day (per day)",
+   "egyptian_reading": "الْيُوم",
+   "ipa": "/elˈjoːm/",
+   "why": "Same as line 12.",
+   "confidence": "high"
+  }
+ ],
+ "notes": "Checked every token of all 13 lines. Geem tokens in S14: والجاهز (7), الجبنة (10), جرام (12) only. Qaaf: أقل, تقريباً, فرق, الأقصى. ظ: لمعظم; ذ: الغذائية. Key homographs: المية = hundred not water (lines 7,8), الملّاحة = shaker not navigation, المصنّع = processed not factory, المناسبة = suitable not occasion, مصر = Masr. Deliberately NOT listed (read acceptably by a Standard-biased TTS): ملح, الأكل, بالوزن, يعني, خرافة, الوردي, معادن, صغيرة, كفاية, ده, واللي, إحنا, حوالي, سبعة/وسبعين, دراسة, على, وأمريكا, أغلب, الحد, الكبار, نصيبها, كان, كبير, اسأل, كام. Same-sound entries repeat per line (dictionary is token-based, so duplicates collapse to one entry per word). Mid-vowel/stress conventions follow the other audits (S02-S13); sun-letter assimilation written for الصوديوم (essˤ-)."
+}

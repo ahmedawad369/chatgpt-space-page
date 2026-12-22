@@ -1,0 +1,145 @@
+[
+  {
+    "n": 1,
+    "beat": 1,
+    "ar": "ملح الهيمالايا فيه صوديوم أقل من ملح الأكل؟ بالوزن… لأ.",
+    "en": "Does Himalayan salt have less sodium than table salt? By weight… no.",
+    "approxSeconds": 4.3,
+    "note": "الهوك: سؤال هادي ودافي، وقول «الهيمالايا» بوضوح وشدّد على «بالوزن». وقفة بعد علامة الاستفهام، وبعد «بالوزن…» وقفة قصيرة وبعدها «لأ» بوضوح.",
+    "noteEn": "Hook: a calm, warm question; say 'الهيمالايا' clearly and stress 'بالوزن'. Pause after the question mark, a short pause after 'بالوزن…', then 'لأ' clearly.",
+    "digits": false,
+    "words": 10
+  },
+  {
+    "n": 2,
+    "beat": 2,
+    "ar": "بالوزن، الصوديوم في ملح البحر والهيمالايا تقريباً زي ملح الأكل… يعني خرافة.",
+    "en": "By weight, sea and Himalayan salt have about the same sodium as table salt… a myth.",
+    "approxSeconds": 5.2,
+    "note": "شدّد على «بالوزن» و«تقريباً»، وقول «الهيمالايا» بوضوح. وقفة قصيرة عند الـ«…» وبعدها «يعني خرافة» بهدوء.",
+    "noteEn": "Stress 'بالوزن' and 'تقريباً', and say 'الهيمالايا' clearly. Short pause at the '…', then 'يعني خرافة' calmly.",
+    "digits": false,
+    "words": 12
+  },
+  {
+    "n": 3,
+    "beat": 3,
+    "ar": "واللون الوردي ده من معادن بكميات صغيرة…",
+    "en": "The pink color is from small amounts of minerals…",
+    "approxSeconds": 3.0,
+    "note": "نبرة هادية ومعلوماتية. قول «بكميات صغيرة» بوضوح، ووقفة قصيرة عند الـ«…».",
+    "noteEn": "Calm, informative tone. Say 'بكميات صغيرة' clearly, with a short pause at the '…'.",
+    "digits": false,
+    "words": 7
+  },
+  {
+    "n": 4,
+    "beat": 3,
+    "ar": "مش كفاية تعمل فرق في الفايدة الغذائية.",
+    "en": "not enough to make a nutritional difference.",
+    "approxSeconds": 3.0,
+    "note": "كمّل على طول بعد الوقفة. قول «مش كفاية» و«الفايدة الغذائية» بوضوح، من غير مبالغة.",
+    "noteEn": "Continue right after the pause. Say 'مش كفاية' and 'الفايدة الغذائية' clearly, without exaggeration.",
+    "digits": false,
+    "words": 7
+  },
+  {
+    "n": 5,
+    "beat": 4,
+    "ar": "الأهم: حسب هيلث كندا،",
+    "en": "What matters more: per Health Canada,",
+    "approxSeconds": 1.7,
+    "note": "قول «هيلث كندا» بوضوح وببطء شوية زي ما هي مكتوبة. وقفة صغيرة عند النقطتين وبعد الفاصلة.",
+    "noteEn": "Say 'هيلث كندا' clearly and a little slowly, exactly as written. Small pause at the colon and after the comma.",
+    "digits": false,
+    "words": 4
+  },
+  {
+    "n": 6,
+    "beat": 4,
+    "ar": "في كندا وأمريكا أغلب الصوديوم مش من الملّاحة.",
+    "en": "in Canada and the US most sodium isn't from the shaker.",
+    "approxSeconds": 3.5,
+    "note": "قول «كندا وأمريكا» بوضوح، وبعدها «الملّاحة» بتشديد اللام زي ما هي مكتوبة.",
+    "noteEn": "Say 'كندا وأمريكا' clearly, then 'الملّاحة' with the doubled ل exactly as written.",
+    "digits": false,
+    "words": 8
+  },
+  {
+    "n": 7,
+    "beat": 4,
+    "ar": "حوالي سبعة وسبعين في المية من الأكل المصنّع والجاهز…",
+    "en": "About 77% is from processed and prepared food…",
+    "approxSeconds": 3.9,
+    "note": "اقرأ «سبعة وسبعين في المية» زي ما هي مكتوبة بالحروف، ببطء ووضوح (مش 77). شدّد على «حوالي»، وقول «المصنّع» بتشديد النون.",
+    "noteEn": "Read 'سبعة وسبعين في المية' exactly as spelled in letters, slowly and clearly (not as digits). Stress 'حوالي', and say 'المصنّع' with the doubled ن.",
+    "digits": true,
+    "words": 9
+  },
+  {
+    "n": 8,
+    "beat": 4,
+    "ar": "واللي إحنا بنضيفه حوالي حداشر في المية بس.",
+    "en": "only about 11% is added by us.",
+    "approxSeconds": 3.5,
+    "note": "اقرأ «حداشر في المية» زي ما هي مكتوبة بالحروف وبوضوح (مش 11)، وشدّد على «حوالي» و«بس». خلّي الرقمين واضحين ومنفصلين.",
+    "noteEn": "Read 'حداشر في المية' exactly as spelled in letters, clearly (not as digits). Stress 'حوالي' and 'بس'. Keep the two numbers clear and distinct.",
+    "digits": true,
+    "words": 8
+  },
+  {
+    "n": 9,
+    "beat": 5,
+    "ar": "وفي دراسة على سيدات في مدن مصر،",
+    "en": "And in a study of women in Egyptian cities,",
+    "approxSeconds": 3.0,
+    "note": "نبرة طبيعية. قول «سيدات في مدن مصر» بوضوح، ووقفة صغيرة عند الفاصلة.",
+    "noteEn": "Natural tone. Say 'سيدات في مدن مصر' clearly, with a small pause at the comma.",
+    "digits": false,
+    "words": 7
+  },
+  {
+    "n": 10,
+    "beat": 5,
+    "ar": "الجبنة البيضاء نصيبها كان كبير.",
+    "en": "white cheese had a big share.",
+    "approxSeconds": 2.2,
+    "note": "قول «الجبنة البيضاء» و«كبير» بوضوح، من غير تهويل.",
+    "noteEn": "Say 'الجبنة البيضاء' and 'كبير' clearly, without drama.",
+    "digits": false,
+    "words": 5
+  },
+  {
+    "n": 11,
+    "beat": 6,
+    "ar": "الحد الأقصى لمعظم الكبار في كندا:",
+    "en": "Canada's maximum for most adults:",
+    "approxSeconds": 2.6,
+    "note": "قول «الحد الأقصى» و«لمعظم الكبار» بوضوح. وقفة صغيرة عند النقطتين قبل الرقم.",
+    "noteEn": "Say 'الحد الأقصى' and 'لمعظم الكبار' clearly. Small pause at the colon before the number.",
+    "digits": false,
+    "words": 6
+  },
+  {
+    "n": 12,
+    "beat": 6,
+    "ar": "ألفين وتلتمية مللي جرام صوديوم في اليوم… من الأكل كله.",
+    "en": "2300 mg of sodium a day… from all your food.",
+    "approxSeconds": 4.3,
+    "note": "اقرأ «ألفين وتلتمية مللي جرام» كلها زي ما هي مكتوبة بالحروف (مش 2300، ومش «تلاتمية»)، ببطء ووضوح، ومتسيبش «مللي جرام». وقفة قصيرة عند الـ«…» وبعدها «من الأكل كله» بوضوح.",
+    "noteEn": "Read the whole phrase 'ألفين وتلتمية مللي جرام' exactly as spelled in letters (not as digits, and not 'تلاتمية'), slowly and clearly, and do not drop 'مللي جرام'. Short pause at the '…', then 'من الأكل كله' clearly.",
+    "digits": true,
+    "words": 10
+  },
+  {
+    "n": 13,
+    "beat": 7,
+    "ar": "اسأل دكتورك: كمية الصوديوم المناسبة ليا في اليوم كام؟",
+    "en": "Ask your own doctor: how much sodium a day is right for me?",
+    "approxSeconds": 3.9,
+    "note": "آخر سطر: سؤال دافي ومفتوح (ده الـ call to action الوحيد). وقفة صغيرة عند النقطتين، واسكت ثانيتين بعد ما تخلص.",
+    "noteEn": "Last line: a warm, open question (the only call to action). Small pause at the colon; hold about 2 seconds of silence after it.",
+    "digits": false,
+    "words": 9
+  }
+]

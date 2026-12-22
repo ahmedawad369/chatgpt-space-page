@@ -1,0 +1,18 @@
+{
+ "pack": "S09",
+ "gen": {
+  "tagAr": "مقدّم وصوت بالذكاء الاصطناعي",
+  "tagEn": "AI-generated presenter & voice",
+  "footer": "معلومات عامة للتثقيف، مش بديل لدكتورك",
+  "credential": "د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)",
+  "desc": "S09 - blood pressure normal on medicine: stop it? | Dr. Ahmed Awad - Family Physician | AI-generated presenter and voice"
+ },
+ "beats": [
+  {"beat": 1, "rows": [{"kind": "hero", "text": "الضغط طبيعي.. تبطل الدوا؟", "static": true}]},
+  {"beat": 2, "rows": [{"kind": "pill", "text": "ماينفعش توقفه من غير دكتورك", "line": 2, "f": 0.1}, {"kind": "pill", "text": "الرقم الطبيعي غالبا معناه إن الدوا شغال", "line": 3, "f": 0.1}]},
+  {"beat": 3, "rows": [{"kind": "hero", "text": "حالة مزمنة.. وغالبا من غير أعراض"}]},
+  {"beat": 4, "rows": [{"kind": "hero", "text": "الضغط في العادة بيرجع يعلى"}]},
+  {"beat": 5, "rows": [{"kind": "hero", "text": "أي تغيير: بخطة ومتابعة"}, {"kind": "pill", "text": "أمان وقف الدوا مش معروف\nلناس خطورتهم القلبية عالية", "line": 7, "f": 0.55}]},
+  {"beat": 6, "rows": [{"kind": "ask", "label": "اسأل دكتورك:", "text": "خطة علاجي لسه مناسبة؟\nوإزاي نتابع ضغطي؟"}], "band": {"kind": "emerg", "text": "الإسعاف: 123 (مصر) / 911 (كندا وأمريكا)"}}
+ ]
+}

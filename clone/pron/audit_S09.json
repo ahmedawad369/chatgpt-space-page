@@ -1,0 +1,396 @@
+{
+ "pack": "S09",
+ "items": [
+  {
+   "line": 1,
+   "word": "ضغطك",
+   "kind": "vowel_stress",
+   "meaning_intended": "your (blood) pressure",
+   "egyptian_reading": "ضَغْطَك",
+   "ipa": "/ˈdˤaɣtˤak/",
+   "why": "Possessive -ak: a Standard reader adds a case vowel (daghtuka/daghtika). Egyptian is dˤaɣtˤak with stress on the heavy penult.",
+   "confidence": "medium"
+  },
+  {
+   "line": 1,
+   "word": "بقى",
+   "kind": "qaaf",
+   "meaning_intended": "now / so (discourse particle)",
+   "egyptian_reading": "بَقَى",
+   "ipa": "/ˈbaʔa/",
+   "why": "Colloquial word: ق is [ʔ]. Unvowelled it is read as the Standard verb baqiya/baqā (remained), which is a different word.",
+   "confidence": "high"
+  },
+  {
+   "line": 1,
+   "word": "وإنت",
+   "kind": "vowel_stress",
+   "meaning_intended": "and you (masc.)",
+   "egyptian_reading": "وِإنْتَ",
+   "ipa": "/ˈwenta/",
+   "why": "Standard reader says wa ʔanta/wa ʔinta; Egyptian is winta (hamza elides after we-), stress on the closed penult.",
+   "confidence": "medium"
+  },
+  {
+   "line": 1,
+   "word": "الدوا",
+   "kind": "vowel_stress",
+   "meaning_intended": "the medicine",
+   "egyptian_reading": "الدَّوَا",
+   "ipa": "/edˈdawa/",
+   "why": "Colloquial spelling of الدواء: Standard reader may give ad-dawāʔ / long final -ā. Egyptian: ed-dawa, short a, assimilated l; article is outside the stress domain.",
+   "confidence": "medium"
+  },
+  {
+   "line": 1,
+   "word": "تبطّله",
+   "kind": "vowel_stress",
+   "meaning_intended": "you stop/quit it (baṭṭal, form II)",
+   "egyptian_reading": "تِبَطَّلُه",
+   "ipa": "/tiˈbatˤtˤalu/",
+   "why": "Standard reading of form II imperfect is tubaṭṭilu-hu (u-i vowels, -hu). Egyptian: tibaṭṭalu, geminate ṭṭ, stress on the heavy antepenult bat.",
+   "confidence": "medium"
+  },
+  {
+   "line": 2,
+   "word": "الجواب",
+   "kind": "geem",
+   "meaning_intended": "the answer",
+   "egyptian_reading": "الجَوَاب",
+   "ipa": "/elɡaˈwaːb/",
+   "why": "ج=[ɡ]; final syllable is superheavy (CVVC) so stress is final.",
+   "confidence": "high"
+  },
+  {
+   "line": 2,
+   "word": "ماينفعش",
+   "kind": "vowel_stress",
+   "meaning_intended": "it is not OK / not permissible (ma-yinfaʕ-sh)",
+   "egyptian_reading": "مَيِنْفَعْش",
+   "ipa": "/majinˈfaʕʃ/",
+   "why": "Colloquial negation circumfix ma-...-sh. Standard reader gives maa yanfaʕu + sh with long aa and a- vowel. Egyptian ma-yin-faʕʃ, short a, final superheavy syllable takes stress.",
+   "confidence": "medium"
+  },
+  {
+   "line": 2,
+   "word": "الدوا",
+   "kind": "vowel_stress",
+   "meaning_intended": "the medicine",
+   "egyptian_reading": "الدَّوَا",
+   "ipa": "/edˈdawa/",
+   "why": "Colloquial spelling of الدواء; Egyptian ed-dawa with short final a.",
+   "confidence": "medium"
+  },
+  {
+   "line": 2,
+   "word": "توقف",
+   "kind": "homograph",
+   "meaning_intended": "you stop (it) (waʔʔaf, form II transitive)",
+   "egyptian_reading": "تِوَقَّف",
+   "ipa": "/tiˈwaʔʔaf/",
+   "why": "Unvowelled it is read as Standard tawaqqaf (to stop, intransitive) or tuqif/tūqif with [q]. Intended: Egyptian tiwaʔʔaf, geminate ʔʔ, stress on the heavy penult.",
+   "confidence": "medium"
+  },
+  {
+   "line": 2,
+   "word": "غير",
+   "kind": "vowel_stress",
+   "meaning_intended": "other than (in من غير ما = without)",
+   "egyptian_reading": "غِيرْ",
+   "ipa": "/ˈɣeːr/",
+   "why": "Egyptian monophthong: ghayr becomes gheer (like ليه, كويس); Standard reader gives a diphthong [ɣajr].",
+   "confidence": "medium"
+  },
+  {
+   "line": 2,
+   "word": "تكلم",
+   "kind": "homograph",
+   "meaning_intended": "you talk to (kallim, form II)",
+   "egyptian_reading": "تِكَلِّم",
+   "ipa": "/tiˈkallem/",
+   "why": "Unvowelled and with no shadda it is read as takallama (to speak) or tukallim. Egyptian: tikallem, geminate ll, stress on the heavy penult.",
+   "confidence": "medium"
+  },
+  {
+   "line": 2,
+   "word": "دكتورك",
+   "kind": "loanword",
+   "meaning_intended": "your doctor",
+   "egyptian_reading": "دُكْتُورَك",
+   "ipa": "/dokˈtoːrak/",
+   "why": "Loanword doktoor with Egyptian o vowel; Standard reader gives duktūr + case vowel (duktūruka). Same entry as in other packs.",
+   "confidence": "medium"
+  },
+  {
+   "line": 3,
+   "word": "الرقم",
+   "kind": "qaaf",
+   "meaning_intended": "the number / reading",
+   "egyptian_reading": "الرَّقَم",
+   "ipa": "/erˈraʔam/",
+   "why": "Colloquial ra'am: ق=[ʔ] and an epenthetic vowel (Standard raqm has [q] and a cluster). Sun-letter assimilation er-.",
+   "confidence": "high"
+  },
+  {
+   "line": 3,
+   "word": "إن",
+   "kind": "homograph",
+   "meaning_intended": "that (conjunction)",
+   "egyptian_reading": "إِنّ",
+   "ipa": "/ʔenn/",
+   "why": "Unvowelled it can be read ʔin (if) or ʔinna/ʔanna. Intended: Egyptian ʔenn (that); reading it as 'if' would change the sentence meaning.",
+   "confidence": "medium"
+  },
+  {
+   "line": 3,
+   "word": "الدوا",
+   "kind": "vowel_stress",
+   "meaning_intended": "the medicine",
+   "egyptian_reading": "الدَّوَا",
+   "ipa": "/edˈdawa/",
+   "why": "Colloquial spelling of الدواء; Egyptian ed-dawa.",
+   "confidence": "medium"
+  },
+  {
+   "line": 3,
+   "word": "شغال",
+   "kind": "vowel_stress",
+   "meaning_intended": "working / functioning (shaghghaal)",
+   "egyptian_reading": "شَغَّال",
+   "ipa": "/ʃaɣˈɣaːl/",
+   "why": "Egyptian participle has a geminate ɣɣ that is not written (no shadda); TTS would say shaghāl with a single ɣ. Final superheavy syllable takes stress.",
+   "confidence": "high"
+  },
+  {
+   "line": 5,
+   "word": "ومعظم",
+   "kind": "th_dh_zh",
+   "meaning_intended": "and most (of)",
+   "egyptian_reading": "وِمُعْظَم",
+   "ipa": "/weˈmoʕzˤam/",
+   "why": "ظ is [zˤ] in Egyptian (Standard TTS gives [ðˤ]); o vowel; stress on the heavy penult moʕ.",
+   "confidence": "medium"
+  },
+  {
+   "line": 5,
+   "word": "مابتحسش",
+   "kind": "vowel_stress",
+   "meaning_intended": "do not feel (ma-bti-ħiss-sh)",
+   "egyptian_reading": "مَبْتِحِسِّش",
+   "ipa": "/mabtiˈħissʃ/",
+   "why": "Colloquial negated bi-imperfect with geminate ss (no shadda written). Standard reader gives maa bataḥassu/bataḥsash with wrong vowels. Final superheavy syllable takes stress.",
+   "confidence": "medium"
+  },
+  {
+   "line": 6,
+   "word": "الدوا",
+   "kind": "vowel_stress",
+   "meaning_intended": "the medicine",
+   "egyptian_reading": "الدَّوَا",
+   "ipa": "/edˈdawa/",
+   "why": "Colloquial spelling of الدواء; Egyptian ed-dawa.",
+   "confidence": "medium"
+  },
+  {
+   "line": 6,
+   "word": "اتوقف",
+   "kind": "homograph",
+   "meaning_intended": "gets stopped (itwaʔʔaf, form V)",
+   "egyptian_reading": "اتْوَقَّف",
+   "ipa": "/ʔetˈwaʔʔaf/",
+   "why": "Not a Standard form: TTS would give ʔitawaqqaf/ʔatawaqqafa with [q]. Egyptian itwaʔʔaf: ق=[ʔ], geminate ʔʔ, stress on the heavy penult waʔ.",
+   "confidence": "medium"
+  },
+  {
+   "line": 6,
+   "word": "بيرجع",
+   "kind": "geem",
+   "meaning_intended": "goes back / returns (biyirgaʕ)",
+   "egyptian_reading": "بِيِرْجَع",
+   "ipa": "/biˈjirɡaʕ/",
+   "why": "ج=[ɡ]; bi-imperfect. The final syllable is only CVC so stress goes to the heavy penult yir (the older draft /bijirˈɡaʕ/ put stress on the last syllable).",
+   "confidence": "high"
+  },
+  {
+   "line": 6,
+   "word": "يعلى",
+   "kind": "homograph",
+   "meaning_intended": "goes up (yiʕla)",
+   "egyptian_reading": "يِعْلَى",
+   "ipa": "/ˈjiʕla/",
+   "why": "Unvowelled it is also the proper name Yaʿlā (يَعْلَى) and a Standard reader may voice it that way (yaʕlā with long ā). Intended: Egyptian yiʕla, short final a, stress on the closed penult.",
+   "confidence": "medium"
+  },
+  {
+   "line": 7,
+   "word": "معينة",
+   "kind": "homograph",
+   "meaning_intended": "certain / particular",
+   "egyptian_reading": "مُعَيَّنَة",
+   "ipa": "/moˈʕajjana/",
+   "why": "Unvowelled it can be read maʕīna / muʕīna (helper); intended muʕayyana with geminate yy, stress on the heavy antepenult ʕay.",
+   "confidence": "medium"
+  },
+  {
+   "line": 7,
+   "word": "الدكتور",
+   "kind": "loanword",
+   "meaning_intended": "the doctor",
+   "egyptian_reading": "الدُّكْتُور",
+   "ipa": "/eddokˈtoːr/",
+   "why": "Loanword doktoor, Egyptian o vowel, sun-letter assimilation; Standard reader gives ad-duktūr.",
+   "confidence": "medium"
+  },
+  {
+   "line": 7,
+   "word": "ممكن",
+   "kind": "vowel_stress",
+   "meaning_intended": "may / possibly",
+   "egyptian_reading": "مُمْكِن",
+   "ipa": "/ˈmomken/",
+   "why": "Egyptian momken (o and e vowels) vs Standard mumkin; stress on the first (heavy) syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 7,
+   "word": "يقلل",
+   "kind": "qaaf",
+   "meaning_intended": "reduces / lowers (yiʔallil)",
+   "egyptian_reading": "يِقَلِّل",
+   "ipa": "/jeˈʔallel/",
+   "why": "Colloquial form II: ق=[ʔ] and geminate ll (no shadda written). TTS would say yaqill/yuqallil with [q]. Same pattern as نقلل in other packs.",
+   "confidence": "high"
+  },
+  {
+   "line": 7,
+   "word": "الدوا",
+   "kind": "vowel_stress",
+   "meaning_intended": "the medicine",
+   "egyptian_reading": "الدَّوَا",
+   "ipa": "/edˈdawa/",
+   "why": "Colloquial spelling of الدواء; Egyptian ed-dawa.",
+   "confidence": "medium"
+  },
+  {
+   "line": 7,
+   "word": "يوقفه",
+   "kind": "homograph",
+   "meaning_intended": "stops it (yiwaʔʔafu, form II + -u)",
+   "egyptian_reading": "يِوَقَّفُه",
+   "ipa": "/jiˈwaʔʔafu/",
+   "why": "Unvowelled it is read yūqifuhu (form IV) or yawqufuhu with [q]. Intended: Egyptian yiwaʔʔafu (ق=[ʔ], geminate ʔʔ, stress on heavy antepenult waʔ). Same pattern as توقفه in S06.",
+   "confidence": "medium"
+  },
+  {
+   "line": 7,
+   "word": "بخطة",
+   "kind": "vowel_stress",
+   "meaning_intended": "with a plan (bi-xuṭṭa)",
+   "egyptian_reading": "بِخُطَّة",
+   "ipa": "/beˈxotˤtˤa/",
+   "why": "Gemination of ṭ is not written, so TTS may say bikhaṭa/bikhiṭṭa; Egyptian bi-xuṭṭa with geminate ṭṭ, o vowel, stress on the heavy penult.",
+   "confidence": "medium"
+  },
+  {
+   "line": 8,
+   "word": "الجاية",
+   "kind": "geem",
+   "meaning_intended": "the next (one)",
+   "egyptian_reading": "الجَايَة",
+   "ipa": "/elˈɡaːja/",
+   "why": "ج=[ɡ]; stress on the heavy penult gaa (article is outside the stress domain).",
+   "confidence": "high"
+  },
+  {
+   "line": 8,
+   "word": "اسأل",
+   "kind": "homograph",
+   "meaning_intended": "ask! (imperative)",
+   "egyptian_reading": "اِسْأَل",
+   "ipa": "/ˈʔesʔal/",
+   "why": "Unvowelled it can be ʔasʔal (I ask), ʔusʔil or ʔisʔal; intended imperative ʔisʔal, Egyptian ʔes-ʔal with stress on the closed penult.",
+   "confidence": "medium"
+  },
+  {
+   "line": 8,
+   "word": "دكتورك",
+   "kind": "loanword",
+   "meaning_intended": "your doctor",
+   "egyptian_reading": "دُكْتُورَك",
+   "ipa": "/dokˈtoːrak/",
+   "why": "Loanword doktoor with Egyptian o vowel; Standard reader gives duktūr + case vowel.",
+   "confidence": "medium"
+  },
+  {
+   "line": 9,
+   "word": "خطة",
+   "kind": "vowel_stress",
+   "meaning_intended": "plan (in the construct 'my treatment plan')",
+   "egyptian_reading": "خُطِّت",
+   "ipa": "/ˈxotˤtˤet/",
+   "why": "Context-dependent: here it is the first term of an idafa (خطة علاجي) so Egyptian pronounces the taa marbuta as -et (xuṭṭet ʕelaaɡi); gemination of ṭ is also unwritten. If خطة occurs elsewhere as a stand-alone word it needs /ˈxotˤtˤa/ instead.",
+   "confidence": "medium"
+  },
+  {
+   "line": 9,
+   "word": "علاجي",
+   "kind": "geem",
+   "meaning_intended": "my treatment",
+   "egyptian_reading": "عِلَاجِي",
+   "ipa": "/ʕeˈlaːɡi/",
+   "why": "ج=[ɡ]; stress on the heavy penult laa.",
+   "confidence": "high"
+  },
+  {
+   "line": 9,
+   "word": "لسه",
+   "kind": "vowel_stress",
+   "meaning_intended": "still / yet (lissa)",
+   "egyptian_reading": "لِسَّه",
+   "ipa": "/ˈlissa/",
+   "why": "Purely colloquial word with geminate ss that is unwritten; a Standard reader voices lasuh/lasih. Egyptian lissa, stress on the heavy penult.",
+   "confidence": "high"
+  },
+  {
+   "line": 9,
+   "word": "مناسبة",
+   "kind": "homograph",
+   "meaning_intended": "suitable (fem.), not 'occasion'",
+   "egyptian_reading": "مُنَاسِبَة",
+   "ipa": "/moˈnaːseba/",
+   "why": "Unvowelled it is both munāsiba (suitable) and munāsaba (occasion). Intended: suitable. Stress on the heavy antepenult naa.",
+   "confidence": "medium"
+  },
+  {
+   "line": 9,
+   "word": "وإزاي",
+   "kind": "vowel_stress",
+   "meaning_intended": "and how (wi-izzaay)",
+   "egyptian_reading": "وإزَّاي",
+   "ipa": "/wezˈzaːj/",
+   "why": "Colloquial ʔizzaay with geminate zz (unwritten); the hamza elides after we-. Final superheavy syllable takes stress.",
+   "confidence": "medium"
+  },
+  {
+   "line": 9,
+   "word": "نتابع",
+   "kind": "vowel_stress",
+   "meaning_intended": "we follow up (netaabeʕ, form III)",
+   "egyptian_reading": "نِتَابِع",
+   "ipa": "/neˈtaːbeʕ/",
+   "why": "Unvowelled it is read natābaʕa/natābaʕ (perfect-like) or nutābiʕu. Intended: Egyptian netaabeʕ, stress on the heavy penult taa.",
+   "confidence": "medium"
+  },
+  {
+   "line": 9,
+   "word": "ضغطي",
+   "kind": "vowel_stress",
+   "meaning_intended": "my (blood) pressure",
+   "egyptian_reading": "ضَغْطِي",
+   "ipa": "/ˈdˤaɣtˤi/",
+   "why": "Possessive -i: a Standard reader adds a case vowel (daghtī/daghtiya). Egyptian dˤaɣtˤi with stress on the heavy first syllable.",
+   "confidence": "medium"
+  }
+ ],
+ "notes": "Audited all 9 lines token by token. All ج tokens: الجواب (2), بيرجع (6), الجاية (8), علاجي (9); every ق token (بقى, الرقم, توقف, اتوقف, يقلل, يوقفه) is listed. Deliberately NOT listed because any Arabic TTS reads them acceptably (precision over recall): طبيعي/الطبيعي, باختصار, من, ما, غالباً, معناه, الضغط/للضغط (bare noun), العالي, حالة, مزمنة, الناس, بأي, أعراض, ولو, في, العادة, تاني, حالات, أو, ومتابعة, الزيارة, هي, واخد. Line 4 has no entries. Context-sensitive: خطة (line 9) is in an idafa so it takes -et; the same token elsewhere would need /ˈxotˤtˤa/. الدوا (lines 1,2,3,6,7) and دكتورك (2,8) recur and use one dictionary entry each. Stress follows the Cairene rule (superheavy final, else heavy penult, else antepenult; the definite article is outside the stress domain). Items with ˤ (emphatic) rely on the engine rendering IPA ˤ correctly; test once before trusting."
+}

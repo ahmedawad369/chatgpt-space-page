@@ -1,0 +1,186 @@
+{
+  "pack": "S07",
+  "items": [
+    {
+      "line": 2,
+      "word": "جمعية",
+      "kind": "geem",
+      "meaning_intended": "association / society (as in Diabetes Canada)",
+      "egyptian_reading": "جَمْعِيَّة",
+      "ipa": "/ɡamʕeˈjːa/",
+      "why": "Egyptian jeem is [ɡ]; a TTS reads [dʒ]. IPA is the one the owner specified for this word.",
+      "confidence": "high"
+    },
+    {
+      "line": 2,
+      "word": "بتقول",
+      "kind": "qaaf",
+      "meaning_intended": "she/it says (Diabetes Canada says)",
+      "egyptian_reading": "بِتْأُول",
+      "ipa": "/biˈtʔuːl/",
+      "why": "Colloquial verb, Egyptian qaaf is a glottal stop; the voice tends to say [q] (bitaquul). Same form as in S06.",
+      "confidence": "high"
+    },
+    {
+      "line": 2,
+      "word": "الأسود",
+      "kind": "homograph",
+      "meaning_intended": "black (as in molasses, العسل الأسود)",
+      "egyptian_reading": "الإِسْوِد",
+      "ipa": "/elˈʔeswid/",
+      "why": "Unvowelled it can also be read as الأُسود (the lions); the Standard form is al-aswad. Egyptian masculine 'black' is eswid. Context is molasses.",
+      "confidence": "medium"
+    },
+    {
+      "line": 4,
+      "word": "ومفيش",
+      "kind": "vowel_stress",
+      "meaning_intended": "and there is no / there isn't any",
+      "egyptian_reading": "وِمَفِيشْ",
+      "ipa": "/wemaˈfiːʃ/",
+      "why": "Egyptian negative existential ma-fiish with wa- prefix; a Standard reader can split or vowel it wrongly (wa-mufiish). Stress on the final superheavy syllable.",
+      "confidence": "medium"
+    },
+    {
+      "line": 4,
+      "word": "ميزة",
+      "kind": "vowel_stress",
+      "meaning_intended": "advantage",
+      "egyptian_reading": "مِيزَة",
+      "ipa": "/ˈmeːza/",
+      "why": "Standard reading is mayza (diphthong ay); Egyptian ay becomes long eː, so meeza.",
+      "confidence": "medium"
+    },
+    {
+      "line": 4,
+      "word": "إنه",
+      "kind": "vowel_stress",
+      "meaning_intended": "that (he/it), complementiser 'in that he chooses'",
+      "egyptian_reading": "إِنُّه",
+      "ipa": "/ˈʔennu/",
+      "why": "Standard is innahu with a pronounced h and case-like ending; Egyptian is ʔennu with geminate n and final u, no h.",
+      "confidence": "medium"
+    },
+    {
+      "line": 4,
+      "word": "نوع",
+      "kind": "vowel_stress",
+      "meaning_intended": "type / kind (first occurrence, نوع سكر)",
+      "egyptian_reading": "نُوع",
+      "ipa": "/ˈnoːʕ/",
+      "why": "Standard naw' has a diphthong aw; Egyptian aw becomes long oː, so noo3. Same pattern as يوم (joːm) in S05 and S06.",
+      "confidence": "medium"
+    },
+    {
+      "line": 6,
+      "word": "منظمة",
+      "kind": "th_dh_zh",
+      "meaning_intended": "organization (World Health Organization)",
+      "egyptian_reading": "مُنَظَّمَة",
+      "ipa": "/moˈnazzˤama/",
+      "why": "Standard reads ظ as emphatic [ðˤ]; Egyptian says emphatic zˤ (geminate in this Form II noun). Stress on the antepenult. Egyptians would often use the construct form monazzamet before الصحة, kept as the plain form here because the dictionary maps the token globally.",
+      "confidence": "medium"
+    },
+    {
+      "line": 6,
+      "word": "نقلل",
+      "kind": "qaaf",
+      "meaning_intended": "we reduce (لازم نقلل منها)",
+      "egyptian_reading": "نِأَلِّل",
+      "ipa": "/neˈʔallel/",
+      "why": "Colloquial verb, Egyptian qaaf is a glottal stop (ne2allel); a Standard reader says nuqallil with [q] and different vowels.",
+      "confidence": "high"
+    },
+    {
+      "line": 9,
+      "word": "والنتايج",
+      "kind": "geem",
+      "meaning_intended": "and the results",
+      "egyptian_reading": "وِالنَّتَايِج",
+      "ipa": "/wennaˈtaːjeɡ/",
+      "why": "Contains jeem; Egyptian [ɡ] (natayeg), not [dʒ]. Prefix و plus assimilated ال written as wen-.",
+      "confidence": "high"
+    },
+    {
+      "line": 9,
+      "word": "ثابتة",
+      "kind": "th_dh_zh",
+      "meaning_intended": "stable / consistent (feminine)",
+      "egyptian_reading": "سَابْتَة",
+      "ipa": "/ˈsaːbta/",
+      "why": "Standard reads ث as [θ]; in this MSA-origin word Egyptian says s (saabta). Masculine is saabet, feminine drops the short vowel.",
+      "confidence": "medium"
+    },
+    {
+      "line": 10,
+      "word": "الكلية",
+      "kind": "homograph",
+      "meaning_intended": "the total (الكمية الكلية = the total amount)",
+      "egyptian_reading": "الكُلِّيَّة",
+      "ipa": "/elkolˈlejːa/",
+      "why": "Unvowelled it can be read as الكُلْيَة (the kidney) or الكُلِّيَّة (the college); here it is the adjective 'total', Egyptian el-kolleyya.",
+      "confidence": "medium"
+    },
+    {
+      "line": 10,
+      "word": "يومك",
+      "kind": "vowel_stress",
+      "meaning_intended": "your day",
+      "egyptian_reading": "يُومَك",
+      "ipa": "/ˈjoːmak/",
+      "why": "Standard yawmuka has a diphthong and case ending; Egyptian is yoomak with long oː. Same pattern as يوم in S05 and S06.",
+      "confidence": "medium"
+    },
+    {
+      "line": 10,
+      "word": "نوعه",
+      "kind": "vowel_stress",
+      "meaning_intended": "its type (مش نوعه)",
+      "egyptian_reading": "نُوعُه",
+      "ipa": "/ˈnoːʕu/",
+      "why": "Standard naw'uhu; Egyptian noo3u (aw becomes oː, suffix ـه is just a vowel).",
+      "confidence": "medium"
+    },
+    {
+      "line": 11,
+      "word": "دكتورك",
+      "kind": "loanword",
+      "meaning_intended": "your doctor",
+      "egyptian_reading": "دُكْتُورَك",
+      "ipa": "/dokˈtoːrak/",
+      "why": "Loanword; Egyptian doktoor with o, stress on the long oː. Same entry as in S06.",
+      "confidence": "medium"
+    },
+    {
+      "line": 11,
+      "word": "التغذية",
+      "kind": "th_dh_zh",
+      "meaning_intended": "nutrition (أخصائي التغذية = dietitian)",
+      "egyptian_reading": "التَّغْزِيَّة",
+      "ipa": "/ettaɣˈzejːa/",
+      "why": "Standard reads ذ as [ð] (at-taghdhiya); Egyptian says z in this MSA-origin word (taghziya), and the article assimilates to et-.",
+      "confidence": "medium"
+    },
+    {
+      "line": 12,
+      "word": "المناسبة",
+      "kind": "homograph",
+      "meaning_intended": "the suitable (amount)",
+      "egyptian_reading": "المُنَاسْبَة",
+      "ipa": "/elmoˈnaːsba/",
+      "why": "Unvowelled it can be read as al-munaasaba (the occasion) or al-munaasiba (suitable); Egyptian feminine of monaaseb is monaasba, with the short vowel dropped and one form for both.",
+      "confidence": "medium"
+    },
+    {
+      "line": 12,
+      "word": "ليك",
+      "kind": "vowel_stress",
+      "meaning_intended": "to you",
+      "egyptian_reading": "لِيك",
+      "ipa": "/ˈleːk/",
+      "why": "Dialect form with no Standard reading; a TTS may say layk/leek like an English word. Egyptian is leek (long eː), same pattern as ليه in S05.",
+      "confidence": "medium"
+    }
+  ],
+  "notes": "Audited all 12 lines token by token. The only jeem tokens are جمعية (line 2) and والنتايج (line 9). The phrase ما تسوقش is not in S07. Deliberately skipped as fine for any Arabic TTS or too small to risk a wrong IPA: ordinary words (فكرة، العسل، مش، السكر، الدم، خرافة، كلهم، حتى، لو، طبيعي، دراسات، صغيرة، أغلبها، ناس، شافت، نزول، بسيط، الصايم، بس، الدليل، ضعيف، المهم، المضاف، اسأل، أو، كام), and lower-yield items: إن (line 1, Egyptian ʔenn vs Standard in; global entry would also hit the rare conditional 'if'), the -iyya vs -eyya words الكندية and العالمية (Standard iyya is close enough), الصحة (Egyptian seħħa vs Standard siħħa), بتعتبر, مرضى (Egyptian mardˤa vs Standard mardˤaa), أخصائي (exact Egyptian vowelling uncertain, so no entry). Medium confidence entries rest on Cairene stress and vowel rules (stress: final superheavy syllable, else heavy penult, else antepenult; aw becomes oo, ay becomes ee); a native check is advisable, especially الأسود, ميزة, ثابتة, الكلية and المناسبة. Stress/gemination notation: جمعية uses the owner's given string, the other -eyya words use the standard ˈ before the stressed syllable. Prefixed forms (ومفيش، والنتايج) are separate entries because the dictionary matches whole tokens; stripped punctuation (e.g. الدم.. , التغذية:)."
+}

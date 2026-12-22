@@ -1,0 +1,101 @@
+[
+  {
+    "n": 1,
+    "beat": 1,
+    "ar": "ضغطك بقى طبيعي وإنت واخد الدوا.. تبطّله؟",
+    "en": "Blood pressure is normal on your medicine… stop it?",
+    "approxSeconds": 3.0,
+    "note": "الهوك: سؤال مباشر بنبرة هادية ودافية، ووقفة صغيرة عند الـ«..» بعد «الدوا». وضّح «تبطّله؟» بتشديد الطاء ونبرة سؤال حقيقية.",
+    "noteEn": "Hook: a direct, calm, warm question, with a small pause at the '..' after 'الدوا'. Say 'تبطّله؟' clearly with the doubled ط, in a real questioning tone.",
+    "digits": false,
+    "words": 7
+  },
+  {
+    "n": 2,
+    "beat": 2,
+    "ar": "الجواب باختصار: ماينفعش توقف الدوا من غير ما تكلم دكتورك..",
+    "en": "Short answer: it's not OK to stop the medicine without talking to your doctor…",
+    "approxSeconds": 4.3,
+    "note": "هادي وواثق. وضّح «ماينفعش» جدًا لأنها أهم كلمة في السطر، وقول «توقف» بوضوح، ووقفة عند الـ«..» بعد «دكتورك».",
+    "noteEn": "Calm and confident. Say 'ماينفعش' very clearly, it is the key word of the line, say 'توقف' clearly, and pause at the '..' after 'دكتورك'.",
+    "digits": false,
+    "words": 10
+  },
+  {
+    "n": 3,
+    "beat": 2,
+    "ar": "الرقم الطبيعي غالباً معناه إن الدوا شغال.",
+    "en": "A normal number usually means it's working.",
+    "approxSeconds": 3.0,
+    "note": "نبرة مطمّنة وهادية. قول «غالباً» واضحة وماتسقطهاش.",
+    "noteEn": "Reassuring and calm. Say 'غالباً' clearly and do not skip it.",
+    "digits": false,
+    "words": 7
+  },
+  {
+    "n": 4,
+    "beat": 3,
+    "ar": "الضغط العالي حالة مزمنة..",
+    "en": "High blood pressure is long-term…",
+    "approxSeconds": 1.7,
+    "note": "نبرة بسيطة وثابتة، ووقفة صغيرة عند الـ«..» بعد «مزمنة».",
+    "noteEn": "Simple, steady tone, with a small pause at the '..' after 'مزمنة'.",
+    "digits": false,
+    "words": 4
+  },
+  {
+    "n": 5,
+    "beat": 3,
+    "ar": "ومعظم الناس مابتحسش بأي أعراض.",
+    "en": "most people feel no symptoms.",
+    "approxSeconds": 2.2,
+    "note": "وضّح «مابتحسش» كاملة، والنفي لازم يتسمع. وقول «معظم الناس» بوضوح.",
+    "noteEn": "Say 'مابتحسش' in full so the negation is not swallowed, and say 'معظم الناس' clearly.",
+    "digits": false,
+    "words": 5
+  },
+  {
+    "n": 6,
+    "beat": 4,
+    "ar": "ولو الدوا اتوقف.. الضغط في العادة بيرجع يعلى تاني.",
+    "en": "If the medicine is stopped… blood pressure usually goes back up.",
+    "approxSeconds": 3.9,
+    "note": "جدّية هادية من غير تخويف. وضّح «اتوقف» بالألف في أولها، وخد وقفة عند الـ«..» بعدها، وقول «في العادة» و«تاني» بوضوح.",
+    "noteEn": "Calm seriousness, no alarm. Say 'اتوقف' clearly with its initial alef, pause at the '..' after it, and say 'في العادة' and 'تاني' clearly.",
+    "digits": false,
+    "words": 9
+  },
+  {
+    "n": 7,
+    "beat": 5,
+    "ar": "في حالات معينة، الدكتور ممكن يقلل الدوا أو يوقفه.. بخطة ومتابعة للضغط.",
+    "en": "In certain cases, the doctor may lower or stop it… with a plan and BP follow-up.",
+    "approxSeconds": 5.2,
+    "note": "نبرة دافية ومتزنة. وضّح «في حالات معينة» و«ممكن» و«يقلل» و«يوقفه»، وقفة عند الـ«..»، وشدّد على «بخطة ومتابعة».",
+    "noteEn": "Warm and balanced. Say 'في حالات معينة', 'ممكن', 'يقلل' and 'يوقفه' clearly, pause at the '..', and stress 'بخطة ومتابعة'.",
+    "digits": false,
+    "words": 12
+  },
+  {
+    "n": 8,
+    "beat": 6,
+    "ar": "في الزيارة الجاية، اسأل دكتورك:",
+    "en": "Next visit, ask your doctor:",
+    "approxSeconds": 2.2,
+    "note": "ابدأ بدفا كأنك بتدّي نصيحة عملية. وقفة صغيرة بعد «الجاية،» وبعد «دكتورك:».",
+    "noteEn": "Start warmly, like giving practical advice. Small pauses after 'الجاية،' and after 'دكتورك:'.",
+    "digits": false,
+    "words": 5
+  },
+  {
+    "n": 9,
+    "beat": 6,
+    "ar": "هي خطة علاجي لسه مناسبة، وإزاي نتابع ضغطي؟",
+    "en": "is my plan still right for me, and how do we track my blood pressure?",
+    "approxSeconds": 3.5,
+    "note": "آخر سطر: سؤالين مفتوحين بنبرة دافية، و«هي» بنبرة سؤال. وقفة صغيرة عند الفاصلة، واسكت ثانيتين بعد ما تخلص.",
+    "noteEn": "Last line: two warm, open questions, with 'هي' in a questioning tone. Small pause at the comma, then hold about 2 seconds of silence after you finish.",
+    "digits": false,
+    "words": 8
+  }
+]

@@ -1,0 +1,226 @@
+{
+ "pack": "S02",
+ "items": [
+  {
+   "line": 6,
+   "word": "مفاجئ",
+   "kind": "geem",
+   "meaning_intended": "sudden (headache)",
+   "egyptian_reading": "مُفَاجِئ",
+   "ipa": "/moˈfaːɡeʔ/",
+   "why": "ج=[ɡ]; stress on the penult (CVV) by the Cairene rule, so on faa, not on the last syllable as in the older draft; final ء=[ʔ]",
+   "confidence": "high"
+  },
+  {
+   "line": 10,
+   "word": "العاجلة",
+   "kind": "geem",
+   "meaning_intended": "urgent (stroke care)",
+   "egyptian_reading": "العَاجِلَة",
+   "ipa": "/elˈʕaːɡela/",
+   "why": "ج=[ɡ]; stress on ʕaa (antepenult, penult is light); Egyptian definite article el-",
+   "confidence": "high"
+  },
+  {
+   "line": 9,
+   "word": "تسوقش",
+   "kind": "homograph",
+   "meaning_intended": "do not drive (from سواقة/قيادة), not shopping/marketing",
+   "egyptian_reading": "تِسُوقْش",
+   "ipa": "/tiˈsuːʔʃ/",
+   "why": "Unvowelled it reads as تسوّق/تسويق (shop/market). Intended: تسوق (to drive) + negative ش. ق=[ʔ], final syllable is superheavy so stress is final. Do not map the preceding ما (it reads fine); the full phrase is /ma tiˈsuːʔʃ/",
+   "confidence": "high"
+  },
+  {
+   "line": 9,
+   "word": "بنفسك",
+   "kind": "vowel_stress",
+   "meaning_intended": "by yourself (masc.)",
+   "egyptian_reading": "بِنَفْسَك",
+   "ipa": "/biˈnafsak/",
+   "why": "Part of the flagged phrase. Standard reading adds a case vowel (binafsika); Egyptian is binafsak, stress on naf",
+   "confidence": "medium"
+  },
+  {
+   "line": 9,
+   "word": "دقيقة",
+   "kind": "qaaf",
+   "meaning_intended": "minute",
+   "egyptian_reading": "دِقِيقَة",
+   "ipa": "/deˈʔiːʔa/",
+   "why": "Colloquial word: ق is [ʔ] twice in Egyptian; TTS gives [q] (daqīqa). Cairene: de'ii'a",
+   "confidence": "high"
+  },
+  {
+   "line": 9,
+   "word": "بتفرق",
+   "kind": "qaaf",
+   "meaning_intended": "makes a difference (bitfarraʔ)",
+   "egyptian_reading": "بِتْفَرَّقْ",
+   "ipa": "/bitˈfarraʔ/",
+   "why": "Colloquial verb with geminate r (shadda not written) and ق=[ʔ]; TTS would say tafruq/tufarriq with [q] and no gemination, which can even be taken as 'separates'",
+   "confidence": "high"
+  },
+  {
+   "line": 11,
+   "word": "دقايق",
+   "kind": "qaaf",
+   "meaning_intended": "minutes (colloquial plural)",
+   "egyptian_reading": "دَقَايِق",
+   "ipa": "/daˈʔaːjeʔ/",
+   "why": "ق=[ʔ] twice; the colloquial plural spelling is not Standard daqāʔiq",
+   "confidence": "high"
+  },
+  {
+   "line": 6,
+   "word": "برضه",
+   "kind": "th_dh_zh",
+   "meaning_intended": "also / anyway (bardo)",
+   "egyptian_reading": "بَرْضُه",
+   "ipa": "/ˈbardo/",
+   "why": "ض here is the non-emphatic d of colloquial bardo; a Standard reader parses it as bi-raḍ-hi (برضاه) with emphatic dˤ. Line 12 has the same token",
+   "confidence": "high"
+  },
+  {
+   "line": 12,
+   "word": "برضه",
+   "kind": "th_dh_zh",
+   "meaning_intended": "also / anyway (bardo)",
+   "egyptian_reading": "بَرْضُه",
+   "ipa": "/ˈbardo/",
+   "why": "Same entry as line 6 (one dictionary entry covers both)",
+   "confidence": "high"
+  },
+  {
+   "line": 13,
+   "word": "خد",
+   "kind": "homograph",
+   "meaning_intended": "take! (imperative xod)",
+   "egyptian_reading": "خُد",
+   "ipa": "/ˈxod/",
+   "why": "Unvowelled it is read as خَدّ (cheek, khadd). Intended: Egyptian imperative 'take'",
+   "confidence": "high"
+  },
+  {
+   "line": 13,
+   "word": "لحد",
+   "kind": "homograph",
+   "meaning_intended": "to someone (le-ħadd)",
+   "egyptian_reading": "لِحَدّ",
+   "ipa": "/leˈħadd/",
+   "why": "Unvowelled لحد could be laḥd (grave) or li-ʔaḥad; intended Egyptian le-ħadd 'to someone'; geminate dd, final stress",
+   "confidence": "high"
+  },
+  {
+   "line": 4,
+   "word": "اطلب",
+   "kind": "homograph",
+   "meaning_intended": "ask for / call! (imperative)",
+   "egyptian_reading": "اُطْلُب",
+   "ipa": "/ˈʔotˤlob/",
+   "why": "Unvowelled it can be read aṭlub (I request); intended imperative uṭlub (Egyptian oṭlob). Same class of error as تسوقش",
+   "confidence": "medium"
+  },
+  {
+   "line": 6,
+   "word": "واطلب",
+   "kind": "homograph",
+   "meaning_intended": "and call! (imperative)",
+   "egyptian_reading": "وُطْلُب",
+   "ipa": "/ˈwotˤlob/",
+   "why": "Prefixed form needs its own entry; read wuṭlub (not wa-aṭlub = and I request). Appears again in line 12",
+   "confidence": "medium"
+  },
+  {
+   "line": 12,
+   "word": "واطلب",
+   "kind": "homograph",
+   "meaning_intended": "and call! (imperative)",
+   "egyptian_reading": "وُطْلُب",
+   "ipa": "/ˈwotˤlob/",
+   "why": "Same token as line 6",
+   "confidence": "medium"
+  },
+  {
+   "line": 12,
+   "word": "تستناش",
+   "kind": "vowel_stress",
+   "meaning_intended": "don't wait (negated, tistannaash)",
+   "egyptian_reading": "تِسْتَنَّاش",
+   "ipa": "/tistanˈnaːʃ/",
+   "why": "Colloquial negation -ش lengthens the last vowel and the shadda on nn is not written; Standard reading drops both. Same pattern as تسوقش",
+   "confidence": "medium"
+  },
+  {
+   "line": 7,
+   "word": "مصر",
+   "kind": "vowel_stress",
+   "meaning_intended": "Egypt (Maṣr)",
+   "egyptian_reading": "مَصْر",
+   "ipa": "/ˈmasˤr/",
+   "why": "Standard reads Miṣr; Egyptians say Maṣr (monosyllable, emphatic ṣ)",
+   "confidence": "medium"
+  },
+  {
+   "line": 7,
+   "word": "اتنين",
+   "kind": "vowel_stress",
+   "meaning_intended": "two (itneen), part of the ambulance number 123",
+   "egyptian_reading": "إتْنِين",
+   "ipa": "/ʔetˈneːn/",
+   "why": "Colloquial for اثنين; the ي is long [eː], not the diphthong ay. High-stakes number so listed",
+   "confidence": "medium"
+  },
+  {
+   "line": 10,
+   "word": "بتقدم",
+   "kind": "qaaf",
+   "meaning_intended": "provides (bitʔaddem)",
+   "egyptian_reading": "بِتْقَدِّم",
+   "ipa": "/bitˈʔaddem/",
+   "why": "Colloquial verb: ق=[ʔ]; geminate dd; some educated speakers keep [q] so check by ear",
+   "confidence": "medium"
+  },
+  {
+   "line": 4,
+   "word": "متلخبط",
+   "kind": "vowel_stress",
+   "meaning_intended": "jumbled (metlaxbatˤ)",
+   "egyptian_reading": "مِتْلَخْبِط",
+   "ipa": "/metˈlaxbatˤ/",
+   "why": "Colloquial word with no Standard shape; a Standard reader inserts vowels (mutalakhbiṭ). Stress on lax",
+   "confidence": "medium"
+  },
+  {
+   "line": 3,
+   "word": "الوش",
+   "kind": "vowel_stress",
+   "meaning_intended": "the face (el-wiʃʃ)",
+   "egyptian_reading": "الوِشّ",
+   "ipa": "/elˈwiʃʃ/",
+   "why": "Colloquial word; shadda not written so the geminate ʃʃ and the vowel i are lost (al-wash)",
+   "confidence": "medium"
+  },
+  {
+   "line": 13,
+   "word": "وابعته",
+   "kind": "homograph",
+   "meaning_intended": "and send it! (imperative, wibʕato)",
+   "egyptian_reading": "وِبْعَتُه",
+   "ipa": "/ˈwebʕato/",
+   "why": "Can be read wa-ʔabʕatuhu (and I send it); intended imperative ibʕat + o after wi-",
+   "confidence": "medium"
+  },
+  {
+   "line": 13,
+   "word": "عيلتك",
+   "kind": "vowel_stress",
+   "meaning_intended": "your family (ʕeeltak)",
+   "egyptian_reading": "عِيلْتَك",
+   "ipa": "/ˈʕeːltak/",
+   "why": "The ي is the long mid vowel [eː] in Egyptian, a Standard reader makes it the diphthong ay (ʕaylatak)",
+   "confidence": "medium"
+  }
+ ],
+ "notes": "Audited all 13 lines token by token. Mandatory geem tokens in S02: only مفاجئ and العاجلة (no other ج in the pack). Dictionary view (unique tokens): اتنين، اطلب، العاجلة، الوش، بتفرق، بتقدم، برضه، بنفسك، تستناش، تسوقش، خد، دقايق، دقيقة، عيلتك، لحد، متلخبط، مصر، مفاجئ، وابعته، واطلب. Deliberately NOT listed (read acceptably by a Standard-biased TTS, so a wrong IPA would cost more than it gains): إزاي, تعرف, السكتة, الدماغية, شيوعًا, كلمة, علاماتها, العلامات, واضح, الإسعاف, حالًا, وكمان, صداع, غالبًا, مع, تانية, واحد, تلاتة, تسعة, وأمريكا, كندا, وفي, في, لو, مش, ده, كل, بينزل, بيترفع, بياخدك, لمستشفى, رعاية, وحتى, راحت, الكلام, أو, دراع. Loanwords فاست (FAST, read faast), سكرين شوت, الكارت: Arabic letters already give a close Egyptian reading (skreen shoot, kaart), so left out; add /ˈfæst/ only if the voice reads فاست oddly. Doubtful: بينزل/بيترفع (bi-yenzel / bi-yetrefeʕ) and كل (kull vs kul) are worth a listen; if wrong add /biˈjenzel/, /biˈjitrefeʕ/ (stress on yit), /kol/. For the key phrase map only the token تسوقش, with ما left as is (full phrase /ma tiˈsuːʔʃ/). The older geem_ipa_draft has مفاجئ stressed on the last syllable (/mofaːˈɡeʔ/); Cairene stress is on faa, so use /moˈfaːɡeʔ/. Stress follows the Cairene rule (final if CVVC/CVCC, else penult if heavy, else antepenult); short Egyptian i/u are written e/o. Tashkeel for the واطلب and وابعته entries drops the alif (it is silent after wi-), so use it only as a spoken-form reference, not as a text replacement."
+}

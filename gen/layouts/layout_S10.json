@@ -1,0 +1,34 @@
+{
+ "pack": "S10",
+ "gen": {
+  "tagAr": "مقدّم وصوت بالذكاء الاصطناعي",
+  "tagEn": "AI-generated presenter & voice",
+  "footer": "معلومات عامة للتثقيف، مش بديل لدكتورك",
+  "credential": "د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)",
+  "desc": "S10 - Do cinnamon, fenugreek or herbs treat diabetes? | Dr. Ahmed Awad - Family Physician | AI-generated presenter and voice"
+ },
+ "beats": [
+  {"beat": 1, "rows": [{"kind": "hero", "text": "قرفة وحلبة للسكر؟\nالدليل ضعيف", "static": true}]},
+  {"beat": 2, "rows": [
+    {"kind": "pill", "text": "السكر التراكمي (A1C)", "line": 2, "f": 0.6},
+    {"kind": "hero", "text": "دراسات لقت نزول", "line": 2, "f": 0.65},
+    {"kind": "pill", "text": "وفي القرفة دراسات ما لقتش", "line": 3, "f": 0.05, "gold": true}
+   ]},
+  {"beat": 3, "rows": [
+    {"kind": "pill", "text": "معظم الدراسات صغيرة", "line": 4, "f": 0.05},
+    {"kind": "hero", "text": "مفيش دليل كفاية عشان نوصي\nبالطب البديل والتكميلي", "line": 5, "f": 0.03}
+   ], "band": {"kind": "src", "text": "Diabetes Canada Clinical Practice Guidelines 2018 - Chapter 22"}},
+  {"beat": 4, "rows": [
+    {"kind": "hero", "text": "الأعشاب: ممكن تتداخل مع دوا السكر", "line": 6, "f": 0.08},
+    {"kind": "pill", "text": "الحلبة: ممكن مشاكل في الهضم", "line": 7, "f": 0.05}
+   ]},
+  {"beat": 5, "rows": [
+    {"kind": "pill", "text": "الدليل لسه ضعيف", "line": 8, "f": 0.04},
+    {"kind": "hero", "text": "الأعشاب مش بديل للعلاج", "line": 8, "f": 0.45},
+    {"kind": "pill", "text": "أي تغيير في الدوا: مع دكتورك بس", "line": 9, "f": 0.05}
+   ]},
+  {"beat": 6, "rows": [
+    {"kind": "ask", "label": "اسأل دكتورك والصيدلي:", "text": "العشبة دي ممكن تتداخل\nمع الأدوية اللي باخدها؟", "line": 10, "f": 0.45}
+   ]}
+ ]
+}

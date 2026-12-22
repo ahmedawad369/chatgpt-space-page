@@ -1,0 +1,145 @@
+{
+ "1": {
+  "file": "lines/line01.wav",
+  "src_start": 0.06,
+  "src_end": 1.79,
+  "duration": 1.73,
+  "speech": [
+   0.25,
+   1.75
+  ],
+  "gain_db": -3.4
+ },
+ "2": {
+  "file": "lines/line02.wav",
+  "src_start": 1.79,
+  "src_end": 3.75,
+  "duration": 1.96,
+  "speech": [
+   -0.02,
+   1.8
+  ],
+  "gain_db": -6.4
+ },
+ "3": {
+  "file": "lines/line03.wav",
+  "src_start": 3.99,
+  "src_end": 8.13,
+  "duration": 4.14,
+  "speech": [
+   0.25,
+   4.16
+  ],
+  "gain_db": -5.4
+ },
+ "4": {
+  "file": "lines/line04.wav",
+  "src_start": 8.13,
+  "src_end": 11.07,
+  "duration": 2.94,
+  "speech": [
+   -0.02,
+   2.96
+  ],
+  "gain_db": -3.8
+ },
+ "5": {
+  "file": "lines/line05.wav",
+  "src_start": 11.07,
+  "src_end": 15.53,
+  "duration": 4.46,
+  "speech": [
+   -0.02,
+   4.48
+  ],
+  "gain_db": -4.6
+ },
+ "6": {
+  "file": "lines/line06.wav",
+  "src_start": 15.53,
+  "src_end": 19.72,
+  "duration": 4.19,
+  "speech": [
+   -0.02,
+   4.21
+  ],
+  "gain_db": -5.1
+ },
+ "7": {
+  "file": "lines/line07.wav",
+  "src_start": 19.72,
+  "src_end": 21.79,
+  "duration": 2.07,
+  "speech": [
+   -0.02,
+   2.09
+  ],
+  "gain_db": -5.5
+ },
+ "8": {
+  "file": "lines/line08.wav",
+  "src_start": 21.79,
+  "src_end": 24.08,
+  "duration": 2.29,
+  "speech": [
+   -0.02,
+   2.31
+  ],
+  "gain_db": -4.5
+ },
+ "9": {
+  "file": "lines/line09.wav",
+  "src_start": 24.08,
+  "src_end": 26.34,
+  "duration": 2.26,
+  "speech": [
+   -0.02,
+   2.28
+  ],
+  "gain_db": -3.5
+ },
+ "10": {
+  "file": "lines/line10.wav",
+  "src_start": 26.34,
+  "src_end": 30.04,
+  "duration": 3.7,
+  "speech": [
+   -0.02,
+   3.72
+  ],
+  "gain_db": -5.0
+ },
+ "11": {
+  "file": "lines/line11.wav",
+  "src_start": 30.04,
+  "src_end": 33.93,
+  "duration": 3.89,
+  "speech": [
+   -0.02,
+   3.91
+  ],
+  "gain_db": -4.6
+ },
+ "12": {
+  "file": "lines/line12.wav",
+  "src_start": 33.93,
+  "src_end": 37.0,
+  "duration": 3.07,
+  "speech": [
+   -0.02,
+   3.02
+  ],
+  "gain_db": -4.5
+ },
+ "13": {
+  "file": "lines/line13.wav",
+  "src_start": 37.0,
+  "src_end": 41.459,
+  "duration": 4.459,
+  "speech": [
+   0.04,
+   4.23
+  ],
+  "gain_db": -3.8
+ }
+}

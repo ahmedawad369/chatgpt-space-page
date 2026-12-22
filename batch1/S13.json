@@ -1,0 +1,169 @@
+{
+ "id": "S13",
+ "series": "myth",
+ "status": "READY",
+ "titleAr": "أكل السكر بيجيب السكري؟ نص الحقيقة",
+ "titleEn": "Does eating sugar cause diabetes? Half the truth",
+ "targetSeconds": 46,
+ "hook": {
+  "screen": "Graphic-first: a full-frame flat sugar-cube-bowl icon (vector illustration, no packaging, no text, no logo) with the question typed on it from frame one; at about 1.5 seconds a half-filled neutral-colour stamp 'نص الحقيقة' settles on it, then the icon shrinks to a side card and Dr. Ahmed's AI avatar speaks to camera, waist-up, calm, hands still, no props. The small AI tag is on screen from the first frame.",
+  "spoken": "أكل السُّكَّر بيجيب السُّكَّري؟ الجواب: نص الحقيقة..",
+  "onScreen": "أكل السكر بيجيب السكري؟ نص الحقيقة"
+ },
+ "beats": [
+  {
+   "start": 0,
+   "end": 3,
+   "spokenAr": "أكل السُّكَّر بيجيب السُّكَّري؟ الجواب: نص الحقيقة..",
+   "captionEn": "Does eating sugar cause diabetes? Half the truth…",
+   "onScreen": "أكل السكر بيجيب السكري؟ نص الحقيقة",
+   "visual": "Graphic-first frame: a full-frame flat sugar-cube-bowl icon (simple vector illustration, no packaging, no text on the object, no logo) on a clean plain background, with the hook typed across it from frame one: أكل السكر بيجيب السكري؟ At about 1.5 seconds a round half-filled stamp graphic (the circle fills to exactly half, neutral colour, not red) with the typed words نص الحقيقة settles on the icon, then the icon shrinks to a card on one side as Dr. Ahmed's AI avatar comes in speaking to camera, waist-up, calm, hands still, plain neutral background, no props. Small steady tag for the whole video (it stays on screen from the first frame to the last), placed outside the right 15% and bottom 22% platform UI zones, Arabic and English on one line: مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice. The first frame is clean: no credential and no footer yet."
+  },
+  {
+   "start": 3,
+   "end": 11,
+   "spokenAr": "أول نص: أكل السُّكَّر لوحده مش سبب السُّكَّري.. النوع الأول مرض مناعة ذاتية. المناعة بتهاجم الخلايا اللي بتعمل الإنسولين.",
+   "captionEn": "First half: eating sugar alone isn't the cause of diabetes… Type 1 is autoimmune: the immune system attacks insulin-making cells.",
+   "onScreen": "نوع 1: مناعة ذاتية",
+   "visual": "Dr. Ahmed's AI avatar speaks to camera for the first sentence, waist-up, calm, hands still. Then a flat animated card on the right: a simple pancreas icon with a small shield icon beside it and an arrow pointing at the pancreas, typed label نوع 1: مناعة ذاتية. The sugar-cube icon from beat 1 stays faintly in the background. No gore, no patients, no body imagery. The small AI tag stays on screen. Static footer, kept above the bottom 22% UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك."
+  },
+  {
+   "start": 11,
+   "end": 20,
+   "spokenAr": "النوع التاني ليه عوامل خطر.. منها اللي مش بيتغير، زي تاريخ العيلة والسن.. ومنها اللي ممكن يتغير، زي الوزن وقلة الحركة.",
+   "captionEn": "Type 2 has several risk factors… some that can't be changed, like family history and age… and some that can, like weight and low physical activity.",
+   "onScreen": "مش بيتغير: تاريخ العيلة، السن | ممكن يتغير: الوزن، قلة الحركة",
+   "visual": "Two-column animated graphic with simple flat icons. Left column typed مش بيتغير: a family-tree icon and an age icon. Right column typed ممكن يتغير: a bathroom-scale icon and a seated-figure icon for low activity. Items pop in as he says them. Neutral, non-blaming look, no body imagery. Small plain-text source tag in a corner, no logo: Diabetes Canada | CDC. Dr. Ahmed's AI avatar in a small inset, waist-up, calm, hands still. The small AI tag stays on screen. Static footer, kept above the bottom 22% UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك."
+  },
+  {
+   "start": 20,
+   "end": 33,
+   "spokenAr": "والنص التاني: المشروبات السكرية. مراجعة لسبعتاشر دراسة: كل كوباية منها في اليوم.. مرتبطة بزيادة نسبية حوالي تلاتاشر في المية في خطر السُّكَّري من النوع التاني.. حتى بعد ما نحسب تأثير الوزن.",
+   "captionEn": "The other half: sugary drinks. A review of 17 cohort studies: each daily cup is linked to a relative increase of about 13% in type 2 diabetes risk… even after accounting for body weight.",
+   "onScreen": "كوباية/يوم: زيادة نسبية حوالي 13% في خطر نوع 2 · BMJ 2015",
+   "visual": "Generic flat glass icon (unlabelled, no brand, no logo) with a typed tag +1 كوباية/يوم. Beside it an exact animated bar graphic drawn from zero with a labelled baseline: a first bar at 100 (typed label الأساس) and a second bar rising to 113, axis label خطر نسبي (نوع 2), and the word نسبية highlighted as it is spoken (it is a relative increase, not percentage points). Small typed scope tag: بالغين | مشروبات محلّاة، مش دايت. Small plain-text source tag in the corner: BMJ 2015, no journal logo. Dr. Ahmed's AI avatar in a small inset, waist-up, calm, hands still. The small AI tag stays on screen. Static footer, kept above the bottom 22% UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك."
+  },
+  {
+   "start": 33,
+   "end": 39,
+   "spokenAr": "ده ارتباط، مش إثبات.. بس جمعية السُّكَّري الكندية بتوصي بشرب المَيّة بدل المشروبات السكرية.",
+   "captionEn": "That's an association, not proof… but Diabetes Canada recommends water instead of sugary drinks.",
+   "onScreen": "ارتباط ≠ إثبات",
+   "visual": "Dr. Ahmed's AI avatar speaks to camera, waist-up, calm, hands still, no props. Graphic beside him: the flat sugar-cube icon swaps (animated) for a flat glass-of-water icon. Text badge ارتباط ≠ إثبات on the first sentence. Then a lower line, plain text only, no logo: جمعية السكري الكندية (Diabetes Canada): مية بدل المشروبات السكرية. The small AI tag stays on screen. Static footer, kept above the bottom 22% UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك."
+  },
+  {
+   "start": 39,
+   "end": 46,
+   "spokenAr": "لو إنت أو حد في عيلتك عنده السُّكَّري.. اسأل دكتورك: آكل وأشرب إيه في حالتي؟",
+   "captionEn": "If you or someone in your family has diabetes… ask your own doctor: what should I eat and drink in my situation?",
+   "onScreen": "اسأل دكتورك: آكل وأشرب إيه في حالتي؟ | ده عن الأسباب، مش عن أكل مريض السكري | معلومات عامة للتثقيف، مش بديل لدكتورك",
+   "visual": "Recap card instead of a doctor close-up: a flat two-row recap with the half-filled stamp (sugar-cube icon: السكر لوحده مش السبب | glass icon: المشروبات السكرية ارتباط، مش إثبات) and, under it, the typed question card اسأل دكتورك: آكل وأشرب إيه في حالتي؟ with a small footnote under it: ده عن الأسباب، مش عن أكل مريض السكري. Dr. Ahmed's AI avatar speaks to camera in a small area beside the card, waist-up, calm, hands still. For the last 4 seconds only (42 s to the end), a lower third with the credential exactly: د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP). The small AI tag stays on screen. Static footer, kept above the bottom 22% UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك. No logo, no clinic name, no contact details, no dietary advice, no second call to action."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Diabetes is not caused by eating too much sugar (spoken as: eating sugar on its own is not the cause of diabetes).",
+   "source": "Causes of diabetes (End the myths & misinformation), Diabetes Canada, page opened and read in this task (2026-12-17; no last-updated date on the page, footer © 2026): 'Despite popular belief, diabetes is not caused by eating too much sugar, and people don’t “give themselves” diabetes.' and 'There is no single cause of diabetes, and it is often a combination of multiple factors.' CDC, About Type 1 Diabetes (opened this task; last reviewed 2026-09-11): 'Diet and lifestyle habits don't cause type 1 diabetes.'",
+   "url": "https://diabetes.ca/about-diabetes/causes-of-diabetes",
+   "status": "VERIFIED (both pages opened in Review 2, passages quoted)"
+  },
+  {
+   "claim": "Type 1 diabetes is an autoimmune disease: the immune system attacks and destroys the cells in the pancreas that make insulin.",
+   "source": "Causes of diabetes, Diabetes Canada (opened this task): 'Type 1 diabetes is called an autoimmune disease because the body’s system for fighting infection, your immune system, attacks and destroys the cells in your pancreas that make insulin.' Corroborated by CDC, About Type 1 Diabetes (opened this task; last reviewed 2026-09-11): 'Type 1 diabetes is thought to be caused by an autoimmune reaction (the body attacks itself by mistake).'",
+   "url": "https://diabetes.ca/about-diabetes/causes-of-diabetes",
+   "status": "VERIFIED (both pages opened in Review 2, passages quoted)"
+  },
+  {
+   "claim": "Some type 2 diabetes risk factors can't be changed, for example age and family history.",
+   "source": "Type 2 Risks, Diabetes Canada (opened this task): 'While some factors, like age, ethnicity and family history, can't be modified, there are many others than can be addressed to help reduce the risk of type 2 diabetes.' CDC, Diabetes Risk Factors (opened this task; the page shows May 2024 dates, not labelled as reviewed or updated): 'Other risk factors can't be changed, such as family history and age.' Ethnicity is left out of the Short on purpose.",
+   "url": "https://www.diabetes.ca/what-is-diabetes/types-of-diabetes/type-2-diabetes/type-2-risks",
+   "status": "VERIFIED (both pages opened in Review 2, passages quoted)"
+  },
+  {
+   "claim": "Other type 2 diabetes risk factors can be changed, including body weight and low physical activity.",
+   "source": "CDC, Diabetes Risk Factors (opened this task; page shows May 2024 dates): 'Some diabetes risk factors can be managed through behavior change, such as being more physically active.' and 'Losing weight if you have overweight or obesity.' Public Health Agency of Canada, Diabetes in Canada, Chapter 4 (opened this task; archived page, 'We have archived this page and will not be updating it'): 'Modifiable risk factors are those that can be changed to reduce an individual's risk of developing type 2 diabetes' and they 'include unhealthy weight, physical inactivity, unhealthy eating, and smoking.' Diabetes Canada, Causes of diabetes (opened this task): 'living with obesity ... You are also more likely to develop type 2 diabetes if you are not physically active.' WHO diabetes fact sheet (11 November 2026, opened this task): 'Factors that contribute to developing type 2 diabetes include being overweight, not getting enough exercise, and genetics.'",
+   "url": "https://www.cdc.gov/diabetes/risk-factors/index.html",
+   "status": "VERIFIED (four pages opened in Review 2, passages quoted; the CDC page is now the lead source because the PHAC chapter is archived)"
+  },
+  {
+   "claim": "A systematic review and meta-analysis of 17 cohorts of adults found each extra daily serving of sugar-sweetened beverage was associated with a 13% relative increase in the incidence of type 2 diabetes after adjustment for adiposity (95% CI 6% to 21%); 18% before adjustment (spoken with 'حوالي', 'about', because it is a pooled estimate with a confidence interval).",
+   "source": "Imamura F et al. Consumption of sugar sweetened beverages, artificially sweetened beverages, and fruit juice and incidence of type 2 diabetes: systematic review, meta-analysis, and estimation of population attributable fraction. BMJ 2015;351:h3576 (PMID 26199070; PMC4510779), MRC Epidemiology Unit, University of Cambridge. Abstract opened this task via PubMed: 'Prespecified information was extracted from 17 cohorts (38,253 cases/10,126,754 person years). Higher consumption of sugar sweetened beverages was associated with a greater incidence of type 2 diabetes, by 18% per one serving/day (95% confidence interval 9% to 28%, I(2) for heterogeneity = 89%) and 13% (6% to 21%, I(2) = 79%) before and after adjustment for adiposity'; conclusion: 'independently of adiposity'.",
+   "url": "https://doi.org/10.1136/bmj.h3576",
+   "status": "VERIFIED (PubMed abstract opened in Review 2; 'about' hedge added to the spoken line and on-screen text)"
+  },
+  {
+   "claim": "One serving in the reviewed studies ranged from 237 mL (one cup) to 355 mL (12 oz), so 'one cup a day' is a fair plain-language unit.",
+   "source": "Imamura F et al., BMJ 2015, methods (PMC4510779, full text opened this task): 'volume per serving was specific to a population, ranging from 237 mL (one cup) to 355 mL (12 oz) (median across publications=250 mL/day)'.",
+   "url": "https://doi.org/10.1136/bmj.h3576",
+   "status": "VERIFIED (full text opened in Review 2, passage quoted)"
+  },
+  {
+   "claim": "The sugary-drink finding comes from observational studies, so it shows an association, not proof of cause (spoken and shown as 'ارتباط، مش إثبات').",
+   "source": "Imamura F et al., BMJ 2015, limitations (PMC4510779, full text opened this task): 'This study has limitations typical of observational studies and meta-analysis. Residual confounding could exist.' Abstract: population estimates are given only 'under assumption of causality'.",
+   "url": "https://doi.org/10.1136/bmj.h3576",
+   "status": "VERIFIED (full text and abstract opened in Review 2, passages quoted)"
+  },
+  {
+   "claim": "Scope of the 13%: the reviewed studies were in adults, and 'sugar sweetened beverages' meant any sweetened beverage, including sugar-sweetened fruit juice, not presented as diet drinks. Artificially sweetened drinks and fruit juice also showed positive associations, and the authors judged them unlikely to be healthy alternatives. Used for the on-screen scope tag (بالغين | مشروبات محلّاة، مش دايت) and the YouTube description.",
+   "source": "Imamura F et al., BMJ 2015 (PMC4510779, full text opened this task): 'recruited adults free of diabetes and aged 18 years or older'; 'We defined sugar sweetened beverages as any sweetened beverages, including sugar sweetened fruit juice, not presented as diet or non-caloric beverages.' Abstract (opened this task): 'both artificially sweetened beverages and fruit juice were unlikely to be healthy alternatives to sugar sweetened beverages for the prevention of type 2 diabetes.'",
+   "url": "https://doi.org/10.1136/bmj.h3576",
+   "status": "VERIFIED (full text and abstract opened in Review 2, passages quoted)"
+  },
+  {
+   "claim": "Diabetes Canada recommends drinking water instead of sugar-sweetened beverages (spoken as: بتوصي بشرب المَيّة بدل المشروبات السكرية).",
+   "source": "Plain Language Summary: Sugar and Diabetes (publication date March 2022), Diabetes Canada, opened this task: 'Canadians should consume less sugar by limiting added sugar to less than 10% of their total daily calories, drinking water instead of sugar sweetened beverages, and choosing whole foods instead of highly processed foods with added sugar.' Same page: 'People who drink a lot of sugar sweetened beverages are at a higher risk for developing type 2 diabetes.'",
+   "url": "https://www.diabetes.ca/advocacy-and-policy/our-policy-positions/plain-language-summary-sugar-and-diabetes",
+   "status": "VERIFIED (page opened in Review 2, passage quoted)"
+  },
+  {
+   "claim": "Currency note for the YouTube description only: newer meta-analyses of sugar-sweetened beverages and type 2 diabetes report an association of similar or larger size than the 2015 BMJ review (not spoken or shown in the video).",
+   "source": "Della Corte KA et al., Adv Nutr 2025 (PMID 40122386), abstract opened this task: 29 cohorts, 'Each additional serving of SSB ... was associated with a higher risk of T2D (risk ratio [RR]: 1.25; 95% CI: 1.17, 1.35 ...; moderate certainty)'. Li B et al., Front Nutr 2023 (PMID 37006931), abstract opened this task: 72 articles, 'RR: 1.27; 95% CI: 1.17, 1.38 for SSBs'.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40122386/",
+   "status": "VERIFIED (both abstracts opened in Review 2, passages quoted)"
+  }
+ ],
+ "captions": {
+  "ytTitle": "السكر والسكري: أكل السكر بيسبب السكري؟ نص الحقيقة",
+  "ytDescription": "أكل السكر بيسبب السكري؟ الجواب: نص الحقيقة. شوف الدليل عن السكر والمشروبات السكرية والسكري من النوع التاني.\n\nIn short: eating sugar on its own does not cause diabetes, but a 2015 BMJ meta-analysis of studies in adults linked each daily sugary drink (sweetened drinks, not diet drinks) to a 13% relative increase in type 2 diabetes risk. That is an association, not proof.\nالمقدّم وصوته في الفيديو ده معمولين بالذكاء الاصطناعي (AI) — نسخة رقمية من د. أحمد عوض.\nThe presenter and voice in this video are AI-generated (a digital likeness of Dr. Ahmed Awad).\n\nملاحظة: مراجعات أحدث (Adv Nutr 2025، Front Nutr 2023) لقت ارتباط بنفس الحجم أو أكبر بين المشروبات السكرية والسكري من النوع التاني.\nNote: newer meta-analyses (e.g. Adv Nutr 2025, 29 cohorts) report a similar or larger association between sugar-sweetened beverages and type 2 diabetes.\n\nالمصادر:\n- Diabetes Canada, Causes of diabetes: https://diabetes.ca/about-diabetes/causes-of-diabetes\n- Diabetes Canada, Type 2 Risks: https://www.diabetes.ca/what-is-diabetes/types-of-diabetes/type-2-diabetes/type-2-risks\n- Diabetes Canada, Plain Language Summary: Sugar and Diabetes (2022): https://www.diabetes.ca/advocacy-and-policy/our-policy-positions/plain-language-summary-sugar-and-diabetes\n- CDC, Diabetes Risk Factors: https://www.cdc.gov/diabetes/risk-factors/index.html\n- CDC, About Type 1 Diabetes: https://www.cdc.gov/diabetes/about/about-type-1-diabetes.html\n- Public Health Agency of Canada, Diabetes in Canada, Chapter 4 (2011, archived): https://www.canada.ca/en/public-health/services/publications/diseases-conditions/diabetes-canada-facts-figures-a-public-health-perspective/chapter-4.html\n- WHO, Diabetes fact sheet: https://www.who.int/news-room/fact-sheets/detail/diabetes\n- Imamura F et al., BMJ 2015: https://doi.org/10.1136/bmj.h3576\n- Della Corte KA et al., Adv Nutr 2025: https://pubmed.ncbi.nlm.nih.gov/40122386/\n- Li B et al., Front Nutr 2023: https://pubmed.ncbi.nlm.nih.gov/37006931/\n\nالمعلومات دي عامة للتوعية، ومش بديل عن الكشف أو الاستشارة الطبية.\nد. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)\n\n#Shorts #السكري #السكر #خرافة_ولا_حقيقة",
+  "instagram": "أكل السكر بيجيب السكري؟ الجواب: نص الحقيقة، والنص التاني في المشروبات السكرية.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nأكل السكر لوحده مش سبب السكري. النوع الأول مرض مناعة ذاتية، والنوع التاني ليه عوامل خطر، منها اللي مش بيتغير زي تاريخ العيلة والسن، ومنها اللي ممكن يتغير زي الوزن وقلة الحركة.\n\nبس مراجعة لـ17 دراسة على بالغين (BMJ 2015) لقت إن كل كوباية مشروب سكري (محلّى، مش دايت) في اليوم مرتبطة بزيادة نسبية حوالي 13% في خطر السكري من النوع التاني، حتى بعد حساب الوزن. ده ارتباط، مش إثبات. وجمعية السكري الكندية (Diabetes Canada) بتوصي بشرب المية بدل المشروبات السكرية.\n\nلو إنت أو حد في عيلتك عنده السكري، اسأل دكتورك: آكل وأشرب إيه في حالتي؟\n\nالمصادر: Diabetes Canada، CDC، BMJ 2015.\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n\n#السكري #السكر #صحة #خرافة_ولا_حقيقة",
+  "tiktok": "أكل السكر بيجيب السكري؟ نص الحقيقة\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\nالسكر لوحده مش السبب، بس كل كوباية مشروب سكري في اليوم مرتبطة بزيادة نسبية حوالي 13% في خطر السكري من النوع التاني (BMJ 2015). ارتباط، مش إثبات.\nلو إنت أو حد في عيلتك عنده السكري، اسأل دكتورك: آكل وأشرب إيه في حالتي؟\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n#السكري #السكر #صحة #نص_الحقيقة",
+  "facebook": "أكل السكر بيجيب السكري؟ الجواب: نص الحقيقة.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nأكل السكر لوحده مش سبب السكري. بس مراجعة لـ17 دراسة (BMJ 2015) ربطت كل كوباية مشروب سكري في اليوم بزيادة نسبية حوالي 13% في خطر السكري من النوع التاني.. وده ارتباط، مش إثبات. لو إنت أو حد في عيلتك عنده السكري، اسأل دكتورك: آكل وأشرب إيه في حالتي؟\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n\n#السكري #السكر #صحة"
+ },
+ "openChecks": [
+  "Production QC, non-blocking: before upload, check every exported frame for generated text, logos or fake labels on the flat sugar-cube, glass, water, pancreas, shield, family-tree, scale and seated-figure icons and on the bar graphic (all text must be the typed overlays only); the old desk bowl, hand-held props and glass-swap-on-the-desk are gone.",
+  "TTS check, non-blocking: listen to the generated Arabic audio once before posting for السُّكَّر versus السُّكَّري (one letter apart), المَيّة (water) versus 'في المية' (percent), and the spelled numbers سبعتاشر and تلاتاشر; fix with the avatar tool's pronunciation edit if any is read wrongly.",
+  "Upload step, non-blocking and batch-wide: set each platform's AI/synthetic-content label in the upload flow (check the current name of the setting in each app; the platform pages were not opened).",
+  "Currency note, non-blocking: the 13% is the 2015 BMJ estimate after adjustment for adiposity, and 'BMJ 2015' is on screen; newer meta-analyses (Adv Nutr 2025, Front Nutr 2023) were opened and report similar or larger associations, so nothing in the Short needs changing."
+ ],
+ "changesFromDraft": [
+  "Fact-check scriptIssue 1: fixed the hook typo. The spoken hook said السكر بيجيب السكر and now says السكر بيجيب السكري؟ in the hook, beat 1 and the on-screen text. The unchosen hook candidates 3 and 4 (same typo) are dropped, and candidates 2 and 5 are not reused.",
+  "Fact-check claim 5 and scriptIssue 2: the sugary-drink beat now says 'نسبية' aloud and 'خطر السكري من النوع التاني', so the 13% is not heard as 13 percentage points and does not seem to cover type 1. The English caption, on-screen text and bar graphic follow. The beat is re-timed from 9 to 11 seconds (20 to 31).",
+  "Fact-check claim 4 and scriptIssue 3: removed 'بإيدك / مش بإيدك' (it implied blame) and now say 'ممكن يتغير / مش بيتغير'. Changed 'الحركة' to 'قلة الحركة' (low activity is the sourced risk factor). Spoken line, caption and on-screen text all updated.",
+  "Fact-check scriptIssue 4: changed 'الوراثة' to 'تاريخ العيلة' so the Arabic matches the English caption (family history) and the Diabetes Canada wording.",
+  "Fact-check scriptIssue 5 and compliance issue 2: replaced the 'لو في سكر في عيلتك' call to action (ambiguous, and covered only family history) with 'لو إنت أو حد في عيلتك عنده السكري.. اسأل دكتورك عن حالتك إنت'. It is still the only call to action. Added a small on-screen note that the Short is about causes, not about what a person with diabetes should eat. No dietary advice added.",
+  "Fact-check scriptIssue 6: the Diabetes Canada name is now the same in speech and on screen: 'جمعية السكري الكندية (Diabetes Canada)'. Text only, no logos for it or for BMJ (compliance note).",
+  "Claim 4 sources: the claims table now cites the archived 2011 PHAC chapter together with the current Diabetes Canada causes page and the WHO fact sheet. The Diabetes Canada Type 2 Risks page does not name weight or activity, so it is cited only for claim 3.",
+  "Re-read the Diabetes Canada causes, Type 2 Risks and sugar plain-language pages and PubMed record 26199070 myself on 2026-12-17. The quotes and the 13% (95% CI 6% to 21%, after adjustment for adiposity) match the fact-check, which closes its 'confirm on the live page' caveat.",
+  "Re-timed to 97 spoken words over 43 seconds (about 2.26 words per second; the draft was about 89 over 40). Hook spoken line is 6 words and on-screen text is 5 words. One call to action.",
+  "Not applied: the optional 'دراسة متابعة' in place of 'دراسة', to hold the word count. The English caption says 'cohort studies', which is accurate.",
+  "Packaging added: YouTube title and description, Instagram, TikTok and Facebook captions (disclaimer line on each, credentials on YouTube only, no emojis, no hashtags naming the doctor or practice) and a filming note.",
+  "Review 2: Hook now says 'أكل السكر بيجيب السكري؟' (one word, 'أكل', added in the hook, beat 1, on-screen text, titles and captions) so that 'السكر' cannot be heard as 'diabetes' (medical NIT 5). Hook is 7 spoken words and 6 on-screen words.",
+  "Review 2: TTS fixes (language FIX 1 and 2, with the medical numbers/hedge NIT): numbers in spokenAr are now Egyptian words, 'لسبعتاشر دراسة' and 'تلاتاشر في المية', with digits kept on screen and in captions; full diacritics on every السُّكَّر and السُّكَّري in the spoken text; 'بالمية' replaced by 'بشرب المَيّة' so water is not heard as 'hundred'.",
+  "Review 2: Beat 4 now says 'كل كوباية منها في اليوم' and 'حتى بعد ما نحسب تأثير الوزن' (language NIT) and carries the hedge 'حوالي' (about) before the 13% (medical NIT 3), with 'نسبية' and 'من النوع التاني' kept. The beat is re-timed from 11 to 13 seconds because spelled-out numbers add words (31 words, about 2.38 words per second).",
+  "Review 2: Beat 4 graphic redrawn as exact bars from zero with a labelled baseline at 100 and a second bar at 113, axis 'خطر نسبي', plus a small scope tag 'بالغين | مشروبات محلّاة، مش دايت' (medical NIT 7). Same scope added to the YouTube English summary and a new claim row; opened sources quoted in claims.",
+  "Review 2: 'علاقة' changed to 'ارتباط' in the spoken line, on-screen badge ('ارتباط ≠ إثبات') and captions, the batch-wide 'association, not proof' wording (language NIT; editorial template point). Beat 5 now says 'بتوصي بشرب المَيّة بدل المشروبات السكرية', matching the Diabetes Canada recommendation 'drinking water instead of sugar sweetened beverages'.",
+  "Review 2: Closing line is now one concrete question to ask the doctor: 'لو إنت أو حد في عيلتك عنده السكري.. اسأل دكتورك: آكل وأشرب إيه في حالتي؟' It keeps the existing safety scoping (causes, not what a person with diabetes should eat) and the shortened footnote 'ده عن الأسباب، مش عن أكل مريض السكري'. No second call to action. Beat 6 re-timed to 7 seconds (15 words); total is now 46 seconds.",
+  "Review 2: English captions rewritten shorter and with one ellipsis character instead of '..' (language FIX 3, 4, 5); every beat is at or under about 17 characters per second.",
+  "Review 2: Visuals rewritten for an AI avatar. First frame is a full-frame flat sugar-cube-bowl icon with the question typed on it and a half-filled neutral-colour stamp 'نص الحقيقة' (not a red verdict stamp); the avatar only speaks to camera, waist-up, hands still. The desk bowl, the stamp landing on a prop and the glass of water on the desk are replaced by animated icon swaps. No smiling or expression instructions.",
+  "Review 2: End card changed from a doctor close-up to a recap card (two-row recap, half-filled stamp, typed question) with the avatar beside it; credential lower third exactly as the rule says, in the last 4 seconds (42 to 46 s) only, and the trailing full stop removed from the YouTube description credential line (medical NIT 6).",
+  "Review 2: Standard footer 'معلومات عامة للتثقيف، مش بديل لدكتورك' from beat 2 to the end (replaces the optional 'معلومات عامة للتوعية' tag, medical NIT 8); the small AI tag 'مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice' is on screen for the whole video from beat 1. No emergency line (S13 is not an emergency-adjacent pack).",
+  "Review 2: AI-presenter disclosure added: the exact Arabic and English lines in the YouTube description after the English summary, and the short line 'المقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).' directly after the hook sentence in the Instagram, TikTok and Facebook captions (medical NIT 2 and batch rule).",
+  "Review 2: Captions: YouTube title is now 'السكر والسكري: أكل السكر بيسبب السكري؟ نص الحقيقة' (49 characters, no 'هل', language NIT) and the description says 'الجواب' not 'الإجابة'; '#Shorts' is in the YouTube description only; Facebook now names 'BMJ 2015' (medical NIT 1) and carries 3 hashtags; Instagram keeps 4 and TikTok 4 hashtags, no emoji, no credential outside the YouTube description; disclaimer line in the three social captions is now the standard footer wording.",
+  "Review 2: Sources: CDC Diabetes Risk Factors added and made the lead source for 'can be changed' (medical NIT 4; the PHAC 2011 chapter stays as an archived corroboration); CDC About Type 1 Diabetes listed; two newer meta-analyses (Adv Nutr 2025, Front Nutr 2023) added to the YouTube description as a currency note only. All pages and abstracts were opened in this pass and the passages are quoted in claims.",
+  "Review 2: Not applied: the optional 4-second trim of the type-2 risk-factors beat (editorial shortenIdea); the batch rules trim only S02, S06, S08, S09, S12 and S14, so S13 keeps all six beats.",
+  "Review 2: filmingNote rewritten as the AI-avatar production note; status stays READY because the remaining open checks are production and upload steps, none changes what is spoken or shown.",
+  "Review 2 (repair): TikTok caption now keeps the unit and dose-response meaning of the 13%: 'بس كل كوباية مشروب سكري في اليوم مرتبطة بزيادة نسبية حوالي 13% في خطر السكري من النوع التاني (BMJ 2015). ارتباط، مش إثبات.' (the BMJ 2015 abstract gives 13% (6% to 21%) per one serving/day, claim 5). The spoken line, on-screen text, bar graphic, Instagram, Facebook and YouTube captions already carried 'per daily cup'. No new number or claim; no claims[] row changed.",
+  "Review 2 (repair): Beat 6 visual: removed the expression adjective from the avatar description (the avatar cannot show a requested expression); it now reads 'waist-up, calm, hands still', matching the filmingNote."
+ ],
+ "filmingNote": "AI-avatar production note. Dr. Ahmed is an AI avatar with a generated voice, waist-up, vertical 9:16, plain neutral background, speaking to camera, calm, hands still; he does not hold, point at, set down or touch anything, and no gesture, nod or expression is requested. Spoken Arabic is Egyptian colloquial with no Latin-script words and no digits (17 and 13% are spoken as سبعتاشر and تلاتاشر في المية; digits appear only on screen and in captions). In the spoken text every السُّكَّر and السُّكَّري carries full diacritics and the water is written المَيّة; keep the marks in the TTS input only (on-screen text and captions carry none); pauses are written as '..' (use the avatar tool's own pause marker if it has one). Every object is an animated flat graphic placed beside or over him: the sugar-cube-bowl icon, the half-filled neutral-colour stamp, pancreas and shield icons, the two-column family-tree, age, scale and seated-figure graphic, the glass icon with the exact bar graphic drawn from zero (baseline 100, second bar 113, axis 'خطر نسبي', the word 'نسبية' highlighted as it is spoken), the glass-of-water swap, the recap card and the typed question card; plain-text source tags only (Diabetes Canada | CDC, BMJ 2015). No real sugar or drink photos, no packaging, no brand names, no logos, no generated text on icons. The first frame is a full-frame icon with the question typed on it and no avatar for the first 1.5 seconds; the end card is a recap card. Always on screen: from frame one the small tag 'مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice', outside the right 15% and bottom 22% platform UI zones; from beat 2 to the end the footer 'معلومات عامة للتثقيف، مش بديل لدكتورك' above the bottom 22% zone. In the last 4 seconds (42-46 s) only, the credential lower third exactly 'د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)'. No emergency line (not an emergency-adjacent pack). One call to action only, the closing question, as the last spoken line. English captions longer than about 84 characters (beats 2 to 6) are split into two timed cues. Before upload, check every exported frame for invented text or brand marks, listen once for the السُّكَّر / السُّكَّري and المَيّة pronunciations, and set each platform's AI/synthetic-content label."
+}

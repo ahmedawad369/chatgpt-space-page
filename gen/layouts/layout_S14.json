@@ -1,0 +1,41 @@
+{
+ "pack": "S14",
+ "gen": {
+  "tagAr": "مقدّم وصوت بالذكاء الاصطناعي",
+  "tagEn": "AI-generated presenter & voice",
+  "footer": "معلومات عامة للتثقيف، مش بديل لدكتورك",
+  "credential": "د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)",
+  "desc": "S14 - Is Himalayan or sea salt healthier than table salt? (Myth or fact) | Dr. Ahmed Awad - Family Physician | AI-generated presenter and voice"
+ },
+ "beats": [
+  {"beat": 1, "rows": [
+    {"kind": "hero", "text": "ملح الهيمالايا\nصوديومه أقل؟\nبالوزن: لأ", "static": true}
+   ]},
+  {"beat": 2, "rows": [
+    {"kind": "pill", "text": "ملح الهيمالايا صوديومه أقل؟", "line": 2, "f": 0.05},
+    {"kind": "stamp", "text": "خرافة", "line": 2, "f": 0.85},
+    {"kind": "hero", "text": "≈ نفس الصوديوم (بالوزن)", "line": 2, "f": 0.5}
+   ], "band": {"kind": "src", "text": "Health Canada | Heart & Stroke"}},
+  {"beat": 3, "rows": [
+    {"kind": "hero", "text": "معادن بكميات صغيرة", "line": 3, "f": 0.55},
+    {"kind": "pill", "text": "مش كفاية تعمل فرق في\nالفايدة الغذائية", "line": 4, "f": 0.1}
+   ], "band": {"kind": "src", "text": "Harvard T.H. Chan School of Public Health"}},
+  {"beat": 4, "rows": [
+    {"kind": "pill", "text": "كندا وأمريكا", "line": 6, "f": 0.15},
+    {"kind": "hero", "text": "حوالي ‎77% أكل جاهز ومصنع", "line": 7, "f": 0.2},
+    {"kind": "pill", "text": "حوالي ‎11% نضيفه إحنا", "line": 8, "f": 0.3}
+   ], "band": {"kind": "src", "text": "Health Canada 2018 (عن دراسة أمريكية 1991)"}},
+  {"beat": 5, "rows": [
+    {"kind": "pill", "text": "مدن مصر", "line": 9, "f": 0.65},
+    {"kind": "hero", "text": "الجبنة البيضاء:\nنصيب كبير من الصوديوم", "line": 10, "f": 0.1}
+   ], "band": {"kind": "text", "text": "دراسة على 130 سيدة (‎19-30 سنة) في مدن مصر، بيانات ‎2016-2017"}},
+  {"beat": 6, "rows": [
+    {"kind": "pill", "text": "الحد الأقصى لمعظم الكبار في كندا", "line": 11, "f": 0.25},
+    {"kind": "hero", "text": "‎2300 ملجم صوديوم/يوم", "line": 12, "f": 0.1},
+    {"kind": "pill", "text": "من الأكل كله، مش من الملح بس", "line": 12, "f": 0.65}
+   ], "band": {"kind": "text", "text": "الأطفال، أو ضغط عالي، أو مرض مزمن: ممكن دكتورك يحدد رقم مختلف"}},
+  {"beat": 7, "rows": [
+    {"kind": "ask", "label": "اسأل دكتورك:", "text": "كمية الصوديوم المناسبة ليا\nفي اليوم كام؟"}
+   ], "band": {"kind": "text", "text": "الأطفال، أو ضغط عالي، أو مرض مزمن: ممكن دكتورك يحدد رقم مختلف"}}
+ ]
+}

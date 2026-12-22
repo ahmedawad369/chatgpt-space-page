@@ -1,0 +1,286 @@
+{
+  "pack": "S05",
+  "items": [
+    {
+      "line": 1,
+      "word": "يوم",
+      "kind": "vowel_stress",
+      "meaning_intended": "day (كل يوم = every day)",
+      "egyptian_reading": "يُوم",
+      "ipa": "/ˈjoːm/",
+      "why": "Egyptian aw>oː: يوم is 'yoom', a Standard reader says 'yawm'.",
+      "confidence": "high"
+    },
+    {
+      "line": 2,
+      "word": "الرقم",
+      "kind": "qaaf",
+      "meaning_intended": "the number",
+      "egyptian_reading": "الرَّقَم",
+      "ipa": "/erˈraʔam/",
+      "why": "Colloquial word: ق is a glottal stop in Egyptian (ʔ), article is el- with r assimilation; Standard reading gives [q] and al-.",
+      "confidence": "high"
+    },
+    {
+      "line": 3,
+      "word": "بيتباع",
+      "kind": "homograph",
+      "meaning_intended": "it was being sold (passive of باع)",
+      "egyptian_reading": "بِيتْبَاع",
+      "ipa": "/bitˈbaːʕ/",
+      "why": "Unvowelled it can be parsed as بيت + باع (bayt-baaʕ, 'house sold') or with a Standard prefix; Egyptian is bi-tbaaʕ.",
+      "confidence": "medium"
+    },
+    {
+      "line": 3,
+      "word": "ألف",
+      "kind": "homograph",
+      "meaning_intended": "thousand (سنة ألف وتسعمية)",
+      "egyptian_reading": "أَلْف",
+      "ipa": "/ˈʔalf/",
+      "why": "Unvowelled ألف can be read ʔalif (the letter) or ʔallaf/ʔulfa; here it is the number ʔalf, one syllable.",
+      "confidence": "medium"
+    },
+    {
+      "line": 3,
+      "word": "وستين",
+      "kind": "vowel_stress",
+      "meaning_intended": "and sixty",
+      "egyptian_reading": "وِسِتِّين",
+      "ipa": "/wesitˈtiːn/",
+      "why": "Without shadda the t may be read single (sitiin); Egyptian has geminate tt, stress on the long final syllable.",
+      "confidence": "medium"
+    },
+    {
+      "line": 4,
+      "word": "لخمستاشر",
+      "kind": "vowel_stress",
+      "meaning_intended": "for/of fifteen",
+      "egyptian_reading": "لِخَمَسْتَاشَر",
+      "ipa": "/lexamasˈtaːʃar/",
+      "why": "Colloquial teen number: Egyptian khamastaashar with vowel between m and s, stress on taa; a Standard reader may cluster it as khamstaashir.",
+      "confidence": "medium"
+    },
+    {
+      "line": 5,
+      "word": "بيمشوا",
+      "kind": "vowel_stress",
+      "meaning_intended": "they walk",
+      "egyptian_reading": "بِيمْشُوا",
+      "ipa": "/ˈbimʃu/",
+      "why": "bi- + yimshu with the y dropped (same pattern as بيجيب /biˈɡiːb/); Standard reader may say bayamshuu or bamashaw. Same token on line 7.",
+      "confidence": "medium"
+    },
+    {
+      "line": 5,
+      "word": "اليوم",
+      "kind": "vowel_stress",
+      "meaning_intended": "the day (في اليوم = per day)",
+      "egyptian_reading": "اليُوم",
+      "ipa": "/elˈjoːm/",
+      "why": "Egyptian aw>oː: el-yoom, Standard says al-yawm.",
+      "confidence": "high"
+    },
+    {
+      "line": 6,
+      "word": "أقل",
+      "kind": "qaaf",
+      "meaning_intended": "less / lower",
+      "egyptian_reading": "أَقَلّ",
+      "ipa": "/ʔaˈʔall/",
+      "why": "Colloquial word: ق is a glottal stop in Egyptian; geminate final ll, stress on the last syllable.",
+      "confidence": "high"
+    },
+    {
+      "line": 6,
+      "word": "المية",
+      "kind": "homograph",
+      "meaning_intended": "percent (في المية = per hundred)",
+      "egyptian_reading": "المِيَّة",
+      "ipa": "/elˈmijːa/",
+      "why": "Unvowelled المية is also 'the water' (Egyptian il-mayya); here it is 'the hundred' (percent) il-miyya.",
+      "confidence": "high"
+    },
+    {
+      "line": 7,
+      "word": "بيمشوا",
+      "kind": "vowel_stress",
+      "meaning_intended": "they walk",
+      "egyptian_reading": "بِيمْشُوا",
+      "ipa": "/ˈbimʃu/",
+      "why": "Same as line 5: bi- + yimshu, y dropped.",
+      "confidence": "medium"
+    },
+    {
+      "line": 8,
+      "word": "بيقل",
+      "kind": "qaaf",
+      "meaning_intended": "it decreases (from قلّ)",
+      "egyptian_reading": "بِيقِلّ",
+      "ipa": "/biˈʔill/",
+      "why": "Colloquial verb: ق is a glottal stop, geminate ll, bi- prefix without the y (like بيجيب /biˈɡiːb/); Standard gives [q].",
+      "confidence": "high"
+    },
+    {
+      "line": 8,
+      "word": "لحد",
+      "kind": "homograph",
+      "meaning_intended": "until / up to",
+      "egyptian_reading": "لِحَدّ",
+      "ipa": "/leˈħadd/",
+      "why": "Unvowelled it can be read laħd (grave) or laħad; Egyptian li-ħadd 'up to' with geminate dd.",
+      "confidence": "high"
+    },
+    {
+      "line": 8,
+      "word": "لتمانية",
+      "kind": "vowel_stress",
+      "meaning_intended": "to eight",
+      "egyptian_reading": "لِتَمَانْيَة",
+      "ipa": "/letaˈmanja/",
+      "why": "Egyptian 8 is tamanya (3 syllables, stress on man); a Standard-style reader says tamaaniya.",
+      "confidence": "medium"
+    },
+    {
+      "line": 8,
+      "word": "الستين",
+      "kind": "vowel_stress",
+      "meaning_intended": "the sixty (من الستين = from 60)",
+      "egyptian_reading": "السِّتِّين",
+      "ipa": "/essitˈtiːn/",
+      "why": "Sun-letter assimilation es-sittiin with geminate tt, stress on the long final syllable; without shadda it may be read single t.",
+      "confidence": "medium"
+    },
+    {
+      "line": 9,
+      "word": "وتمانية",
+      "kind": "vowel_stress",
+      "meaning_intended": "and eight",
+      "egyptian_reading": "وِتَمَانْيَة",
+      "ipa": "/wetaˈmanja/",
+      "why": "Egyptian tamanya (3 syllables, stress on man), not tamaaniya.",
+      "confidence": "medium"
+    },
+    {
+      "line": 9,
+      "word": "الستين",
+      "kind": "vowel_stress",
+      "meaning_intended": "the sixty (تحت الستين = under 60)",
+      "egyptian_reading": "السِّتِّين",
+      "ipa": "/essitˈtiːn/",
+      "why": "Same as line 8: es-sittiin with geminate tt.",
+      "confidence": "medium"
+    },
+    {
+      "line": 10,
+      "word": "مبتزيدش",
+      "kind": "vowel_stress",
+      "meaning_intended": "it does not increase",
+      "egyptian_reading": "مَبْتِزِيدْش",
+      "ipa": "/mabtiˈziːdʃ/",
+      "why": "Egyptian ma- ... -sh negation of bitziid; circumfix is unlikely to be read correctly by a Standard reader (mubtazidash), stress on ziid.",
+      "confidence": "medium"
+    },
+    {
+      "line": 11,
+      "word": "بتتكلم",
+      "kind": "vowel_stress",
+      "meaning_intended": "it speaks / talk (the guidelines talk in minutes)",
+      "egyptian_reading": "بِتِتْكَلِّم",
+      "ipa": "/bitetˈkallem/",
+      "why": "Egyptian bi + titkallim (form V, imperfect); Standard reader may insert wrong vowels (batatakallam); stress on kal.",
+      "confidence": "medium"
+    },
+    {
+      "line": 11,
+      "word": "بالدقايق",
+      "kind": "qaaf",
+      "meaning_intended": "in minutes",
+      "egyptian_reading": "بِالدَّقَايِق",
+      "ipa": "/beddaˈʔaːyeʔ/",
+      "why": "Colloquial plural دقايق: both ق are glottal stops, and be+el assimilates to bed-da; Standard reader gives [q].",
+      "confidence": "high"
+    },
+    {
+      "line": 12,
+      "word": "الأقل",
+      "kind": "qaaf",
+      "meaning_intended": "the least (على الأقل = at least)",
+      "egyptian_reading": "الأَقَلّ",
+      "ipa": "/elʔaˈʔall/",
+      "why": "Colloquial phrase على الأقل: ق is a glottal stop, geminate ll, final stress.",
+      "confidence": "high"
+    },
+    {
+      "line": 12,
+      "word": "مية",
+      "kind": "homograph",
+      "meaning_intended": "one hundred",
+      "egyptian_reading": "مِيَّة",
+      "ipa": "/ˈmijːa/",
+      "why": "Unvowelled مية can be mayya (water) or miyya (hundred, Egyptian for مئة); here it is the number 100.",
+      "confidence": "medium"
+    },
+    {
+      "line": 12,
+      "word": "دقيقة",
+      "kind": "qaaf",
+      "meaning_intended": "minute",
+      "egyptian_reading": "دَقِيقَة",
+      "ipa": "/daˈʔiːʔa/",
+      "why": "Colloquial word: both ق are glottal stops in Egyptian (da-ʔii-ʔa); Standard reader gives daqiiqa.",
+      "confidence": "high"
+    },
+    {
+      "line": 13,
+      "word": "تقدّم",
+      "kind": "qaaf",
+      "meaning_intended": "progress",
+      "egyptian_reading": "تَقَدُّم",
+      "ipa": "/taˈʔaddom/",
+      "why": "Semi-formal word but Egyptian speech uses glottal stop for ق here (ta-ʔaddom); Standard gives taqaddum. Optional: some educated speakers keep [q].",
+      "confidence": "medium"
+    },
+    {
+      "line": 13,
+      "word": "ليه",
+      "kind": "vowel_stress",
+      "meaning_intended": "for it / it has (ليه فايدة)",
+      "egyptian_reading": "لِيه",
+      "ipa": "/ˈleːh/",
+      "why": "Egyptian ليه is leeh (ay>eː); a Standard reader may say layh or liyyah.",
+      "confidence": "medium"
+    },
+    {
+      "line": 14,
+      "word": "دكتورك",
+      "kind": "loanword",
+      "meaning_intended": "your doctor",
+      "egyptian_reading": "دُكْتُورَك",
+      "ipa": "/dokˈtuːrak/",
+      "why": "Loanword plus masculine -ak suffix (Egyptian -ak, not -uk/-uka); stress on tuu.",
+      "confidence": "medium"
+    },
+    {
+      "line": 14,
+      "word": "دقيقة",
+      "kind": "qaaf",
+      "meaning_intended": "minute",
+      "egyptian_reading": "دَقِيقَة",
+      "ipa": "/daˈʔiːʔa/",
+      "why": "Same as line 12: both ق are glottal stops.",
+      "confidence": "high"
+    },
+    {
+      "line": 14,
+      "word": "تناسب",
+      "kind": "homograph",
+      "meaning_intended": "it suits (verb)",
+      "egyptian_reading": "تِنَاسِب",
+      "ipa": "/teˈnaːseb/",
+      "why": "Unvowelled it can be the noun tanaasub (proportion); here it is the verb 'suits my condition', Egyptian tenaaseb.",
+      "confidence": "medium"
+    }
+  ],
+  "notes": "No token contains ج, ث, ذ or ظ in this pack, so there are no geem or th/dh/zh entries. Words deliberately NOT listed (ordinary words any Arabic TTS reads acceptably): لازم، تمشي، عشرة، خطوة/خطوات/بالخطوات (Egyptian xotwa vs Standard xutwa is a very small difference), خرافة، غالبًا، أصله، عدّاد، ياباني، دراسة، رصدية، الوفاة، الإرشادات، الكندية، الأسبوع، حالتي، اسأل and the colloquial-spelled numbers وتسعمية/وتمنمية/وستمية/تلاتة/خمسة (spelling already phonetic; exact Cairene vowels of the hundreds uncertain, so no entry to avoid a wrong IPA). Script-level observation (not fixable by dictionary): the script writes the Standard-style construct 'خمسة آلاف / عشرة آلاف / تلاتة آلاف / ستة آلاف / تمانية آلاف', which a TTS will read formally (khamsa aalaaf). Natural Egyptian elides it (خمستلاف، عشرتلاف، تلات تلاف، ستّلاف، تمنتلاف); consider rewriting those spellings in the script. The article is read el- by Egyptians but al- by a Standard reader across many words; only fixed where the word is listed. Entries kept to whole tokens as written (prefixes included); stripped punctuation (يوم؟ -> يوم)."
+}

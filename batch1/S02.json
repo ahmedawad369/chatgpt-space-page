@@ -1,0 +1,199 @@
+{
+  "id": "S02",
+  "series": "qa",
+  "status": "READY",
+  "titleAr": "إزاي تعرف السكتة الدماغية؟ وتعمل إيه؟",
+  "titleEn": "How do you recognize a stroke, and what do you do?",
+  "targetSeconds": 39,
+  "hook": {
+    "screen": "First frame: Dr. Ahmed alone, centred, waist-up, calm, hands still, speaking to camera, no props. The four large typed letters F A S T are already on screen beside him from the very first frame (typed overlay in plain typography, not Heart & Stroke artwork) and the word lights up as he says it. Small steady AI tag for the whole video, outside the right 15% and bottom 22% platform UI zones: مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice.",
+    "spoken": "إزاي تعرف السكتة الدماغية؟ أكتر علاماتها شيوعًا في كلمة.. فاست.",
+    "onScreen": "السكتة الدماغية.. أكتر علاماتها: FAST"
+  },
+  "beats": [
+    {
+      "start": 0,
+      "end": 4,
+      "spokenAr": "إزاي تعرف السكتة الدماغية؟ أكتر علاماتها شيوعًا في كلمة.. فاست.",
+      "captionEn": "How to recognize a stroke? Most common signs, in one word: FAST.",
+      "onScreen": "السكتة الدماغية.. أكتر علاماتها: FAST",
+      "visual": "Dr. Ahmed alone, centred, waist-up, calm, hands still, speaking to camera, no props, no gestures. The four large typed letters F A S T are already on screen beside him from the first frame (typed overlay in plain typography, no Heart & Stroke logo or poster artwork) and the word FAST lights up as he says it. Small steady tag on screen for the whole video (entire video, first frame to last), placed outside the right 15% and bottom 22% platform UI zones: مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice. No generated text anywhere: all text is typed overlay."
+    },
+    {
+      "start": 4,
+      "end": 11,
+      "spokenAr": "لو الوش بينزل.. أو دراع مش بيترفع.. أو الكلام مش واضح أو متلخبط.. اطلب الإسعاف حالًا.",
+      "captionEn": "If the face droops.. or an arm won't lift.. // or speech is unclear or jumbled.. call the ambulance right now.",
+      "onScreen": "F الوش // A الدراعين // S الكلام // T اطلب الإسعاف",
+      "visual": "Dr. Ahmed stays waist-up and still at one side of the frame, speaking to camera. Four flat-icon tiles animate in beside him, one per sign, each with the big typed letter on its own line above the typed Arabic label: F / الوش (simple face icon, one side drooping), A / الدراعين (two arm icons, one lower), S / الكلام (speech-bubble icon filled with scrambled dots, no real letters), T / اطلب الإسعاف (flat phone icon). Each tile lights up as he names it. Small typed source tag, on screen at least 2 seconds: المصدر: Heart & Stroke Foundation of Canada (a source only, not a partnership). Standard footer typed steadily from this beat to the end, above the bottom 22% UI zone: معلومات عامة للتثقيف، مش بديل لدكتورك. AI tag stays on screen."
+    },
+    {
+      "start": 11,
+      "end": 18,
+      "spokenAr": "فاست مش كل العلامات.. وكمان صداع شديد مفاجئ، غالبًا مع علامات تانية.. واطلب الإسعاف برضه.",
+      "captionEn": "FAST isn't every sign.. also a sudden severe headache, usually with other signs.. // call the ambulance for these too.",
+      "onScreen": "FAST مش كل العلامات // صداع شديد مفاجئ (غالبا مع علامات تانية) // نظر مزغلل أو مزدوج فجأة // خدر فجأة (غالبا في جنب) · مشاكل توازن فجأة // لأي علامة منهم فجأة: اطلب الإسعاف",
+      "visual": "Dr. Ahmed alone, waist-up, calm, hands still, speaking to camera. Flat typed cards appear one after another beside him, no photos: header card FAST مش كل العلامات; the headache card with its hedge (the spoken sign, shown first); the vision card (نظر مزغلل أو مزدوج فجأة); the numbness and balance card (خدر فجأة، غالبا في جنب · مشاكل توازن فجأة); then a closing card with a flat ambulance icon: لأي علامة منهم فجأة: اطلب الإسعاف. The word فجأة stays on every card (the sources list these signs as sudden). The cards accumulate and each stays on screen until the end of the beat, because the last three are not spoken. No patient, no dramatization. Small typed source tag, on screen at least 2 seconds: المصدر: Heart & Stroke Foundation of Canada, CDC. Standard footer typed steadily from this beat to the end, above the bottom 22% UI zone: معلومات عامة للتثقيف، مش بديل لدكتورك. AI tag stays on screen."
+    },
+    {
+      "start": 18,
+      "end": 23,
+      "spokenAr": "في مصر الإسعاف واحد اتنين تلاتة.. وفي كندا وأمريكا تسعة واحد واحد.",
+      "captionEn": "In Egypt the ambulance is 123.. in Canada and the US it's 911.",
+      "onScreen": "123 (مصر) / 911 (كندا وأمريكا) // بلد تانية: رقم الطوارئ المحلي",
+      "visual": "Dr. Ahmed alone, waist-up, calm, hands still, speaking to camera. Beside him one large flat number card, typed, Egypt first to match the speech: 123 (مصر) / 911 (كندا وأمريكا). A second smaller typed card follows: بلد تانية: رقم الطوارئ المحلي. Plain design, no logos, no flags, no generated text. Standard footer typed steadily from this beat to the end, above the bottom 22% UI zone: معلومات عامة للتثقيف، مش بديل لدكتورك. AI tag stays on screen."
+    },
+    {
+      "start": 23,
+      "end": 30,
+      "spokenAr": "كل دقيقة بتفرق.. ما تسوقش بنفسك.. في كندا الإسعاف بياخدك لمستشفى بتقدم رعاية السكتة العاجلة.",
+      "captionEn": "Every minute counts.. Don't drive yourself.. // in Canada, the ambulance takes you to a hospital with urgent stroke care.",
+      "onScreen": "كل دقيقة بتفرق // ما تسوقش بنفسك",
+      "visual": "Dr. Ahmed alone, waist-up, calm, hands still, speaking to camera. Beside him a flat clock icon pulses once next to the typed words كل دقيقة بتفرق (no countdown, no brain imagery). Then a flat car-key icon with a red no-slash appears under the typed words ما تسوقش بنفسك, then a plain generic ambulance icon (no brand, no service name, no text on the vehicle) moves to a flat hospital icon with the small typed label: في كندا. Standard footer typed steadily from this beat to the end, above the bottom 22% UI zone: معلومات عامة للتثقيف، مش بديل لدكتورك. AI tag stays on screen."
+    },
+    {
+      "start": 30,
+      "end": 35,
+      "spokenAr": "وحتى لو العلامات راحت بعد دقايق.. ما تستناش، واطلب الإسعاف برضه.",
+      "captionEn": "Even if signs pass after a few minutes, // don't wait: call the ambulance anyway.",
+      "onScreen": "حتى لو راحت.. اطلب الإسعاف",
+      "visual": "Dr. Ahmed waist-up to camera, calm, hands still; the serious tone comes from the voice, the avatar's expression is not relied on. Beside him the four flat sign icons from the earlier tiles fade out one by one while the flat ambulance icon stays lit, with the typed caveat only. No patients, no dramatization. Standard footer typed steadily from this beat to the end, above the bottom 22% UI zone: معلومات عامة للتثقيف، مش بديل لدكتورك. AI tag stays on screen."
+    },
+    {
+      "start": 35,
+      "end": 39,
+      "spokenAr": "خد سكرين شوت للكارت ده وابعته لحد في عيلتك.",
+      "captionEn": "Screenshot this card and send it to someone in your family.",
+      "onScreen": "F A S T // 123 (مصر) / 911 (كندا وأمريكا) // ابعته لحد في عيلتك",
+      "visual": "Recap card takes most of the frame, flat and easy to screenshot, all text typed: F A S T with the four labels (الوش، الدراعين، الكلام، اطلب الإسعاف) and the line 123 (مصر) / 911 (كندا وأمريكا). Dr. Ahmed sits small beside it, waist-up, calm, hands still, speaking to camera. Credential lower third, typed, on screen for these last 4 seconds only, placed above the bottom 22% UI zone and stacked so it does not overlap the footer or the recap card: د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP). Standard footer typed steadily from this beat to the end, above the bottom 22% UI zone: معلومات عامة للتثقيف، مش بديل لدكتورك. AI tag stays on screen."
+    }
+  ],
+  "captions": {
+    "ytTitle": "إزاي تعرف السكتة الدماغية؟ علامات FAST وتعمل إيه؟",
+    "ytDescription": "علامات السكتة الدماغية في كلمة واحدة: FAST.. اعرف العلامات وتعمل إيه فورًا. كل دقيقة بتفرق. في أي بلد تانية، اطلب رقم الطوارئ المحلي.\n\nSummary: FAST (Face, Arms, Speech, Time) covers the most common signs of stroke; call 123 for an ambulance in Egypt or 911 in Canada and the US (elsewhere, your local emergency number), and do not drive yourself.\nالمقدّم وصوته في الفيديو ده معمولين بالذكاء الاصطناعي (AI) — نسخة رقمية من د. أحمد عوض.\nThe presenter and voice in this video are AI-generated (a digital likeness of Dr. Ahmed Awad).\n\nالمصادر:\n- Heart & Stroke Foundation of Canada, FAST poster: https://heartandstroke.ca/-/media/fast-poster-11x17-en-final.ashx\n- Heart & Stroke, other signs: https://www.heartandstroke.ca/stroke/signs-of-stroke/fast-signs-of-stroke-are-there-other-signs\n- Heart & Stroke, signs of stroke: https://www.heartandstroke.ca/stroke/signs-of-stroke\n- CDC, signs and symptoms of stroke: https://www.cdc.gov/stroke/signs-symptoms/index.html\n- Canadian Stroke Best Practice Recommendations, stroke awareness, recognition and response: https://www.strokebestpractices.ca/recommendations/acute-stroke-management/stroke-awareness-recognition-and-response\n- Canadian Stroke Best Practice Recommendations, EMS management of acute stroke: https://www.strokebestpractices.ca/recommendations/acute-stroke-management/emergency-medical-services-management-of-acute-stroke-patients\n- Travel.gc.ca, Egypt: https://travel.gc.ca/assistance/embassies-consulates/egypt\n\nالمعلومات دي عامة للتوعية، ومش بديل عن الكشف أو الاستشارة الطبية.\nد. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP).\n\n#السكتة_الدماغية #FAST #صحتك #Shorts",
+    "instagram": "السكتة الدماغية: أكتر علاماتها شيوعًا في كلمة واحدة.. FAST. تعرفها إزاي وتعمل إيه؟\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nF: الوش بينزل\nA: دراع مش بيترفع\nS: الكلام مش واضح أو متلخبط\nT: اطلب الإسعاف حالًا\n\nFAST مش كل العلامات.. فيه كمان نظر مزغلل أو مزدوج فجأة، وصداع شديد مفاجئ (غالبًا مع علامات تانية)، وخدر فجأة (غالبًا في جنب واحد)، ومشاكل في التوازن فجأة.. ولو أي علامة منهم جت فجأة، اطلب الإسعاف برضه.\n\nفي مصر الإسعاف 123، وفي كندا وأمريكا 911. في أي بلد تانية، اطلب رقم الطوارئ المحلي. كل دقيقة بتفرق. ما تسوقش بنفسك. وحتى لو العلامات راحت بعد دقايق، اطلب الإسعاف برضه.\n\nوخد بالك من الساعة اللي العلامات بدأت فيها، وقولها للإسعاف.\n\nخد سكرين شوت للكارت اللي في آخر الفيديو وابعته لحد في عيلتك.\n\nالمصادر: Heart & Stroke Foundation of Canada، Canadian Stroke Best Practice Recommendations، CDC، Travel.gc.ca.\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n\n#السكتة_الدماغية #FAST #تثقيف_صحي #صحتك #صحة_الأسرة",
+    "tiktok": "علامات السكتة الدماغية FAST: الوش، الدراع، الكلام، والوقت.. اطلب الإسعاف حالًا.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n123 في مصر، 911 في كندا وأمريكا، وفي أي بلد تانية رقم الطوارئ المحلي. ما تسوقش بنفسك.\nFAST مش كل العلامات: فيه كمان نظر مزغلل أو مزدوج فجأة، وصداع شديد مفاجئ (غالبًا مع علامات تانية)، وخدر فجأة (غالبًا في جنب واحد)، ومشاكل في التوازن فجأة.. ولو أي علامة منهم جت فجأة، اطلب الإسعاف برضه.\nخد سكرين شوت للكارت ده وابعته لحد في عيلتك.\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n#السكتة_الدماغية #FAST #تثقيف_صحي #صحتك",
+    "facebook": "لو حد وشه بينزل، أو دراعه مش بيترفع، أو كلامه مش واضح.. دي علامات FAST للسكتة الدماغية، ولازم تطلب الإسعاف حالًا.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nفي مصر الإسعاف 123، وفي كندا وأمريكا 911، وفي أي بلد تانية اطلب رقم الطوارئ المحلي. وما تسوقش بنفسك. وحتى لو العلامات راحت بعد دقايق، اطلب الإسعاف برضه.\n\nFAST مش كل العلامات، فيه كمان صداع شديد مفاجئ (غالبًا مع علامات تانية) ونظر مزغلل أو مزدوج فجأة.. ولو أي علامة منهم جت فجأة، اطلب الإسعاف برضه. وخد بالك من الساعة اللي العلامات بدأت فيها، وقولها للإسعاف.\n\nخد سكرين شوت للكارت اللي في آخر الفيديو وابعته لحد في عيلتك.\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك."
+  },
+  "claims": [
+    {
+      "claim": "Heart & Stroke (Canada) teaches the FAST signs: Face (is it drooping?), Arms (can you raise both?), Speech (is it slurred or jumbled?), Time (to call 9-1-1).",
+      "source": "Know the signs of STROKE (FAST poster, 11x17), Heart and Stroke Foundation of Canada, 2023 (poster text read in Review 1; wording unchanged in Review 2); letters also confirmed in Canadian Stroke Best Practice Recommendations (CSBPR), Section 1, which describes FAST as 'a mnemonic standing for (F)ace drooping, (A)rm weakness, (S)peech difficulties and (T)ime to call 911' (page opened in Review 2)",
+      "url": "https://heartandstroke.ca/-/media/fast-poster-11x17-en-final.ashx",
+      "status": "VERIFIED (carried over from Review 1, claim wording unchanged; CSBPR wording opened in Review 2)"
+    },
+    {
+      "claim": "The acronym FAST (Face, Arms, Speech, Time) is recommended for public awareness in the Canadian stroke guideline, which calls it a global best practice (so the acronym is also sourced to the guideline, not only to the Heart & Stroke poster).",
+      "source": "CSBPR Section 1, Stroke awareness, recognition and response: 'including the use of an acronym such as FAST (Face, Arms, Speech, Time)' and 'FAST, which is a global best practice' (page opened in Review 2)",
+      "url": "https://www.strokebestpractices.ca/recommendations/acute-stroke-management/stroke-awareness-recognition-and-response",
+      "status": "VERIFIED (page opened in Review 2)"
+    },
+    {
+      "claim": "Any one of the FAST signs is reason to call 9-1-1 immediately; stroke is a medical emergency.",
+      "source": "FAST signs of stroke: are there other signs?, Heart and Stroke Foundation of Canada: 'If you experience any of the FAST signs, call 9-1-1 immediately.' Signs of stroke page: 'Stroke is a medical emergency.' (both pages opened in Review 2)",
+      "url": "https://www.heartandstroke.ca/stroke/signs-of-stroke/fast-signs-of-stroke-are-there-other-signs",
+      "status": "VERIFIED (pages opened in Review 2)"
+    },
+    {
+      "claim": "In Canada the emergency number to call for a suspected stroke is 911.",
+      "source": "Signs of stroke, Heart and Stroke Foundation of Canada: 'If you experience any of these signs, call 9-1-1.' (page opened in Review 2)",
+      "url": "https://www.heartandstroke.ca/stroke/signs-of-stroke",
+      "status": "VERIFIED (page opened in Review 2)"
+    },
+    {
+      "claim": "In the US the number to call for stroke symptoms is 911.",
+      "source": "Signs and Symptoms of Stroke, US Centers for Disease Control and Prevention (CDC), opened via WebFetch in the Review 2 repair pass: 'Call 9-1-1 right away if you or someone else has any of these symptoms.'",
+      "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html",
+      "status": "VERIFIED (CDC page opened in the Review 2 repair pass; claim wording unchanged)"
+    },
+    {
+      "claim": "In Egypt the ambulance number is 123.",
+      "source": "Egypt: Embassies and consulates, emergency services, Government of Canada (Travel.gc.ca, modified 2026-03-19); confirmed by UK FCDO, Egypt travel advice: Getting help (https://www.gov.uk/foreign-travel-advice/egypt/getting-help)",
+      "url": "https://travel.gc.ca/assistance/embassies-consulates/egypt",
+      "status": "VERIFIED (carried over, claim wording unchanged; not reopened in Review 2)"
+    },
+    {
+      "claim": "In any other country, call the local emergency number (the Canadian guideline says 'by calling 9-1-1 or the local emergency number').",
+      "source": "CSBPR, Acute Stroke Management, Section 3, EMS management of acute stroke patients, 3.1 Access to EMS: 'A person experiencing the signs or symptoms of stroke, or any witness, should immediately contact EMS by calling 9-1-1 or the local emergency number' (page opened in Review 2); same wording in Section 1",
+      "url": "https://www.strokebestpractices.ca/recommendations/acute-stroke-management/emergency-medical-services-management-of-acute-stroke-patients",
+      "status": "VERIFIED (page opened in Review 2)"
+    },
+    {
+      "claim": "Do not drive yourself to the hospital with stroke signs; call for an ambulance.",
+      "source": "Signs of stroke, Heart and Stroke Foundation of Canada: 'Do not drive to the hospital.' (page opened in Review 2); also CDC, Signs and Symptoms of Stroke: 'Do not drive to the hospital or let someone else drive you.' (CDC page opened in the Review 2 repair pass)",
+      "url": "https://www.heartandstroke.ca/stroke/signs-of-stroke",
+      "status": "VERIFIED (Heart & Stroke page opened in Review 2; CDC page opened in the repair pass)"
+    },
+    {
+      "claim": "In Canada, the ambulance takes you to a hospital that provides urgent stroke care (care, not a guarantee of a particular treatment: the guideline sends patients who may be eligible for clot treatment to the most appropriate acute care hospital, and others to the closest hospital capable of acute stroke diagnosis and management).",
+      "source": "Heart & Stroke, Signs of stroke: 'An ambulance will take you to the closest hospital that provides urgent stroke care.' CSBPR Section 3, EMS management of acute stroke patients, 3.3: potentially eligible patients to 'the most appropriate acute care hospital capable of providing services for the diagnosis and treatment of acute stroke'; ineligible patients to 'the closest hospital capable of providing acute stroke diagnosis and management services' (both pages opened in Review 2). Spoken wording is رعاية (care), not علاج (treatment)",
+      "url": "https://www.strokebestpractices.ca/recommendations/acute-stroke-management/emergency-medical-services-management-of-acute-stroke-patients",
+      "status": "VERIFIED (both pages opened in Review 2)"
+    },
+    {
+      "claim": "Call the emergency number straight away even if the signs go away after a few minutes (they can be a TIA, whose signs may last only minutes), and do not wait to see if they pass.",
+      "source": "CSBPR Section 1: call 9-1-1 or the local emergency number 'even if the signs or symptoms resolve'; people who experience a transient ischemic attack (TIA) are also considered a medical emergency (page opened in Review 2). Heart & Stroke, other signs: in a TIA 'the signs may last for only a few minutes and usually last for less than one hour' (page opened in Review 2). Heran M et al., Can J Neurol Sci 2024;51(1):1-31, PMID 36529857 (Review 1)",
+      "url": "https://www.strokebestpractices.ca/recommendations/acute-stroke-management/stroke-awareness-recognition-and-response",
+      "status": "VERIFIED (pages opened in Review 2)"
+    },
+    {
+      "claim": "The FAST signs are the most common signs of stroke, but not everyone has all the signs; other signs include blurred or double vision, sudden severe headache (usually with some of the other signs), numbness (usually on one side of the body) and problems with balance.",
+      "source": "FAST signs of stroke: are there other signs?, Heart and Stroke Foundation of Canada (page opened and quoted in Review 1 and again in Review 2: 'Vision changes - blurred or double vision', 'Sudden severe headache - usually accompanied by some of the other signs', 'Numbness - usually on one side of the body', 'Problems with balance'; reopened in the repair pass: the page says the FAST signs 'are the most common signs of stroke' and that these additional signs 'are less common', and its FAQ says 'Sudden vision changes could also have other causes. If you have a sudden change in your vision, you should see a doctor and have it checked out.')",
+      "url": "https://www.heartandstroke.ca/stroke/signs-of-stroke/fast-signs-of-stroke-are-there-other-signs",
+      "status": "VERIFIED (page opened in Review 2 and again in the repair pass)"
+    },
+    {
+      "claim": "Call the ambulance if any of the other signs of stroke comes on suddenly (sudden severe headache, sudden blurred or double vision, sudden numbness, sudden problems with balance), not only for the FAST signs. The Short and its captions say فجأة (suddenly) for each of these signs; the spoken line names only the sudden severe headache, with the hedge that it usually comes with other signs.",
+      "source": "CDC, Signs and Symptoms of Stroke (opened via WebFetch in the Review 2 repair pass): the listed symptoms are 'Sudden trouble walking, dizziness, loss of balance, or lack of coordination.', 'Sudden trouble seeing.', 'Sudden numbness or weakness in the face, arm, or leg, especially on one side of the body.', 'Sudden severe headache with no known cause.', followed by 'Call 9-1-1 right away if you or someone else has any of these symptoms.' CSBPR Section 1, recommendation 1.3 (opened in the repair pass): people should 'respond immediately when witnessing someone experiencing signs or symptoms of stroke' by 'calling 9-1-1 or their local emergency number'. Heart & Stroke, other signs (opened in the repair pass) lists these as 'additional signs of stroke' that are 'less common', ties 9-1-1 to the FAST signs ('If you experience any of the FAST signs, call 9-1-1 immediately') and says 'In all cases call 9-1-1 right away to ensure you are taken to the right hospital that provides acute stroke care' (in its TIA and hemorrhagic stroke paragraph); its FAQ says 'Sudden vision changes could also have other causes', which is why the Short says فجأة (suddenly) on the vision, numbness and balance cards and captions. The Heart & Stroke page alone does not say to call for each additional sign; the call rests on CDC and the guideline.",
+      "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html",
+      "status": "VERIFIED (CDC, CSBPR and Heart & Stroke pages opened in the Review 2 repair pass; wording now includes 'sudden' as the sources do)"
+    },
+    {
+      "claim": "Every minute counts in a stroke: earlier assessment and treatment may allow time for disability-limiting or life-saving interventions. (The Short says only that every minute counts; it states no number.)",
+      "source": "Heart & Stroke, Signs of stroke: 'After 911, every minute counts.' CSBPR Section 1, Rationale: 'When it comes to stroke, time is brain!' and 'It is critical that anyone with signs of stroke arrive at the emergency department as soon as possible, as earlier assessment and treatment may allow time for disability-limiting or life-saving interventions' (both pages opened in Review 2)",
+      "url": "https://www.strokebestpractices.ca/recommendations/acute-stroke-management/stroke-awareness-recognition-and-response",
+      "status": "VERIFIED (pages opened in Review 2)"
+    },
+    {
+      "claim": "Caption tip: note the time the signs started and tell the ambulance crew; EMS asks for it. (In captions only, not spoken.)",
+      "source": "CSBPR Section 3, EMS management: EMS personnel should obtain information from the patient, family members or other witnesses including 'time of onset or time of symptom recognition and time last known well'; dispatch should 'determine stroke symptom onset time' (page opened in Review 2). CDC 'Note the time when any symptoms first appear.' (CDC page opened in the Review 2 repair pass)",
+      "url": "https://www.strokebestpractices.ca/recommendations/acute-stroke-management/emergency-medical-services-management-of-acute-stroke-patients",
+      "status": "VERIFIED (CSBPR page opened in Review 2; CDC page opened in the repair pass)"
+    }
+  ],
+  "openChecks": [
+    "Non-blocking: Egypt ambulance 123 is confirmed by two official government travel pages (Travel.gc.ca modified 2026-03-19, UK FCDO); no Egyptian government page could be opened. The script gives only the number and makes no claim about Egyptian ambulance routing.",
+    "Non-blocking, at publish time: re-open the Heart & Stroke FAST pages, the CSBPR pages and the CDC stroke symptoms page on the posting date to confirm the wording is unchanged (they were re-opened on 2026-12-17 in Review 2 and in the repair pass, including CDC, and matched), and keep every source tag on screen for at least 2 seconds.",
+    "Non-blocking (low risk, a conscious decision): Heart & Stroke's share page licenses its 'FAST Mnemonic' for non-commercial and not-for-profit use and says content must not be altered. Review 2 sourced the acronym to the Canadian stroke guideline (CSBPR, which recommends 'an acronym such as FAST'), uses plain typography with no Heart & Stroke logo or poster artwork, and words the on-screen tag as a source only, never as a partnership. Confirm with Heart & Stroke permissions if the channel is monetised."
+  ],
+  "changesFromDraft": [
+    "Claim 6 (required): the neuron line now says a typical large-vessel clot-type stroke (الجلطة الدماغية المعتادة في شريان كبير; English caption typical large-vessel clot-type stroke) instead of large stroke, and the on-screen text now keeps the qualifier: تقدير علمي، جلطة في شريان كبير: حوالي 1.9 مليون خلية عصبية / دقيقة. The Saver, Stroke 2006 source line stays.",
+    "Claim 8 (required): removed أقرب and nearest. The line now reads: في كندا الإسعاف بياخدك لمستشفى بتقدم علاج السكتة العاجل (the ambulance takes you to a hospital that provides urgent stroke care), because the national guideline sends eligible patients to the most appropriate capable hospital, not always the closest. Still limited to Canada.",
+    "Safety line added (required): new beat 3, spoken FAST مش كل العلامات.. فيه كمان صداع شديد مفاجئ, with the other signs on screen (blurred or double vision, sudden severe headache, numbness usually on one side, balance problems), all from the Heart & Stroke FAST FAQ page I opened. New claim row 10 added.",
+    "Hook softened: the draft promised كلمة واحدة تفتكرها (one word to remember); it now says أكتر علاماتها شيوعًا في كلمة (its most common signs, in one word), matching the source wording that FAST signs are the most common signs. The first-frame letters, spoken hook (10 words) and on-screen text (5 words) say the same thing.",
+    "Optional fix applied: speech sign now reads الكلام مش واضح أو متلخبط (unclear or jumbled), matching the Heart & Stroke wording slurred or jumbled.",
+    "Re-timed: 95 spoken words over 42 seconds (about 2.3 words per second); the draft was 84 words over 38 seconds. To stay within the word budget after adding the safety line, the call to action was shortened to ابعته لحد في عيلتك. (dropped: عشان كله يعرف العلامات); it is still the only call to action.",
+    "Spelling made consistent: recognize (Canadian English) in the English title and captions; الجلطة is used only in the neuron line, where the model is for clot-type stroke, and السكتة elsewhere.",
+    "Visual notes added: F A S T letters and the recap card are plain typography with generic icons only; no Heart & Stroke logo, poster artwork or FAST graphic, and the source tag names Heart & Stroke only as a source, not as a partner.",
+    "Claims table rebuilt to match the final script (10 rows); every URL was opened by the draft author, the fact-checker or me in this task. Post captions now repeat the sources, as the fact-check advised.",
+    "Review 2: [medical FIX, combined with language] beat 3 now ends with the call to action for the other signs. Spoken: فاست مش كل العلامات.. وكمان صداع شديد مفاجئ، غالبًا مع علامات تانية.. واطلب الإسعاف برضه (medical line 'اطلب الإسعاف برضه' plus the headache hedge the language review asked for and the Arabic-script word فاست). On-screen cards end with لأي علامة منهم: اطلب الإسعاف; Instagram, TikTok and Facebook say ولأي علامة منهم اطلب الإسعاف برضه. New claim row for it.",
+    "Review 2: [medical FIX] the hospital line now says رعاية السكتة العاجلة (urgent stroke care) instead of علاج السكتة العاجل (treatment), matching Heart & Stroke and the guideline; the claim row now quotes Heart & Stroke ('closest hospital that provides urgent stroke care') and the guideline ('most appropriate' for eligible patients, 'closest hospital capable of providing acute stroke diagnosis' for others) accurately.",
+    "Review 2: [editorial trim] the 1.9 million neurons beat (19-29 s) is replaced by one line, كل دقيقة بتفرق, joined to the do-not-drive beat. The over-precise abstract-only number is gone from speech, screen and all captions; claim 6 (Saver 2006) and its open check are removed. Every safety message and hedge stays. Net timeline: 42 s to 39 s (the language review's 44 s retime is superseded because beat 5 no longer exists; beats recomputed 0-4, 4-11, 11-18, 18-23, 23-30, 30-35, 35-39).",
+    "Review 2: [language] FAST is spoken as the Arabic-script word فاست in the hook and beat 3 (FAST stays on screen and in captions); the emergency numbers are spelled as Egyptian words (واحد اتنين تلاتة, تسعة واحد واحد), and the spoken order is now Egypt first, matching the batch order 123 (مصر) / 911 (كندا وأمريكا).",
+    "Review 2: [language] captions re-cued to 17 characters per second or less (beats 1, 2, 3, 4, 5, 6, 7); beat 2 on-screen tiles now put the big letter above the Arabic label and say T اطلب الإسعاف (same verb as the speech); beat 3 on-screen split into short cards without diacritics, with the headache hedge.",
+    "Review 2: [medical NIT] on-screen card and captions add the local-emergency-number line (بلد تانية: رقم الطوارئ المحلي / في أي بلد تانية، اطلب رقم الطوارئ المحلي), sourced to the guideline wording 'the local emergency number'. Not spoken.",
+    "Review 2: [medical NIT, source] the FAST acronym is now also sourced to the Canadian stroke guideline (new claim row) and an open check records the Heart & Stroke FAST-mnemonic licence; no Heart & Stroke artwork or logo is used and the source tag says source only.",
+    "Review 2: [medical NIT] Instagram and Facebook add the tip to note the time the signs started and tell the ambulance (sourced to the guideline's EMS wording about onset time; new claim row, captions only).",
+    "Review 2: [call to action] the last spoken line is now one concrete share action with a clear recipient and object, خد سكرين شوت للكارت ده وابعته لحد في عيلتك (the recap card is on screen and easy to screenshot), instead of the bare ابعته لحد في عيلتك. The batch rule allows a family share where the recipient is clear and the editorial keeps it for S02. Beat is 4 s at 2.25 words per second (was 3 s at 1.33), so the credential lower third covers the whole last beat. Captions use the same single ask.",
+    "Review 2: [disclosure] added the standard Arabic and English AI-presenter lines to ytDescription (after the English summary), the short Arabic line directly after the hook sentence in Instagram, TikTok and Facebook, and the on-screen tag (Arabic and English) in beat 1 for the whole video.",
+    "Review 2: [footer, emergency line, credential] standard footer معلومات عامة للتثقيف، مش بديل لدكتورك from beat 2 to the end (replaces تثقيف عام، مش تشخيص فردي); emergency line 123 (مصر) / 911 (كندا وأمريكا) on beat 4 and the recap card; credential lower third only in the last beat and in the YouTube description (none in Instagram, TikTok or Facebook captions).",
+    "Review 2: [visuals] all visual notes rewritten in English for an AI avatar that only speaks to camera, waist-up, calm, still hands; every object is a typed or flat-icon animated graphic; hook frame is Dr. Ahmed alone with only the typed F A S T letters (the hook score requires the letters from frame 1); the smiling and serious close-ups are dropped; the end card is the recap card with the doctor small.",
+    "Review 2: [captions] ytTitle now إزاي تعرف السكتة الدماغية؟ علامات FAST وتعمل إيه؟; Instagram and Facebook no longer say الوش بينزل لجنب (matches speech and claim); the headache hedge and ولازم (instead of واللازم) fixed; #Shorts added to the YouTube description only; Saver removed from the source lists; the Canadian stroke guideline EMS page added as a source.",
+    "Review 2: [claims] claim rows rebuilt to match what is now said or shown (14 rows); rows whose pages were opened in this pass are VERIFIED, CDC and Egypt rows are carried over and marked as not reopened.",
+    "Review 2: [verifier SCOPE/HEDGE] the call for the other signs now keeps the word 'sudden' as the sources do. On-screen beat 3 cards read: نظر مزغلل أو مزدوج فجأة // خدر فجأة (غالبا في جنب) · مشاكل توازن فجأة // لأي علامة منهم فجأة: اطلب الإسعاف (the headache card was already مفاجئ). Instagram and TikTok now say فجأة on vision, numbness and balance and close with ولو أي علامة منهم جت فجأة، اطلب الإسعاف برضه; Facebook says نظر مزغلل أو مزدوج فجأة and the same closing line. The spoken line is unchanged (it names only the sudden severe headache, with the hedge, plus the call). Reason: CDC lists each symptom as 'Sudden ...' and Heart & Stroke says 'Sudden vision changes could also have other causes', so an unqualified call would be stronger than both sources for someone with long-standing blurry vision or numbness.",
+    "Review 2: [verifier overstated status] claim row 12 reworded to include 'sudden' and re-sourced to CDC ('Call 9-1-1 right away if you or someone else has any of these symptoms'), which I opened this time, plus CSBPR recommendation 1.3 (opened); the Heart & Stroke page is quoted accurately as not saying by itself to call for each other sign. Status VERIFIED now rests on pages opened in this pass. The source tag on beat 3 now names Heart & Stroke Foundation of Canada, CDC.",
+    "Review 2: [openChecks] the 'CDC returned 403' open check is removed because the CDC page was opened in this pass; claim rows 5 (US 911), 8 (do not drive) and 14 (note the time) now cite CDC quotes I opened. The publish-time re-open check now also lists CDC.",
+    "Review 2: [verifier nits] beat 3 visual says the cards accumulate and each stays on screen to the end of the beat (the last three are not spoken); the last-beat visual places the credential lower third above the bottom 22% UI zone, stacked so it does not overlap the footer or the recap card."
+  ],
+  "filmingNote": "AI-avatar production note. Dr. Ahmed's avatar speaks every beat to camera, waist-up, calm, still hands, neutral-calm face, no props, no gestures, no nods, and no acted patient. The avatar is never asked to hold, point at or show anything or to smile or look serious on cue; the serious or warm tone comes from the voice only. Everything else is an animated graphic placed beside or over him: the typed F A S T letters from the first frame, the four sign tiles with the big letter above each Arabic label, the typed cards for the other signs, the number card, the clock, car-key, ambulance and hospital flat icons, and the recap card. All text is typed overlay, never image-generated; flat icons only, no brand names, no Heart & Stroke logo or poster artwork, no flags, no logos, no URL, no QR code. Steady for the whole video: the small tag مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice (outside the right 15% and bottom 22% UI zones). From beat 2 to the end: the standard footer معلومات عامة للتثقيف، مش بديل لدكتورك. The emergency line 123 (مصر) / 911 (كندا وأمريكا) appears in beat 4 and again on the recap card. The credential lower third (د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)) appears only in the last beat, for the last 4 seconds. Before export: listen to the rendered voice and confirm فاست is a word (not spelled letters) and that the numbers are read digit by digit (واحد اتنين تلاتة, تسعة واحد واحد); check every exported frame for generated labels or fake text; keep each source tag on screen at least 2 seconds. At upload, switch on each platform's AI or synthetic-content label (check the current name of the setting in each app; the platform policy pages were not opened in this pass)."
+}

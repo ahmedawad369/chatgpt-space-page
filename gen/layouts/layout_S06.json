@@ -1,0 +1,106 @@
+{
+ "pack": "S06",
+ "gen": {
+  "tagAr": "مقدّم وصوت بالذكاء الاصطناعي",
+  "tagEn": "AI-generated presenter & voice",
+  "footer": "معلومات عامة للتثقيف، مش بديل لدكتورك",
+  "credential": "د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)",
+  "desc": "S06 - should I take a daily aspirin to protect my heart? | Dr. Ahmed Awad - Family Physician | AI-generated presenter and voice"
+ },
+ "beats": [
+  {
+   "beat": 1,
+   "rows": [
+    {
+     "kind": "hero",
+     "text": "أسبرين يومي..\nبدون مرض قلب أو شرايين؟",
+     "static": true
+    }
+   ]
+  },
+  {
+   "beat": 2,
+   "rows": [
+    {
+     "kind": "hero",
+     "text": "الإرشادات الكندية: مش بشكل روتيني",
+     "line": 3,
+     "f": 0.1
+    },
+    {
+     "kind": "pill",
+     "text": "الفايدة بتتعادل تقريبًا\nمع خطر النزيف",
+     "line": 4,
+     "f": 0.1
+    }
+   ],
+   "band": {
+    "kind": "src",
+    "text": "CCS/CAIC 2023"
+   }
+  },
+  {
+   "beat": 3,
+   "rows": [
+    {
+     "kind": "hero",
+     "text": "نزيف كبير خلال حوالي 5 سنين",
+     "line": 5,
+     "f": 0.6
+    },
+    {
+     "kind": "pill",
+     "text": "أسبرين 3.8%",
+     "line": 7,
+     "f": 0.15,
+     "gold": true
+    },
+    {
+     "kind": "pill",
+     "text": "حبة وهمية (بلاسيبو) 2.8%",
+     "line": 8,
+     "f": 0.4
+    }
+   ],
+   "band": {
+    "kind": "src",
+    "text": "ASPREE · NEJM 2018 · 19,114 older adults"
+   }
+  },
+  {
+   "beat": 4,
+   "rows": [
+    {
+     "kind": "pill",
+     "text": "أزمة قلبية أو جلطة في المخ سابقة؟",
+     "line": 10,
+     "f": 0.35
+    },
+    {
+     "kind": "hero",
+     "text": "الوضع مختلف",
+     "line": 11,
+     "f": 0.05
+    }
+   ]
+  },
+  {
+   "beat": 5,
+   "rows": [
+    {
+     "kind": "hero",
+     "text": "ما تبدأش ولا توقف من نفسك",
+     "line": 12,
+     "f": 0.1
+    },
+    {
+     "kind": "ask",
+     "label": "اسأل دكتورك:",
+     "text": "خطر القلب وخطر النزيف عندي قد إيه؟",
+     "line": 13,
+     "f": 0.1
+    }
+   ]
+  }
+ ]
+}

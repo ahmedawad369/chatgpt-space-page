@@ -1,0 +1,169 @@
+{
+  "id": "S04",
+  "series": "qa",
+  "status": "READY",
+  "titleAr": "سكر وصيام رمضان: التقييم اللي بييجي قبل رمضان",
+  "titleEn": "Diabetes and Ramadan fasting: the doctor assessment that comes before Ramadan",
+  "targetSeconds": 46,
+  "hook": {
+    "screen": "First frame is graphic-first, no avatar yet: a full-frame typed question card on a plain background reads 'عندك سكر وناوي تصوم؟' next to a flat calendar-page icon with a bracket drawn from a typed '3 شهور' label to a typed 'شهر' label before a typed 'رمضان' label, with a plain-text source tag 'الإرشادات الكندية' (no logo, no brand colours). At about 1.5 s the card slides to one side and Dr. Ahmed's AI avatar speaks to camera, waist-up, calm, hands still, plain neutral background. No patient, no brand, no lab report, no glucose numbers. The small AI tag stays on screen for the whole video.",
+    "spoken": "عندك سكر وناوي تصوم؟ الإرشادات الكندية: تقييم قبل رمضان بشهر لتلات شهور.",
+    "onScreen": "تقييم قبل رمضان بشهر لتلات شهور"
+  },
+  "beats": [
+    {
+      "start": 0,
+      "end": 6,
+      "spokenAr": "عندك سكر وناوي تصوم؟ الإرشادات الكندية: تقييم قبل رمضان بشهر لتلات شهور.",
+      "captionEn": "Have diabetes and plan to fast? // Canadian guidelines: assessment 1 to 3 months before Ramadan.",
+      "onScreen": "عندك سكر وناوي تصوم؟ | الإرشادات الكندية: تقييم قبل رمضان بشهر لتلات شهور",
+      "visual": "Graphic-first opening, then the avatar. Full-frame typed question card 'عندك سكر وناوي تصوم؟' with a flat calendar-page icon: a bracket from a typed '3 شهور' label to a typed 'شهر' label before a typed 'رمضان' label, and a plain-text source tag 'الإرشادات الكندية' (no logo, no brand colours, nothing implying endorsement). The card slides aside at about 1.5 s and Dr. Ahmed's AI avatar speaks to camera, waist-up, calm, hands still, with the card and calendar beside him; typed hook text 'تقييم قبل رمضان بشهر لتلات شهور'. Small steady tag for the whole video, placed outside the right 15% and bottom 22% platform UI zones, Arabic and English on one line: مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice. No patients, no brand, no logo, no lab report."
+    },
+    {
+      "start": 6,
+      "end": 17,
+      "spokenAr": "تصوم ولا لأ؟ ده مينفعش نجاوب عليه في فيديو.. التقييم شخصي، ودكتورك ممكن ينصحك بالصيام أو لأ. والإرشادات دي للبالغين بسكر نوع واحد أو اتنين.",
+      "captionEn": "Fast or not? A video can't answer that. // The assessment is personal, and your doctor may advise you to fast or not. // These guidelines are for adults with type 1 or 2 diabetes.",
+      "onScreen": "التقييم شخصي عند دكتورك | ممكن دكتورك ينصحك تصوم أو لأ | للبالغين بسكر نوع 1 أو 2 | المصدر: Diabetes Canada",
+      "visual": "Cut to Dr. Ahmed's AI avatar to camera, waist-up, calm, hands still. Short typed text lines appear one by one beside him: 'التقييم شخصي عند دكتورك', then 'ممكن دكتورك ينصحك تصوم أو لأ', then 'للبالغين بسكر نوع 1 أو 2'. Plain-text source line above the bottom UI zone, no logo and no brand colours: 'المصدر: Diabetes Canada'. Nothing implies Diabetes Canada reviewed or endorses this video. Standard footer, steady, above the bottom 22% platform UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك. AI tag stays on screen."
+    },
+    {
+      "start": 17,
+      "end": 23,
+      "spokenAr": "ليه؟ الهدف تقليل خطر هبوط السكر.. وفي الكشف بيتناقش معاك الأدوية والأكل وقياس السكر.",
+      "captionEn": "Why? To lower the risk of low blood sugar. // At the visit you discuss medicines, meals and glucose checks.",
+      "onScreen": "الهدف: تقليل خطر هبوط السكر | الأدوية · الأكل · قياس السكر",
+      "visual": "Dr. Ahmed's AI avatar to camera, calm, hands still. Typed label 'الهدف: تقليل خطر هبوط السكر'. Three simple flat icons appear one by one beside him as the words are spoken: a pill-box icon (no brand, no drug name, no text), a meal-plate icon, a generic glucose-meter icon (no brand, no numbers on its screen). Standard footer, steady, above the bottom 22% platform UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك. AI tag stays on screen."
+    },
+    {
+      "start": 23,
+      "end": 37,
+      "spokenAr": "ولو في رمضان حصل هبوط سكر.. أو ظهرت أعراض ارتفاع السكر.. الإرشادات بتنصح إنك تفطر وتطلب مساعدة طبية فورًا. ولو الأعراض شديدة: في مصر إسعاف واحد اتنين تلاتة، وفي كندا وأمريكا تسعة واحد واحد.",
+      "captionEn": "If during Ramadan you have an episode of low blood sugar, // or symptoms of high blood sugar.. // the guidelines advise breaking the fast and getting medical help right away. // If symptoms are severe: Egypt ambulance 123, Canada and US 911.",
+      "onScreen": "[هبوط سكر] أو [أعراض ارتفاع السكر] ← تفطر + مساعدة طبية فورا // الإسعاف: 123 (مصر) / 911 (كندا وأمريكا)",
+      "visual": "Dr. Ahmed's AI avatar to camera between graphics. Graphic 1: two typed boxes 'هبوط سكر' and 'أعراض ارتفاع السكر' joined by an arrow to a typed box 'تفطر + مساعدة طبية فورا'. Graphic 2, shown while the numbers are spoken: a clean emergency card, typed text only: 'الإسعاف: 123 (مصر) / 911 (كندا وأمريكا)'. No glucose numbers shown, no red X. Standard footer, steady, above the bottom 22% platform UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك. AI tag stays on screen."
+    },
+    {
+      "start": 37,
+      "end": 46,
+      "spokenAr": "وماتغيّرش دواك لوحدك. اسأل دكتورك دلوقتي، حتى لو رمضان قرّب: إمتى أعمل التقييم، وعلاجي محتاج يتعدّل ولا لأ؟",
+      "captionEn": "Don't change your medicine on your own. // Ask your doctor now, even if Ramadan is close: // when should I be assessed, and does my treatment need adjusting?",
+      "onScreen": "ماتغيّرش دواك لوحدك | اسأل دكتورك: إمتى أعمل التقييم؟ وعلاجي محتاج يتعدّل ولا لأ؟",
+      "visual": "Dr. Ahmed's AI avatar to camera, waist-up, calm and warm, hands still; a typed question card beside him with the two questions 'إمتى أعمل التقييم؟' and 'وعلاجي محتاج يتعدّل ولا لأ؟' (typed overlay, no clinic name, no booking box, no phone number, no logo). For the last 4 seconds only, a lower third with the credentials exactly: د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP). Static footer and emergency line, both above the bottom 22% UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك. الإسعاف: 123 (مصر) / 911 (كندا وأمريكا). AI tag stays on screen. No second call to action."
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Diabetes Canada recommends that adults with type 1 or type 2 diabetes who intend to fast have an individualized assessment 1 to 3 months before fasting starts. Spoken in the hook as 'الإرشادات الكندية' (the Canadian guidance), not as the only window; the on-screen source tag repeats the attribution.",
+      "source": "Ramadan and Diabetes (For Health-Care Providers), Diabetes Canada, re-opened in this pass. Quote: \"For adults with type 1 or type 2 diabetes intending to fast, a pre-Ramadan individualized assessment should be performed 1 to 3 months prior to the start of fasting to reduce the risk of hypoglycemia, with maintenance of stable glycemic control\" [Grade C, Level 3]. No revision date on the page (footer '© 2026 Diabetes Canada'). Summarizes the 2019 position statement.",
+      "url": "https://www.diabetes.ca/for-professionals/health-care-provider-tools/ramadan-and-diabetes",
+      "status": "VERIFIED (page re-opened in this pass)"
+    },
+    {
+      "claim": "Canada has its own national guideline on this: Diabetes Canada's position statement for adults with type 1 and type 2 diabetes who fast during Ramadan, with recommendations on risk stratification, education, medicines and glucose monitoring. Supports the label 'الإرشادات الكندية'.",
+      "source": "Diabetes Canada Position Statement for People With Types 1 and 2 Diabetes Who Fast During Ramadan, Diabetes Canada, Can J Diabetes 2019;43(1):3-12, PMID 29804943 (PubMed record read via the PubMed tool in the earlier pass; the web page itself showed a browser check)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29804943/",
+      "status": "VERIFIED (earlier pass; wording unchanged; not re-opened in this pass)"
+    },
+    {
+      "claim": "The aim of the pre-Ramadan assessment is to reduce the risk of low blood sugar (hypoglycemia) while keeping glucose control stable. The script says 'the aim', not that it prevents or eliminates it.",
+      "source": "Ramadan and Diabetes (For Health-Care Providers), Diabetes Canada, re-opened in this pass. Quote: \"...to reduce the risk of hypoglycemia, with maintenance of stable glycemic control\"",
+      "url": "https://www.diabetes.ca/for-professionals/health-care-provider-tools/ramadan-and-diabetes",
+      "status": "VERIFIED (page re-opened in this pass)"
+    },
+    {
+      "claim": "The assessment includes a discussion of glucose-lowering medicine adjustment, meals, physical activity, how often to check blood glucose, and situations where breaking the fast is medically indicated. The script names only medicines, meals and glucose checks, and does not say what to change.",
+      "source": "Ramadan and Diabetes (For Health-Care Providers), Diabetes Canada, re-opened in this pass. Quote: \"Discuss the importance of antihyperglycemic medication adjustment, meals, physical activity, frequency of self-monitoring of blood glucose, and situations where it would be medically indicated to break the fast.\" [Grade D, Consensus]",
+      "url": "https://www.diabetes.ca/for-professionals/health-care-provider-tools/ramadan-and-diabetes",
+      "status": "VERIFIED (page re-opened in this pass)"
+    },
+    {
+      "claim": "The guidelines advise breaking the fast and seeking immediate medical help after an episode of low blood sugar or symptoms of high blood sugar during Ramadan. The Short says 'الإرشادات' (not 'الكندية') and deliberately no longer says 'documented/مسجّل' (medical review FIX): a person who feels the symptoms but has not measured is not told to keep fasting.",
+      "source": "Diabetes Canada (re-opened in this pass): people in any risk category should be advised to break the fast and seek immediate medical attention after \"any documented episode of hypoglycemia or symptomatic hyperglycemia during Ramadan\" [Grade D, Consensus]. The Canadian definition of 'documented' could not be checked (full position-statement text blocked). The wider IDF-DAR 2021 text (next row) lists symptoms as a break-the-fast trigger.",
+      "url": "https://www.diabetes.ca/for-professionals/health-care-provider-tools/ramadan-and-diabetes",
+      "status": "VERIFIED (Diabetes Canada page and IDF-DAR 2021 PDF both opened in the earlier pass; Canadian definition of 'documented' not checked, which is why the qualifier was dropped on purpose as a safety choice)"
+    },
+    {
+      "claim": "IDF-DAR Practical Guidelines 2021 (corroboration for dropping 'documented'): everyone should break the fast if blood glucose is below 70 mg/dL, above 300 mg/dL, or symptoms of hypoglycaemia, hyperglycaemia, dehydration or acute illness occur. No glucose number is spoken or shown in the Short.",
+      "source": "IDF and DAR International Alliance, Diabetes and Ramadan Practical Guidelines 2021, section 4.6 and Figure 5, PDF downloaded and text-extracted in this pass. Quote: \"ALL INDIVIDUALS SHOULD BREAK THEIR FAST IF: Blood glucose <70 mg/dL (3.9 mmol/L) ... Blood glucose >300 mg/dL (16.6mmol/L) ... Symptoms of hypoglycaemia, hyperglycaemia, dehydration or acute illness occur\". The same document says the pre-Ramadan assessment should ideally be 6-8 weeks before Ramadan, which is why the 1 to 3 month window is attributed to the Canadian guidance only.",
+      "url": "https://media.idf.org/media/uploads/2024/07/IDF_DaR_Practical_Guidelines_Ramadan.pdf",
+      "status": "VERIFIED (PDF opened in this pass)"
+    },
+    {
+      "claim": "After the assessment some people are advised not to fast: Diabetes Canada's risk categories include 'MUST NOT FAST' (very high risk) and 'SHOULD NOT FAST' (high risk), and 'CAN FAST WITH MEDICAL ADVICE' for moderate or low risk. The Short only says the doctor may advise fasting or not; it names no risk group, score or number.",
+      "source": "Ramadan and Diabetes (For Health-Care Providers), Diabetes Canada, re-opened in this pass (risk-category labels quoted from the fetched page; the full risk table was read only through the fetch result, not cell by cell): 'Very High Risk: MUST NOT FAST', 'High Risk: SHOULD NOT FAST', 'Moderate/Low Risk: CAN FAST WITH MEDICAL ADVICE'.",
+      "url": "https://www.diabetes.ca/for-professionals/health-care-provider-tools/ramadan-and-diabetes",
+      "status": "VERIFIED (category labels; page re-opened in this pass)"
+    },
+    {
+      "claim": "Do not change your medicine on your own; discuss it with your doctor. This is a general safety precaution proposed by the medical review (NIT), not a guideline statement. Only the underlying fact that medication adjustment is part of the assessment is sourced (claim 4); the line names no drug, dose or change.",
+      "source": "Diabetes Canada, Ramadan and Diabetes lists \"antihyperglycemic medication adjustment\" as an assessment topic and frames changes as provider-guided (claim 4). The page does NOT contain the sentence 'do not change your medicine on your own'; the wording is a precaution from the medical review, not a quoted guideline sentence.",
+      "url": "https://www.diabetes.ca/for-professionals/health-care-provider-tools/ramadan-and-diabetes",
+      "status": "NOT A SOURCE QUOTE: general safety precaution from the medical review (NIT); only the fact that medication adjustment is part of the assessment is verified (claim 4)"
+    },
+    {
+      "claim": "The ambulance number in Egypt is 123.",
+      "source": "Egypt: Local services, Government of Canada (travel.gc.ca), re-opened in this pass: 'ambulance: 123' (police 122, fire department 180). Earlier pass: corroborated by Egypt: Getting help, UK FCDO (https://www.gov.uk/foreign-travel-advice/egypt/getting-help), 'Ambulance: 123'. Foreign-government pages; no Egyptian official page could be opened (403).",
+      "url": "https://www.travel.gc.ca/assistance/embassies-consulates/egypt",
+      "status": "VERIFIED (travel.gc.ca re-opened in this pass)"
+    },
+    {
+      "claim": "In Canada, call 911 for urgent medical help. Spoken as 'في كندا وأمريكا تسعة واحد واحد'. Supported by Government of Canada pages that give 911 without a regional limit; none of the pages opened states in so many words that 911 covers every location in Canada.",
+      "source": "(1) Mental health support: get help, Public Health Agency of Canada (canada.ca), opened in this task. Quote: \"If you're in immediate danger or need urgent medical support, call 9-1-1.\" The page does not say where in Canada 9-1-1 applies. (2) Emergency contacts, Parks Canada (parks.canada.ca), opened in this task. Quote: \"Call 911 for police, fire or ambulance.\" Its table lists 911 for police, fire and ambulance at sites in every province and territory (Alberta, British Columbia, Ontario, Quebec, Nova Scotia, Newfoundland and Labrador, Yukon and others). (3) When to call 911, Government of Alberta, opened by the verifier in the previous pass, not by me in this task. Quote: \"Call 911 if you or someone is in medical distress.\" Alberta-only scope. CRTC pages (403) could not be opened; no CRTC claim is made.",
+      "url": "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html",
+      "status": "VERIFIED for the Canada.ca (PHAC) and Parks Canada pages opened in this task; Alberta page carried over from the previous pass (Alberta scope only). Canada-wide coverage is not stated word for word by any opened page."
+    },
+    {
+      "claim": "In the United States, call 911 or the local emergency number for an emergency that cannot wait. The same 'local emergency number' wording supports the general line in the YouTube and Facebook text: in any other country, call the local emergency number.",
+      "source": "When to use the emergency room - adult, MedlinePlus, US National Library of Medicine (NIH), re-opened in this pass. Quote: \"Call 911 or the local emergency number to have the emergency team come to you right away\"",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000593.htm",
+      "status": "VERIFIED (page re-opened in this pass)"
+    }
+  ],
+  "captions": {
+    "ytTitle": "السكر وصيام رمضان: تقييم دكتورك قبل رمضان",
+    "ytDescription": "السكر وصيام رمضان: الإرشادات الكندية بتنصح بتقييم شخصي عند دكتورك قبل رمضان بشهر لتلات شهور. هنا السبب وإيه اللي بيتناقش.\n\nEnglish summary: Diabetes Canada advises adults with type 1 or type 2 diabetes who plan to fast to have an individualized assessment with their own doctor 1 to 3 months before Ramadan. General education only. After assessment, some people are advised not to fast.\nالمقدّم وصوته في الفيديو ده معمولين بالذكاء الاصطناعي (AI) — نسخة رقمية من د. أحمد عوض.\nThe presenter and voice in this video are AI-generated (a digital likeness of Dr. Ahmed Awad).\n\nلو حصل في رمضان هبوط سكر أو ظهرت أعراض ارتفاع السكر، الإرشادات بتنصح إنك تفطر وتطلب مساعدة طبية فورًا. ولو الأعراض شديدة: الإسعاف 123 (مصر) / 911 (كندا وأمريكا)، وفي أي بلد تاني اتصل برقم الطوارئ المحلي.\nماتغيّرش دواك لوحدك، واسأل دكتورك: إمتى أعمل التقييم، وعلاجي محتاج يتعدّل ولا لأ؟\n\nالمصادر:\n- Diabetes Canada, Ramadan and Diabetes: https://www.diabetes.ca/for-professionals/health-care-provider-tools/ramadan-and-diabetes\n- Diabetes Canada Position Statement, Can J Diabetes 2019: https://pubmed.ncbi.nlm.nih.gov/29804943/\n- IDF-DAR Practical Guidelines 2021: https://media.idf.org/media/uploads/2024/07/IDF_DaR_Practical_Guidelines_Ramadan.pdf\n- Government of Canada, Egypt local services: https://www.travel.gc.ca/assistance/embassies-consulates/egypt\n- Public Health Agency of Canada, Mental health support: get help (9-1-1): https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html\n- Parks Canada, Emergency contacts: https://parks.canada.ca/voyage-travel/securite-safety/urgence-emergency\n- Government of Alberta, When to call 911: https://www.alberta.ca/when-to-call-911\n- MedlinePlus (NIH), When to use the emergency room: https://medlineplus.gov/ency/patientinstructions/000593.htm\n\nالمعلومات دي عامة للتوعية، ومش بديل عن الكشف أو الاستشارة الطبية.\nد. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP).\n\n#السكر #صيام_رمضان #صحة #Shorts",
+    "instagram": "عندك سكر وناوي تصوم؟ الإرشادات الكندية: تقييم قبل رمضان بشهر لتلات شهور.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nالتقييم شخصي، وبيتعمل عند دكتورك، وممكن ينصحك تصوم أو لأ. الإرشادات دي للبالغين بسكر نوع 1 أو 2.\n\nالهدف تقليل خطر هبوط السكر. وفي الكشف بيتناقش معاك الأدوية والأكل وقياس السكر.\n\nولو في رمضان حصل هبوط سكر أو ظهرت أعراض ارتفاع السكر، الإرشادات بتنصح إنك تفطر وتطلب مساعدة طبية فورًا. ولو الأعراض شديدة: الإسعاف 123 (مصر) / 911 (كندا وأمريكا).\n\nماتغيّرش دواك لوحدك. اسأل دكتورك دلوقتي، حتى لو رمضان قرّب: إمتى أعمل التقييم، وعلاجي محتاج يتعدّل ولا لأ؟\n\nالمصدر: Diabetes Canada, Ramadan and Diabetes.\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n\n#السكر #صيام_رمضان #رمضان #صحة #توعية_صحية",
+    "tiktok": "عندك سكر وناوي تصوم؟ الإرشادات الكندية: تقييم قبل رمضان بشهر لتلات شهور (للبالغين بسكر نوع 1 أو 2).\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\nلو حصل في رمضان هبوط سكر أو أعراض ارتفاع السكر: الإرشادات بتنصح إنك تفطر وتطلب مساعدة طبية فورًا. ماتغيّرش دواك لوحدك.\nاسأل دكتورك: إمتى أعمل التقييم، وعلاجي محتاج يتعدّل ولا لأ؟\nالمصدر: Diabetes Canada, Ramadan and Diabetes.\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\nالإسعاف: 123 (مصر) / 911 (كندا وأمريكا).\n#السكر #صيام_رمضان #رمضان #صحة",
+    "facebook": "عندك سكر وناوي تصوم رمضان الجاي؟ الإرشادات الكندية بتنصح بتقييم عند دكتورك قبل رمضان بشهر لتلات شهور، والهدف تقليل خطر هبوط السكر.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nالتقييم شخصي، وممكن دكتورك ينصحك تصوم أو لأ. وفي الكشف بيتناقش معاك الأدوية والأكل وقياس السكر. الإرشادات دي للبالغين بسكر نوع 1 أو 2.\n\nولو حصل في رمضان هبوط سكر أو أعراض ارتفاع السكر، الإرشادات بتنصح إنك تفطر وتطلب مساعدة طبية فورًا. ولو الأعراض شديدة: الإسعاف 123 (مصر) / 911 (كندا وأمريكا)، وفي أي بلد تاني اتصل برقم الطوارئ المحلي.\n\nماتغيّرش دواك لوحدك. اسأل دكتورك دلوقتي، حتى لو رمضان قرّب: إمتى أعمل التقييم، وعلاجي محتاج يتعدّل ولا لأ؟\n\nالمصدر: Diabetes Canada, Ramadan and Diabetes.\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n\n#السكر #صيام_رمضان #صحة"
+  },
+  "openChecks": [
+    "Non-blocking, wording: the earlier gate (Dr. Ahmed confirming 'مسجّل', 'تفطر', 'ناقشه معاه') is cleared: 'مسجّل' and 'ناقشه معاه' no longer appear; 'تفطر' was judged natural by the medical review. New lines come from the reviewers: 'مينفعش نجاوب عليه في فيديو' (language review), 'ماتغيّرش دواك لوحدك' and 'ممكن ينصحك بالصيام أو لأ' (medical review). Listen once to the voice render.",
+    "Non-blocking, production: test-render the digit-by-digit emergency numbers (واحد اتنين تلاتة / تسعة واحد واحد) so the voice does not read them as 'مية تلاتة وعشرين' or 'تسعمية وأحد عشر'; the on-screen card shows the digits.",
+    "Non-blocking, scheduling (not a claim issue): Ramadan 2027 is forecast for about 2027-02-08 (secondary sources, subject to moon sighting; not stated in the Short). The 1 to 3 month window runs out around 2027-01-08, so publish as early as possible and before then. The call to action ('دلوقتي، حتى لو رمضان قرّب') is written so a late viewer still acts.",
+    "Non-blocking, currency: the claims rest on the current Diabetes Canada page (2019 position statement, no revision date) and the IDF-DAR 2021 PDF. The DaR-ADA-IDF update announced for early 2026 could not be found or opened, so timing or break-the-fast advice may have changed elsewhere; the window is attributed to the Canadian guidance only (IDF-DAR says ideally 6-8 weeks). The Canadian definition of 'documented' is also unverified (full position-statement text blocked), which is why the Short no longer uses it. Re-check before any re-run for Ramadan 2028.",
+    "Non-blocking, claim status (Review 3 repair): 'ماتغيّرش دواك لوحدك' is a general safety precaution from the medical review, not a Diabetes Canada sentence (claims[7] is labelled NOT A SOURCE QUOTE; only the fact that medication adjustment is part of the assessment is sourced). The spoken and caption wording is unchanged.",
+    "Non-blocking, claim status (Review 3 repair): Canada 911. The PHAC Canada.ca page and the Parks Canada page (both opened in this task) give 911 for urgent medical help or police, fire and ambulance with no regional limit; the Alberta page was opened by the verifier in the previous pass only, and the CRTC pages returned 403. None of them states in words that 911 works in every part of Canada. The Short says 'في كندا وأمريكا تسعة واحد واحد' as a general line, and the YouTube and Facebook text adds 'في أي بلد تاني اتصل برقم الطوارئ المحلي'. If a national source is wanted, open the CRTC 9-1-1 page from a browser.",
+    "Non-blocking, production QC (batch-wide): before upload, check every exported frame for generated text, logos, brand-like marks or readable digits on the avatar render and on the flat icons (pill box, meal plate, glucose meter, calendar). The earlier hand-held card and calendar props are gone: every object is a typed graphic.",
+    "Non-blocking, upload step (batch-wide): set each platform's AI/synthetic-content label in the upload flow (check the current name of the setting in each app; the platform pages were not opened).",
+    "Non-blocking, posting: keep platform descriptions, pinned comments and link-in-bio free of any clinic name, booking link, phone number or address. The Diabetes Canada tag is a plain-text citation only, no logo. Source URLs appear only in the YouTube description, none on screen."
+  ],
+  "changesFromDraft": [
+    "Hook (all three parts): the 1 to 3 month window is now attributed to the Canadian guidelines. Spoken: 'عندي سكر.. أصوم رمضان؟ الإرشادات الكندية: التقييم قبل رمضان بشهر لتلات شهور.' (12 words). On-screen: 'الإرشادات الكندية: تقييم قبل رمضان بـ1-3 شهور' (7 words). First-frame card and calendar bracket carry the same 'الإرشادات الكندية' tag. (Fact-check claim 1, scriptIssue 1.)",
+    "Beat 2: no longer introduces 'الإرشادات الكندية' as new. It now says the assessment is personal and happens with the viewer's own doctor, and adds the scope line 'للبالغين بسكر نوع 1 أو 2' (adults with type 1 or 2), as the fact-checker suggested.",
+    "Beat 4: removed 'بالقياس' and the English 'confirmed on a reading'; the caption now mirrors the source word 'documented'. 'قطع الصيام' replaced with the more natural 'تفطر'. Emergency line and 'الإرشادات بتنصح' attribution kept unchanged. (Fact-check claim 5.)",
+    "Beat 5: 'من بدري' replaced with 'دلوقتي.. حتى لو رمضان قرّب' because Ramadan 2027 is only about 7.5 weeks away; no date or countdown added. 'خده معاه' replaced with 'ناقشه معاه'. Still exactly one call to action (see your own doctor). (Fact-check scriptIssues 2 and 6.)",
+    "Beat 2 source tag changed to plain text 'المصدر: Diabetes Canada' with no logo or brand styling, and no implication of endorsement. (Fact-check complianceIssues 1.)",
+    "Dropped from the claims table: draft claims 6 and 7 (PubMed corroboration items). No spoken line depends on them, and claim 7 is a weak single-author commentary that must not support an efficacy claim. Nothing about the IDF-DAR 6-8 week window, risk scores, who must not fast, medicine handling, glucose thresholds or ketone numbers is spoken.",
+    "Re-timed: targetSeconds 36 to 40; 90 spoken words, about 2.25 words per second (beats 5, 8, 6, 14 and 7 seconds).",
+    "Added the final captions package (YouTube title and description, Instagram, TikTok, Facebook) and filming note. The ytTitle keeps the window out of the title so it is never shown without attribution.",
+    "Review 2: Beat 4 and Beat 4 captions: removed the qualifier 'مسجّل' / 'documented' from the spoken line, English caption, on-screen box, visual box, Instagram, Facebook and TikTok text (medical FIX). New spoken: 'ولو في رمضان حصل هبوط سكر.. أو ظهرت أعراض ارتفاع السكر.. الإرشادات بتنصح إنك تفطر وتطلب مساعدة طبية فورًا.' The language reviewer's alternative 'اتسجّل عندك' was not used because it keeps the narrowing.",
+    "Review 2: Claims table: break-the-fast row now cites the IDF-DAR 2021 section 4.6 / Figure 5 as corroboration in a new row (PDF opened in this pass); all Diabetes Canada and emergency-number rows re-opened and re-quoted; new rows for 'some people are advised not to fast' and 'do not change your medicine on your own'.",
+    "Review 2: Emergency numbers in speech are now digit by digit ('واحد اتنين تلاتة', 'تسعة واحد واحد'); on screen they appear as 'الإسعاف: 123 (مصر) / 911 (كندا وأمريكا)' in the standard order, as its own card in Beat 4 and again in the last beat.",
+    "Review 2: Hook replaced with the editorial version, first person removed: 'عندك سكر وناوي تصوم؟ الإرشادات الكندية: تقييم قبل رمضان بشهر لتلات شهور.' (12 words). Hook on-screen text is the spoken wording 'تقييم قبل رمضان بشهر لتلات شهور' (6 words, no digit range that RTL layout can reverse); 'الإرشادات الكندية' stays as a separate plain-text source tag in the first frame.",
+    "Review 2: Hook frame is graphic-first (full-frame typed question card plus calendar-bracket icon), the avatar enters after about 1.5 s; the hand-held white card and calendar props are gone.",
+    "Review 2: Beat 2 rewritten: 'تصوم ولا لأ؟ ده مينفعش نجاوب عليه في فيديو.. التقييم شخصي، ودكتورك ممكن ينصحك بالصيام أو لأ. والإرشادات دي للبالغين بسكر نوع واحد أو اتنين.' Removed the calque 'مش بيتجاوب بفيديو', spelled 'نوع واحد أو اتنين', and added that the doctor may advise not to fast (medical NIT, from the Diabetes Canada risk categories).",
+    "Review 2: Beat 5 rewritten: removed the booking line 'احجز ميعاد التقييم مع دكتورك' and the 'ميعاد' tick box; added 'وماتغيّرش دواك لوحدك' (medical NIT) and one concrete closing question as the last spoken line: 'اسأل دكتورك دلوقتي، حتى لو رمضان قرّب: إمتى أعمل التقييم، وعلاجي محتاج يتعدّل ولا لأ؟' The sentence 'وأي قرار يخصك، ناقشه معاه' was replaced by these lines.",
+    "Review 2: Re-timed: targetSeconds 40 to 46 (beats 6, 11, 6, 14 and 9 seconds; 103 spoken words, about 2.24 words per second). Longer because of the added safety lines and the slower hook; nothing trimmed.",
+    "Review 2: English captions split into short cues with ' // ' (about 16 to 17 characters per second), with natural wording ('Discuss...' replaced by the question).",
+    "Review 2: TikTok: 'احجز ميعادك' removed (no booking language anywhere); source line added to the TikTok and Facebook captions; break-the-fast and emergency lines added to the TikTok caption; 'وفي أي بلد تاني اتصل برقم الطوارئ المحلي' added to the YouTube description and the Facebook caption only.",
+    "Review 2: Standard AI-presenter disclosure added: YouTube description (Arabic and English lines after the English summary), short Arabic line directly after the hook in the Instagram, TikTok and Facebook captions, on-screen tag in Beat 1 for the whole video. Credential lower third only in the last 4 seconds; credential kept in the YouTube description only. Standard footer 'معلومات عامة للتثقيف، مش بديل لدكتورك' from Beat 2 to the end; old footer 'معلومات عامة للتثقيف فقط' replaced.",
+    "Review 2: YouTube description: added 'General education only. After assessment, some people are advised not to fast.' to the English summary, IDF-DAR 2021 to the sources, #Shorts to the hashtags; Instagram, TikTok and Facebook hashtags 5, 4 and 3.",
+    "Review 2: filmingNote rewritten as the AI-avatar production note (avatar speaks to camera only; every object is a graphic; tag, footer, credential and emergency placement).",
+    "Review 2: Repair of verifier findings (claims status only; nothing spoken, shown or captioned changed). claims[7] (do not change your medicine on your own) relabelled from VERIFIED to 'NOT A SOURCE QUOTE: general safety precaution from the medical review (NIT)'; its source text now says the Diabetes Canada page does not contain that sentence and only lists medication adjustment as an assessment topic.",
+    "Review 2: Repair: claims[9] (Canada 911) re-sourced. I opened the PHAC Canada.ca page ('If you're in immediate danger or need urgent medical support, call 9-1-1.') and the Parks Canada emergency contacts page ('Call 911 for police, fire or ambulance.', 911 listed in every province and territory) in this task. The Alberta page is kept as Alberta-scope only and is marked as opened by the verifier in the previous pass, not by me. Status now says what is and is not verified (Canada-wide coverage is not stated word for word). PHAC and Parks Canada URLs added to the YouTube description source list; two non-blocking openChecks added.",
+    "Review 2: Repair (verifier nit): claims[4] (break the fast) status reworded to say the Canadian definition of 'documented' was not checked, so the dropped qualifier is a deliberate safety choice.",
+    "Review 2: Status set to READY: the phrasing gate is cleared (the two disputed phrases are gone), every spoken claim was opened in this pass, and the remaining items in openChecks are non-blocking."
+  ],
+  "filmingNote": "AI-avatar production note. Dr. Ahmed's AI avatar only speaks to camera: waist-up, calm and warm, hands still, plain neutral background; no props, no pointing, no nodding or requested expressions, no patients, no place that identifies anyone. First frame is graphic-first with no avatar: a full-frame typed question card 'عندك سكر وناوي تصوم؟' and a flat calendar-page icon with a typed bracket '3 شهور' to 'شهر' before 'رمضان' and the plain-text source tag 'الإرشادات الكندية'; the avatar enters at about 1.5 s. Every other object is an animated graphic placed beside or over him: typed Arabic overlays, flat icons (pill box, meal plate, generic glucose meter, all unbranded, no drug name, no readable digits), two typed boxes with an arrow to 'تفطر + مساعدة طبية فورا', a typed emergency card, and a typed question card at the end. No generated text, no logos or brand names, no glucose numbers, no red X, no booking box. On screen: the small tag 'مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice' for the whole video, outside the right 15% and bottom 22% platform UI zones; the standard footer 'معلومات عامة للتثقيف، مش بديل لدكتورك' from beat 2 to the end; the emergency line 'الإسعاف: 123 (مصر) / 911 (كندا وأمريكا)' on its own card in beat 4 and with the footer in beat 5; in the last beat only, the credential lower third exactly 'د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)' for the last 4 seconds. Voice: Egyptian colloquial, calm, about 2.2 words per second; read the emergency numbers digit by digit and slow down on Beat 4. One call to action only, as the last spoken line (a question to ask the viewer's own doctor). The Diabetes Canada tag is plain text only. Check exported frames for generated text or marks before upload and set each platform's AI-content label."
+}

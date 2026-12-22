@@ -1,0 +1,200 @@
+{
+  "id": "S11",
+  "series": "qa",
+  "status": "NEEDS_CHECK",
+  "titleAr": "فحص القولون للمقيمين في ألبرتا: من سن كام؟",
+  "titleEn": "Colorectal cancer screening for Alberta residents: what age does it start?",
+  "targetSeconds": 44,
+  "hook": {
+    "screen": "Graphic-first: a full-frame typed question card on a calm plain background (no logo, no clinic name); Dr. Ahmed (AI avatar, waist-up, calm, hands still) fades in below it within the first second and speaks to camera. The AI tag stays in the top-left corner for the whole video: مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice. No credential in the hook.",
+    "spoken": "فحص سرطان القولون في ألبرتا.. بيبدأ من سن كام؟",
+    "onScreen": "فحص القولون في ألبرتا: من سن كام؟"
+  },
+  "beats": [
+    {
+      "start": 0,
+      "end": 4,
+      "spokenAr": "فحص سرطان القولون في ألبرتا.. بيبدأ من سن كام؟",
+      "captionEn": "Colon (colorectal) cancer screening in Alberta… from what age?",
+      "onScreen": "فحص القولون في ألبرتا: من سن كام؟",
+      "visual": "Frame 1 is graphic-first: a full-frame typed question card on a calm plain background, large Arabic text: فحص القولون في ألبرتا: من سن كام؟ Within the first second the card shrinks to the top third and Dr. Ahmed (AI avatar, waist-up, calm, hands still, speaking to camera, no props) fades in below it. Small steady tag in the top-left corner for the whole video, outside the right 15% and bottom 22% platform UI zones: مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice. The tag stays on screen for the whole video. Nothing else in this beat: no credential, no footer yet, no logo, no clinic name, no phone number, no web address, no QR code."
+    },
+    {
+      "start": 4,
+      "end": 11,
+      "spokenAr": "من خمسين لحد أربعة وسبعين. والتحليل اسمه إف آي تي.. بتاخد العينة في بيتك وبتوديها المعمل.",
+      "captionEn": "From 50 to 74. The test is FIT… you collect the sample at home and take it to a lab.",
+      "onScreen": "من 50 لـ 74 سنة | تحليل FIT: عينة من البيت للمعمل ||| footer: معلومات عامة للتثقيف، مش بديل لدكتورك",
+      "visual": "Animated flat graphic on a calm plain background. A horizontal age scale from 0 to 100 draws in, the band from 50 to 74 highlights with the typed label ألبرتا above it. A generic flat test-kit icon (no brand, no text on it) slides in, then an arrow animates from a house icon to a generic lab-building icon. Dr. Ahmed (AI avatar) stays as a small waist-up inset in the lower-left corner, speaking to camera, hands still. The standard footer (typed, small, steady, from this beat to the end) sits just above the bottom 22% UI zone. The AI tag stays on."
+    },
+    {
+      "start": 11,
+      "end": 18,
+      "spokenAr": "إف آي تي بيدوّر على دم في البراز.. مش بتشوفه بعينك. وبرنامج ألبرتا بيقول: كل سنة.",
+      "captionEn": "FIT looks for blood in the stool… blood you can't see. And Alberta's program says: every year.",
+      "onScreen": "برنامج ألبرتا: FIT كل سنة | دم مش بيتشاف بالعين ||| footer: معلومات عامة للتثقيف، مش بديل لدكتورك",
+      "visual": "Minimal flat icon animation: a magnifying-glass icon over a plain square (no body imagery) with a small blood-drop icon appearing, then a calendar icon flips to the typed words كل سنة under the typed label برنامج ألبرتا. Dr. Ahmed (AI avatar) returns waist-up to camera on the last words, calm, hands still. Footer and AI tag stay on."
+    },
+    {
+      "start": 18,
+      "end": 22,
+      "spokenAr": "والكيت في ألبرتا مجاني للمؤهلين.. بتطلبه بالتليفون، وبيوصلك بالبريد.",
+      "captionEn": "Free in Alberta if eligible… order by phone; it's mailed to you.",
+      "onScreen": "كيت ألبرتا مجاني للمؤهلين | الطلب بالتليفون ||| footer: معلومات عامة للتثقيف، مش بديل لدكتورك",
+      "visual": "Simple flat icon sequence: a generic phone icon pulses (no number on it), then an envelope icon animates in an arc to a house icon. No laptop icon. Everything generic: no brand, no logo, no generated text, no phone number, no web address. Dr. Ahmed (AI avatar) remains a small waist-up inset speaking to camera, hands still. Footer and AI tag stay on."
+    },
+    {
+      "start": 22,
+      "end": 31,
+      "spokenAr": "ده لناس من غير أعراض.. ولا تاريخ شخصي أو عائلي لسرطان القولون أو الزوائد اللحمية. لو عندك تاريخ، كلّم دكتورك.",
+      "captionEn": "This is for people with no symptoms and no personal or family history of colon cancer or polyps. If you have that history, talk to your doctor.",
+      "onScreen": "من غير أعراض | ولا تاريخ شخصي أو عائلي | (سرطان قولون أو زوائد لحمية) | عندك تاريخ؟ كلم دكتورك ||| footer: معلومات عامة للتثقيف، مش بديل لدكتورك",
+      "visual": "Dr. Ahmed (AI avatar) waist-up to camera, calm, hands still. Four typed lines appear one at a time in step with the speech (text only: no photos, no patients, no people icons), the last one on the final words. Footer and AI tag stay on."
+    },
+    {
+      "start": 31,
+      "end": 39,
+      "spokenAr": "في أي سن.. دم في البراز، تغيّر في عادات الإخراج، نزول في الوزن من غير سبب.. كلّم دكتورك دلوقتي.",
+      "captionEn": "At any age… blood in the stool, a change in bowel habits, unexplained weight loss… talk to your doctor now.",
+      "onScreen": "في أي سن | دم في البراز | تغير في عادات الإخراج | ألم في البطن | نزول وزن من غير سبب | كلم دكتورك دلوقتي ||| footer: معلومات عامة للتثقيف، مش بديل لدكتورك | لو الأعراض شديدة أو فجأة، الإسعاف: 123 (مصر) / 911 (كندا وأمريكا)",
+      "visual": "Dr. Ahmed (AI avatar) waist-up to camera, calm and serious, hands still, slow steady delivery. The header في أي سن stays at the top; the symptom lines type in one at a time (text only: no photos, no patients, no body imagery), then the last line كلم دكتورك دلوقتي lands on the final words. Two small steady lines sit just above the bottom 22% UI zone: the standard footer and, under it, the typed emergency line (shown, not spoken). The AI tag stays on."
+    },
+    {
+      "start": 39,
+      "end": 44,
+      "spokenAr": "اسأل دكتورك: أبدأ فحص القولون من سن كام، وكل قد إيه؟",
+      "captionEn": "Ask your doctor: from what age should I start colon screening, and how often?",
+      "onScreen": "اسأل دكتورك: أبدأ فحص القولون من سن كام، وكل قد إيه؟ | المصدر: Screening For Life (Primary Care Alberta) + Alberta Health Services | د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP) ||| footer: معلومات عامة للتثقيف، مش بديل لدكتورك",
+      "visual": "Closing beat: Dr. Ahmed (AI avatar) waist-up to camera, warm and calm, hands still. The single call to action appears as a large typed question card beside him, inside the safe zone (clear of the right 15% and bottom 22%), with a small typed source line under it: المصدر: Screening For Life (Primary Care Alberta) + Alberta Health Services. Credential lower third, typed, exactly: د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP), on screen only in the last 4 seconds (0:40 to 0:44). No clinic name, booking text, phone number, web address, QR code, logo or handle. Footer and AI tag stay on."
+    }
+  ],
+  "captions": {
+    "ytTitle": "فحص القولون للمقيمين في ألبرتا: من سن كام؟",
+    "ytDescription": "للمقيمين في ألبرتا: فحص سرطان القولون بيبدأ من سن 50 لحد 74 بتحليل FIT، عينته بتاخدها في البيت. اعرف مين المؤهل، وكل قد إيه، وإمتى تكلّم دكتورك. ده برنامج ألبرتا بس. مقاطعات وبلاد تانية ممكن تبدأ بدري (أونتاريو بقت من 45)، فاسأل برنامج مقاطعتك أو دكتورك.\n\nIn short: Alberta's screening program recommends FIT (fecal immunochemical test) every year for average-risk adults aged 50 to 74 with no symptoms. The free kit is for eligible Albertans (age 50 to 74, average risk, Alberta health card); it can be ordered by phone and is mailed to your home. Return the completed kit to the lab within 7 days of collecting the sample; no appointment is needed. Alberta's public pages say FIT every year; some Alberta clinician material says every 1 to 2 years, so your own doctor can advise on timing. Symptoms at any age, or a personal or family history of colorectal cancer or polyps, mean talking to your own doctor. People with inflammatory bowel disease (Crohn's disease, ulcerative colitis) are also not in the routine FIT group, so talk to your own doctor. This is Alberta's program only. Other provinces and countries can start earlier (Ontario now starts at 45), so check your own program or ask your doctor.\nالمقدّم وصوته في الفيديو ده معمولين بالذكاء الاصطناعي (AI) — نسخة رقمية من د. أحمد عوض.\nThe presenter and voice in this video are AI-generated (a digital likeness of Dr. Ahmed Awad).\n\nالمصادر:\n- Screening For Life (Primary Care Alberta), Get screened: https://screeningforlife.ca/colorectal/get-screened/\n- Screening For Life (Primary Care Alberta), FIT kit order form and eligibility: https://screeningforlife.ca/order-free-fit-kit/fit-kit-order-form/\n- Screening For Life (Primary Care Alberta), When to use FIT, clinician flowchart (Aug 2026): https://screeningforlife.ca/wp-content/uploads/ACRCSP-When-to-use-FIT-flow-chart.pdf\n- MyHealth.Alberta.ca, Colorectal cancer screening (current as of August 14, 2025): https://myhealth.alberta.ca/Alberta/Pages/Colorectal-cancer-screening.aspx\n- Alberta Health Services, Alberta Colorectal Cancer Screening Program: https://www.albertahealthservices.ca/findhealth/Service.aspx?id=1026405\n- Ontario Health, Colon cancer screening eligibility is changing in Ontario (updated July 2, 2026): https://ontariohealth.ca/news/colon-cancer-screening-eligibility-is-changing-in-ontario\n- Alberta.ca, What to expect when calling 911: https://www.alberta.ca/what-to-expect-when-calling-911\n- UK FCDO, Egypt travel advice, getting help (ambulance 123): https://www.gov.uk/foreign-travel-advice/egypt/getting-help\n\nالمعلومات دي عامة للتوعية، ومش بديل عن الكشف أو الاستشارة الطبية.\nد. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP).\n#فحص_القولون #سرطان_القولون #ألبرتا #Shorts",
+    "instagram": "للمقيمين في ألبرتا: فحص سرطان القولون بيبدأ من سن 50 لحد 74، بتحليل FIT وعينته بتاخدها في بيتك.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nبرنامج ألبرتا بيقول: FIT كل سنة. التحليل بيدوّر على دم في البراز مش بتشوفه بعينك، والكيت مجاني للمؤهلين وبتطلبه بالتليفون.\n\nده لناس من غير أعراض ولا تاريخ شخصي أو عائلي لسرطان القولون أو الزوائد اللحمية (polyps). ولو ظهر في أي سن دم في البراز، أو تغيّر في عادات الإخراج، أو ألم في البطن، أو نزول في الوزن من غير سبب.. دي أعراض مكانها دكتورك دلوقتي، مش الفحص الروتيني.\n\nاسأل دكتورك: أبدأ فحص القولون من سن كام، وكل قد إيه؟\n\nمعلومات عامة، مش بديل عن دكتورك.\n\n#فحص_القولون #سرطان_القولون #ألبرتا #صحة",
+    "tiktok": "للمقيمين في ألبرتا: فحص سرطان القولون من سن 50 لحد 74، بتحليل FIT كل سنة حسب برنامج ألبرتا.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\nالعينة بتاخدها في البيت وبتوديها المعمل، والكيت مجاني للمؤهلين. أي أعراض في أي سن؟ دكتورك الأول. اسأل دكتورك: أبدأ فحص القولون من سن كام، وكل قد إيه؟\nمعلومات عامة، مش بديل عن دكتورك.\n#فحص_القولون #سرطان_القولون #ألبرتا #كندا",
+    "facebook": "عندك أو عند حد في عيلتك من 50 لـ 74 سنة وساكن في ألبرتا؟\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\nبرنامج الفحص هناك بيقول: تحليل FIT كل سنة. بتاخد العينة في البيت وبتوديها المعمل، والكيت مجاني للمؤهلين. التحليل ده لناس من غير أعراض ولا تاريخ شخصي أو عائلي لسرطان القولون أو الزوائد اللحمية. وأي أعراض زي دم في البراز أو ألم في البطن أو نزول في الوزن من غير سبب مكانها دكتورك، مش الفحص الروتيني. اسأل دكتورك: أبدأ فحص القولون من سن كام، وكل قد إيه؟\nمعلومات عامة، مش بديل عن دكتورك."
+  },
+  "claims": [
+    {
+      "claim": "Alberta's routine colorectal cancer screening covers adults aged 50 to 74.",
+      "source": "MyHealth.Alberta.ca (Primary Care Alberta Screening Programs), current as of August 14, 2025: 'If you're 50 to 74, it's important to get screened regularly.' Screening For Life Get screened: 'In Alberta, it's recommended that individuals aged 50 to 74 years get screened with the fecal immunochemical test (FIT) every year.' AHS program page: 'aged 50 to 74'. All three re-opened 2026-12-17 (Review 2).",
+      "url": "https://myhealth.alberta.ca/Alberta/Pages/Colorectal-cancer-screening.aspx",
+      "status": "VERIFIED (re-opened 2026-12-17; posting-day currency check still required, see openChecks)"
+    },
+    {
+      "claim": "FIT (fecal immunochemical test) is the recommended screening test for people at average risk, and it is a home stool test.",
+      "source": "MyHealth.Alberta.ca: 'FIT is a free, simple, at-home test that checks for hidden blood in your stool' and 'FIT is the recommended screening test for people at average risk of getting colorectal cancer.' AHS: 'FIT is a home stool test (poop test) that checks for hidden blood in the stool.' Re-opened 2026-12-17.",
+      "url": "https://myhealth.alberta.ca/Alberta/Pages/Colorectal-cancer-screening.aspx",
+      "status": "VERIFIED (re-opened 2026-12-17)"
+    },
+    {
+      "claim": "The FIT sample is collected at home and taken to a lab; it must be returned within 7 days of collecting it and no lab appointment is needed (the 7 days and no-appointment points are in the YouTube description only; the script says 'take it to the lab').",
+      "source": "Screening For Life Get screened: 'You need to take your FIT and lab requisition form to the lab within 7 days of collecting your sample.' and 'No, you do not need an appointment to drop off your FIT kit.' Also 'can be done in the privacy of your own home'. Re-opened 2026-12-17.",
+      "url": "https://screeningforlife.ca/colorectal/get-screened/",
+      "status": "VERIFIED (re-opened 2026-12-17)"
+    },
+    {
+      "claim": "FIT checks the stool for blood that cannot be seen.",
+      "source": "Screening For Life Get screened: 'A FIT checks your stool (poop) for traces of blood that you can't see.' MyHealth.Alberta.ca: 'hidden blood in your stool'. Re-opened 2026-12-17.",
+      "url": "https://screeningforlife.ca/colorectal/get-screened/",
+      "status": "VERIFIED (re-opened 2026-12-17)"
+    },
+    {
+      "claim": "Alberta's screening program (public pages) says FIT every year for average-risk adults aged 50 to 74. The Short attributes it ('Alberta's program says'); the YouTube description discloses that some Alberta clinician material says every 1 to 2 years; the closing question asks the viewer's doctor how often.",
+      "source": "Screening For Life Get screened: 'Anyone aged 50 to 74 who is at average risk should screen with FIT every year.' Order form page: 'you should screen with FIT every year starting at age 50 and continuing to age 74.' AHS program page: 'regular colorectal cancer screening using FIT every year'. CONFLICTS (all opened 2026-12-17): the Primary Care Alberta clinician flowchart 'When to use FIT' (PDF title PCA-ACRCSP-When-to-use-FIT-flow-chart-v5, footer 'Aug 2026') says 'Screen with FIT every 1-2 years'; MyHealth.Alberta.ca (current as of Aug 14, 2025) says 'Talk with your doctor or healthcare provider about how often is right for you.' The conflict is stated in the YouTube description, and MyHealth is no longer cited on the end card for the interval.",
+      "url": "https://screeningforlife.ca/colorectal/get-screened/",
+      "status": "VERIFIED as attributed to Alberta's public pages (re-opened 2026-12-17); interval conflict disclosed in the description; posting-day check still required"
+    },
+    {
+      "claim": "The FIT kit is free in Alberta for eligible people: age 50 to 74, average risk, an Alberta Healthcare Card, and living in Alberta. (Script says 'free for the eligible'; the eligibility detail is in the YouTube description.)",
+      "source": "FIT kit order form page: 'To order your free FIT kit you must: Be age 50 to 74 years; Have an Alberta Healthcare Card; Live in Alberta' and 'You're considered average risk if you have no personal or family history of polyps or colorectal cancer.' Re-opened 2026-12-17.",
+      "url": "https://screeningforlife.ca/order-free-fit-kit/fit-kit-order-form/",
+      "status": "VERIFIED (re-opened 2026-12-17)"
+    },
+    {
+      "claim": "An eligible person can order the FIT kit by phone (Primary Care Alberta Screening Programs, toll-free) and it is mailed to their home. Online ordering is NOT claimed anywhere in this pack.",
+      "source": "Screening For Life Get screened: 'call Primary Care Alberta Screening Programs toll-free at 1-866-727-3926. We'll mail you a FIT kit.' Order form page: 'call us toll free ... and we will complete your FIT order with you over the phone' (Monday to Friday, 8:00 a.m. to 4:30 p.m.). AHS: 'the FIT kit will be mailed to your home'. The number and hours are not spoken or shown. Re-opened 2026-12-17. Online route: the order form page still shows 'The FIT Kit Order Form is currently unavailable. Please check back later.' on 2026-12-17 while the Get screened page still says to order online, so the online route was removed from the Short.",
+      "url": "https://screeningforlife.ca/order-free-fit-kit/fit-kit-order-form/",
+      "status": "VERIFIED for phone and mail (re-opened 2026-12-17); online ordering removed from the script"
+    },
+    {
+      "claim": "Routine FIT screening is for people at average risk: no symptoms and no personal or family history of colorectal cancer or polyps. People with that history are outside the routine group and are told to talk to their own doctor; the Short names no other test or start age for them.",
+      "source": "Screening For Life: 'People with an average risk have no personal or family history of the disease.' AHS program page: eligible people 'have no symptoms and no family history in a first degree relative'; those with higher risk (personal/family history of colorectal cancer or pre-cancerous polyps) 'should be screened regularly using a colonoscopy ... Screening using FIT is not recommended for these individuals. Talk to your healthcare provider about which test is right for you.' Note: the Aug 2026 clinician flowchart lists a FIT-from-age-40 pathway for some family-history groups, which is why the Short only routes these viewers to their own doctor. Re-opened 2026-12-17.",
+      "url": "https://www.albertahealthservices.ca/findhealth/Service.aspx?id=1026405",
+      "status": "VERIFIED as worded (re-opened 2026-12-17)"
+    },
+    {
+      "claim": "At any age, symptoms such as blood in the stool (rectal bleeding), a change in bowel habits, abdominal pain, or unexplained weight loss should be discussed with a healthcare provider right away. (Spoken: blood, bowel habits, weight loss; abdominal pain is added on screen and in the Instagram and Facebook captions.)",
+      "source": "Screening For Life Get screened: 'If you have symptoms of colorectal cancer at any age, talk to your healthcare provider right away. Symptoms may include: Rectal bleeding; A change in your bowel habits; Pain in your abdomen; Losing weight and you don't know why.' MyHealth.Alberta.ca: 'blood in your stool, a change in your bowel habits, pain in your belly, or unexplained weight loss'. Re-opened 2026-12-17.",
+      "url": "https://screeningforlife.ca/colorectal/get-screened/",
+      "status": "VERIFIED (re-opened 2026-12-17)"
+    },
+    {
+      "claim": "People with inflammatory bowel disease (Crohn's disease, ulcerative colitis) are not in the routine FIT group and should talk to their own doctor (YouTube description only).",
+      "source": "Primary Care Alberta clinician flowchart 'When to use FIT' (Aug 2026): 'Please do not use FIT ... As a CRC screening test when the patient has inflammatory bowel disease, acute gastroenteritis or C. difficile colitis, actively bleeding hemorrhoids or anal fissure or similar acute gastrointestinal condition.' The Crohn's/ulcerative colitis examples are the standard definition of IBD, not quoted from the flowchart. Opened (pdftotext) 2026-12-17.",
+      "url": "https://screeningforlife.ca/wp-content/uploads/ACRCSP-When-to-use-FIT-flow-chart.pdf",
+      "status": "VERIFIED (opened 2026-12-17)"
+    },
+    {
+      "claim": "Other provinces and countries can start screening earlier than Alberta; Ontario now starts at 45 (YouTube description only).",
+      "source": "Ontario Health: 'Ontario has lowered the starting age from age 50 to 45 years old.' Page 'Last Updated: July 02, 2026'. Opened 2026-12-17. The statement about other provinces and countries is general ('can start earlier'); no other province or country is named.",
+      "url": "https://ontariohealth.ca/news/colon-cancer-screening-eligibility-is-changing-in-ontario",
+      "status": "VERIFIED for Ontario (opened 2026-12-17); other provinces not named"
+    },
+    {
+      "claim": "In Canada and the United States, 911 is the emergency number (on-screen emergency line only).",
+      "source": "Government of Alberta, What to expect when calling 911: 'Calling 911 is a crucial step in an emergency ... timely arrival of police, fire or emergency medical assistance'. Wikipedia, 911 (emergency telephone number): '911 ... is an emergency telephone number in Canada and the United States'. The US part rests on that tertiary source only: FCC, usa.gov and NHTSA pages returned 403/404 when tried on 2026-12-17.",
+      "url": "https://www.alberta.ca/what-to-expect-when-calling-911",
+      "status": "VERIFIED for Canada (Alberta.ca opened 2026-12-17); US part VERIFIED from a tertiary source only (Wikipedia, opened 2026-12-17); see openChecks"
+    },
+    {
+      "claim": "In Egypt, the ambulance number is 123 (on-screen emergency line only, shown as 'الإسعاف').",
+      "source": "UK Foreign, Commonwealth and Development Office, Egypt travel advice, Getting help: 'Emergency services in Egypt: Ambulance: 123, Fire: 180, Police: 122, Tourist police: 126'. Re-opened 2026-12-17.",
+      "url": "https://www.gov.uk/foreign-travel-advice/egypt/getting-help",
+      "status": "VERIFIED (re-opened 2026-12-17)"
+    }
+  ],
+  "openChecks": [
+    "GATING, posting-day currency check: on the day of posting, re-open the Screening For Life Get screened page and the AHS Alberta Colorectal Cancer Screening Program page and confirm they still say age 50 to 74 and FIT every year (as of 2026-12-17 they do). Alberta was reported to be 'reviewing recommendations' on lowering the start age (per the medical review, Global News 2026-04-01; not opened here), Ontario already starts at 45, and the Aug 2026 Primary Care Alberta clinician flowchart says 1 to 2 years. If the age or interval changes, re-cut beats 2, 3 and 7 and the captions. Repeat the check about 3 months after posting.",
+    "Non-blocking: online ordering is deliberately NOT claimed. Do not re-add 'أونلاين' unless the order form page no longer shows 'currently unavailable' and the online route is confirmed working (the form needs an Alberta Healthcare Number, so it cannot be test-submitted).",
+    "Non-blocking: the US part of '911 (كندا وأمريكا)' is supported only by Wikipedia (primary US government pages returned 403/404). Replace with a primary source when one can be opened.",
+    "Non-blocking, production: test the voice once on beat 2 to confirm 'إف آي تي' is read as three letters; listen for 'عادات الإخراج' in beat 6.",
+    "Non-blocking, upload flow: set the platform's AI/synthetic-content label in each app (YouTube, Instagram, TikTok, Facebook); the current setting names were not checked here.",
+    "Non-blocking, graphics: before upload, check every exported frame for generated labels, fake brand text or numbers on the icons (kit, phone, envelope, lab)."
+  ],
+  "changesFromDraft": [
+    "Claim 5 (kit free): 'لو ساكن في ألبرتا' replaced by 'للمؤهلين' in the spoken line and on-screen ('الكيت مجاني للمؤهلين | أونلاين أو بالتليفون'). Eligibility (age 50 to 74, average risk, Alberta health card) moved to the YouTube description and claims table, after the order-form page showed the kit is for eligible people, not every resident.",
+    "Claim 6 (history): the line now says no symptoms and no PERSONAL or family history of colon cancer or polyps (الزوائد اللحمية), and 'لو عندك تاريخ، كلّم دكتورك'. No alternative start age is stated.",
+    "Added the lab step: 'بتاخد العينة في بيتك وبتوديها المعمل' with on-screen 'عينة في البيت + تسليم للمعمل'. The 7-day window is left out of the script.",
+    "Symptom line now starts with 'في أي سن' ('at any age', from the source) and 'عادات الإخراج' became 'عادات الحمّام' (more colloquial).",
+    "Emergency line made conditional: 'لو الأعراض شديدة أو فجأة: 911 (كندا) / 123 (مصر)'. No emergency symptom is named. 911 and 123 now carry sourced claims rows.",
+    "Call to action now says Alberta: 'ابعته لحد في عيلتك ساكن في ألبرتا وعمره بين 50 و74', and the end card reads 'ابعته لحد في ألبرتا عمره 50-74'. It is the only call to action; the two 'كلّم دكتورك' lines are safety routing required by the fact-check.",
+    "On-screen beat 3 now attributes the interval: 'برنامج ألبرتا: FIT كل سنة'.",
+    "End-card source line changed from 'Screening for Life + AHS' to 'Screening For Life (Primary Care Alberta) + MyHealth.Alberta.ca'. No URL, phone number or QR code on the card.",
+    "Re-timed and trimmed to 94 spoken Arabic words over 42 seconds (about 2.24 words per second). Dropped 'ببساطة:' and the repeated 'دم', and cut the 'الـ' before FIT, so the added fixes stay under 100 words.",
+    "Hook unchanged (9 spoken words, 7 on-screen words). Hook candidates 2 and 3 not used (candidate 2 'متستناش أعراض' clashes with the symptom line; candidate 3 overstated eligibility and implied the test was home-only).",
+    "Phrase 'كل سنة' kept only as 'Alberta's program says'. The 2016 Canadian Task Force 2-year interval and age-45 changes in other provinces stay out of the script (one idea).",
+    "Review 2: Beat 4 now phone-only: spoken 'والكيت في ألبرتا مجاني للمؤهلين.. بتطلبه بالتليفون، وبيوصلك بالبريد.' (9 words, same timing); on-screen 'كيت ألبرتا مجاني للمؤهلين | الطلب بالتليفون'; laptop icon dropped from the visual; English caption 'Free in Alberta if eligible… order by phone; it's mailed to you.' The order form page still showed 'currently unavailable' on 2026-12-17.",
+    "Review 2: Online-ordering open check closed by removing the claim; claim row 7 rewritten for phone and mail only, and the old 'online or by phone' row listed as removed.",
+    "Review 2: Interval wording: the end-card source line is now 'Screening For Life (Primary Care Alberta) + Alberta Health Services' (MyHealth does not say 'every year'); the YouTube description now says Alberta's public pages say every year while some Alberta clinician material says 1 to 2 years; the closing question also asks the doctor 'how often'; claim row 5 and the posting-day open check rewritten with the Aug 2026 flowchart conflict.",
+    "Review 2: YouTube description now states that this is Alberta's program only and that other provinces and countries can start earlier (Ontario now starts at 45), in English and in Arabic; new claim row (Ontario Health page opened).",
+    "Review 2: YouTube description adds that people with inflammatory bowel disease are not in the routine FIT group (new claim row, Aug 2026 flowchart opened) and the 7-day return window with no appointment needed (claim row 3 updated).",
+    "Review 2: Beat 6 'عادات الحمّام' replaced by 'عادات الإخراج' (the unambiguous term both reviewers proposed) and 'نزول وزن' by 'نزول في الوزن'; 19 words in 8 s. 'ألم في البطن' (abdominal pain, from the source symptom list) added to the on-screen lines and to the Instagram and Facebook captions only; the spoken line still names three symptoms.",
+    "Review 2: Beat 6 on-screen text cut into short timed lines (header + five lines, none over five words) with the standard footer and the emergency line kept apart as small steady lines; emergency line now in the batch order 'لو الأعراض شديدة أو فجأة، الإسعاف: 123 (مصر) / 911 (كندا وأمريكا)' (was '911 (كندا) / 123 (مصر)', with no word saying what the numbers are); claim row for 911 widened to Canada and the United States.",
+    "Review 2: Beat 5 spoken line gets a pause after 'أعراض' ('ده لناس من غير أعراض.. ولا تاريخ شخصي ...'); on-screen text split into four short lines and the Latin 'polyps' replaced by 'زوائد لحمية'.",
+    "Review 2: Beat 2 on-screen text shortened to 'من 50 لـ 74 سنة | تحليل FIT: عينة من البيت للمعمل'.",
+    "Review 2: Spoken numbers and the acronym spelled for the voice: 'من خمسين لحد أربعة وسبعين' and 'إف آي تي' (beats 2 and 3); digits and 'FIT' kept on screen and in captions.",
+    "Review 2: Re-timed: beats 4-11 s, 11-18 s, 22-31 s, 31-39 s, 39-44 s; targetSeconds 42 to 44 so every beat stays between 1.8 and 2.6 words per second after the spelled-out numbers (100 spoken words in total).",
+    "Review 2: English captions shortened and every '..' replaced by one ellipsis character; FIT is no longer expanded in the beat 2 caption (the full name is in the YouTube description summary); 'unexplained weight loss' used in beat 6.",
+    "Review 2: YouTube description first sentence now says the sample is collected at home ('بتحليل FIT، عينته بتاخدها في البيت'), not that the whole test is done at home.",
+    "Review 2: Closing call to action replaced: the share line ('ابعته لحد في عيلتك ...') is now one concrete question for the viewer's own doctor, 'اسأل دكتورك: أبدأ فحص القولون من سن كام، وكل قد إيه؟', as the last spoken line and in every caption (also helps viewers outside Alberta, whose start age may differ).",
+    "Review 2: Title and first caption line now say 'للمقيمين في ألبرتا' (hook score: relevance 3 because only Alberta residents can act); the hook itself is unchanged.",
+    "Review 2: AI-presenter disclosure added: YouTube Arabic and English lines after the English summary; the short Arabic line directly after the hook sentence in the Instagram, TikTok and Facebook captions; the on-screen tag 'مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice' for the whole video, placed in the beat 1 visual note.",
+    "Review 2: Standard on-screen footer 'معلومات عامة للتثقيف، مش بديل لدكتورك' on beats 2 to 7; credential lower third moved out of the hook and beat 1 into the last 4 seconds (0:40 to 0:44) of beat 7 only, and removed from social captions (YouTube description only).",
+    "Review 2: Facebook caption: 'بين 50 و74' replaced by 'من 50 لـ 74' (it read as excluding 50 and 74); the Instagram caption now says the kit is ordered by phone (no online route in any caption).",
+    "Review 2: All visual notes rewritten in English for the AI avatar: Dr. Ahmed only speaks to camera (waist-up, calm, still hands) and every object, icon, card and line of text is an animated graphic; frame 1 is now a full-frame typed question card; 'Dr. Awad' changed to 'Dr. Ahmed'.",
+    "Review 2: filmingNote rewritten as the AI-avatar production note. Hashtags: Instagram 4, TikTok 4, YouTube 4 including #Shorts (YouTube only)."
+  ],
+  "filmingNote": "AI-avatar production note. Dr. Ahmed (AI avatar) only speaks to camera: waist-up, calm, hands still, no props, no nodding or acted expressions; pause briefly at each '..', slow down on the symptom line (beat 6) and the closing question (beat 7). Everything else is an animated graphic: the full-frame typed question card on frame 1, the 50 to 74 age scale, generic flat icons (kit, phone, envelope, house, lab building; no brand, logo, generated text or numbers on any icon), the typed Arabic lines on beats 5 and 6 (one at a time), and the closing question card. Constant on screen: the AI tag in the top-left corner for the whole video (مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice), outside the right 15% and bottom 22% UI zones; the standard footer (معلومات عامة للتثقيف، مش بديل لدكتورك) from beat 2 to the end; the emergency line (123 (مصر) / 911 (كندا وأمريكا)) in beat 6 only, shown, not spoken; the credential lower third (د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)) only in the last 4 seconds (0:40 to 0:44). No clinic name, booking text, phone number, web address, QR code, logo or handle anywhere. In the TTS input FIT is spelled 'إف آي تي' and numbers as words (already done in spokenAr); test the voice once on beat 2. English captions as in captionEn (about 12 to 16 characters per second). Before upload, check every exported frame for generated labels or fake brand text and set each platform's AI/synthetic-content label."
+}

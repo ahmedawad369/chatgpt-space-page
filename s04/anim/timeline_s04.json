@@ -1,0 +1,391 @@
+{
+  "project": "s04",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration": 47.5,
+  "tail": 1.5,
+  "gap": 0.0,
+  "provisional": true,
+  "hookCard": 1.5,
+  "footerFrom": 6.0,
+  "credentialFrom": 43.5,
+  "clips": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 2.0
+    },
+    {
+      "n": 2,
+      "start": 2.0,
+      "end": 6.0
+    },
+    {
+      "n": 3,
+      "start": 6.0,
+      "end": 10.0
+    },
+    {
+      "n": 4,
+      "start": 10.0,
+      "end": 13.6
+    },
+    {
+      "n": 5,
+      "start": 13.6,
+      "end": 17.0
+    },
+    {
+      "n": 6,
+      "start": 17.0,
+      "end": 19.7
+    },
+    {
+      "n": 7,
+      "start": 19.7,
+      "end": 23.0
+    },
+    {
+      "n": 8,
+      "start": 23.0,
+      "end": 25.4
+    },
+    {
+      "n": 9,
+      "start": 25.4,
+      "end": 27.5
+    },
+    {
+      "n": 10,
+      "start": 27.5,
+      "end": 30.5
+    },
+    {
+      "n": 11,
+      "start": 30.5,
+      "end": 34.1
+    },
+    {
+      "n": 12,
+      "start": 34.1,
+      "end": 37.0
+    },
+    {
+      "n": 13,
+      "start": 37.0,
+      "end": 40.0
+    },
+    {
+      "n": 14,
+      "start": 40.0,
+      "end": 43.1
+    },
+    {
+      "n": 15,
+      "start": 43.1,
+      "end": 46.0
+    }
+  ],
+  "lines": [
+    {
+      "n": 1,
+      "packBeat": 1,
+      "ar": "عندك سكر وناوي تصوم؟",
+      "en": "Have diabetes and plan to fast?",
+      "start": 0.0,
+      "end": 2.0
+    },
+    {
+      "n": 2,
+      "packBeat": 1,
+      "ar": "الإرشادات الكندية: تقييم قبل رمضان بشهر لتلات شهور.",
+      "en": "Canadian guidelines: assessment 1 to 3 months before Ramadan.",
+      "start": 2.0,
+      "end": 6.0
+    },
+    {
+      "n": 3,
+      "packBeat": 2,
+      "ar": "تصوم ولا لأ؟ ده مينفعش نجاوب عليه في فيديو…",
+      "en": "Fast or not? A video can't answer that.",
+      "start": 6.0,
+      "end": 10.0
+    },
+    {
+      "n": 4,
+      "packBeat": 2,
+      "ar": "التقييم شخصي، ودكتورك ممكن ينصحك بالصيام أو لأ.",
+      "en": "The assessment is personal, and your doctor may advise you to fast or not.",
+      "start": 10.0,
+      "end": 13.6
+    },
+    {
+      "n": 5,
+      "packBeat": 2,
+      "ar": "والإرشادات دي للبالغين بسكر نوع واحد أو اتنين.",
+      "en": "These guidelines are for adults with type 1 or 2 diabetes.",
+      "start": 13.6,
+      "end": 17.0
+    },
+    {
+      "n": 6,
+      "packBeat": 3,
+      "ar": "ليه؟ الهدف تقليل خطر هبوط السكر…",
+      "en": "Why? To lower the risk of low blood sugar.",
+      "start": 17.0,
+      "end": 19.7
+    },
+    {
+      "n": 7,
+      "packBeat": 3,
+      "ar": "وفي الكشف بيتناقش معاك الأدوية والأكل وقياس السكر.",
+      "en": "At the visit you discuss medicines, meals and glucose checks.",
+      "start": 19.7,
+      "end": 23.0
+    },
+    {
+      "n": 8,
+      "packBeat": 4,
+      "ar": "ولو في رمضان حصل هبوط سكر…",
+      "en": "If during Ramadan you have an episode of low blood sugar,",
+      "start": 23.0,
+      "end": 25.4
+    },
+    {
+      "n": 9,
+      "packBeat": 4,
+      "ar": "أو ظهرت أعراض ارتفاع السكر…",
+      "en": "or symptoms of high blood sugar…",
+      "start": 25.4,
+      "end": 27.5
+    },
+    {
+      "n": 10,
+      "packBeat": 4,
+      "ar": "الإرشادات بتنصح إنك تفطر وتطلب مساعدة طبية فورًا.",
+      "en": "the guidelines advise breaking the fast and getting medical help right away.",
+      "start": 27.5,
+      "end": 30.5
+    },
+    {
+      "n": 11,
+      "packBeat": 4,
+      "ar": "ولو الأعراض شديدة: في مصر إسعاف واحد اتنين تلاتة،",
+      "en": "If symptoms are severe: Egypt ambulance 123,",
+      "start": 30.5,
+      "end": 34.1
+    },
+    {
+      "n": 12,
+      "packBeat": 4,
+      "ar": "وفي كندا وأمريكا تسعة واحد واحد.",
+      "en": "Canada and US 911.",
+      "start": 34.1,
+      "end": 37.0
+    },
+    {
+      "n": 13,
+      "packBeat": 5,
+      "ar": "وماتغيّرش دواك لوحدك. اسأل دكتورك دلوقتي،",
+      "en": "Don't change your medicine on your own. Ask your doctor now,",
+      "start": 37.0,
+      "end": 40.0
+    },
+    {
+      "n": 14,
+      "packBeat": 5,
+      "ar": "حتى لو رمضان قرّب: إمتى أعمل التقييم،",
+      "en": "even if Ramadan is close: when should I be assessed,",
+      "start": 40.0,
+      "end": 43.1
+    },
+    {
+      "n": 15,
+      "packBeat": 5,
+      "ar": "وعلاجي محتاج يتعدّل ولا لأ؟",
+      "en": "and does my treatment need adjusting?",
+      "start": 43.1,
+      "end": 46.0
+    }
+  ],
+  "beats": [
+    {
+      "id": "hookq",
+      "scene": "hookq",
+      "mode": "full",
+      "start": 0.0,
+      "end": 1.5,
+      "packBeat": 1,
+      "step": 1,
+      "of": 5,
+      "lines": [
+        {
+          "n": 1,
+          "start": 0.0,
+          "end": 2.0
+        }
+      ],
+      "instant": true
+    },
+    {
+      "id": "hook",
+      "scene": "hook",
+      "mode": "panel",
+      "start": 1.5,
+      "end": 6.0,
+      "packBeat": 1,
+      "step": 1,
+      "of": 5,
+      "lines": [
+        {
+          "n": 1,
+          "start": 0.0,
+          "end": 2.0
+        },
+        {
+          "n": 2,
+          "start": 2.0,
+          "end": 6.0
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "scene": "b2",
+      "mode": "panel",
+      "start": 6.0,
+      "end": 17.0,
+      "packBeat": 2,
+      "step": 2,
+      "of": 5,
+      "lines": [
+        {
+          "n": 3,
+          "start": 6.0,
+          "end": 10.0
+        },
+        {
+          "n": 4,
+          "start": 10.0,
+          "end": 13.6
+        },
+        {
+          "n": 5,
+          "start": 13.6,
+          "end": 17.0
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "scene": "b3",
+      "mode": "panel",
+      "start": 17.0,
+      "end": 23.0,
+      "packBeat": 3,
+      "step": 3,
+      "of": 5,
+      "lines": [
+        {
+          "n": 6,
+          "start": 17.0,
+          "end": 19.7
+        },
+        {
+          "n": 7,
+          "start": 19.7,
+          "end": 23.0
+        }
+      ]
+    },
+    {
+      "id": "b4a",
+      "scene": "b4a",
+      "mode": "panel",
+      "start": 23.0,
+      "end": 30.5,
+      "packBeat": 4,
+      "step": 4,
+      "of": 5,
+      "lines": [
+        {
+          "n": 8,
+          "start": 23.0,
+          "end": 25.4
+        },
+        {
+          "n": 9,
+          "start": 25.4,
+          "end": 27.5
+        },
+        {
+          "n": 10,
+          "start": 27.5,
+          "end": 30.5
+        }
+      ]
+    },
+    {
+      "id": "b4b",
+      "scene": "b4b",
+      "mode": "full",
+      "start": 30.5,
+      "end": 37.0,
+      "packBeat": 4,
+      "step": 4,
+      "of": 5,
+      "lines": [
+        {
+          "n": 11,
+          "start": 30.5,
+          "end": 34.1
+        },
+        {
+          "n": 12,
+          "start": 34.1,
+          "end": 37.0
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "scene": "b5",
+      "mode": "panel",
+      "start": 37.0,
+      "end": 43.1,
+      "packBeat": 5,
+      "step": 5,
+      "of": 5,
+      "lines": [
+        {
+          "n": 13,
+          "start": 37.0,
+          "end": 40.0
+        },
+        {
+          "n": 14,
+          "start": 40.0,
+          "end": 43.1
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "scene": "end",
+      "mode": "full",
+      "start": 43.1,
+      "end": 47.5,
+      "packBeat": 5,
+      "step": 5,
+      "of": 5,
+      "lines": [
+        {
+          "n": 15,
+          "start": 43.1,
+          "end": 46.0
+        }
+      ]
+    }
+  ]
+}

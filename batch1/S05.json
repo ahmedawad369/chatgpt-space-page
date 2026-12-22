@@ -1,0 +1,162 @@
+{
+  "id": "S05",
+  "series": "myth",
+  "status": "READY",
+  "titleAr": "لازم 10 آلاف خطوة في اليوم؟ خرافة ولا حقيقة؟",
+  "titleEn": "Do you need 10,000 steps a day? Myth or fact",
+  "targetSeconds": 44,
+  "hook": {
+    "screen": "Graphic-first first frame, full-frame number: the typed number \"10,000\" in very large flat type fills the frame with the typed word \"لازم؟\" above it. Dr. Ahmed (AI avatar, waist-up, calm, hands still, speaking to camera) in a rounded inset at the lower left. The red myth-series stamp \"خرافة\" lands on the word \"لازم؟\" only; the number is never crossed out. Small steady tag \"مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice\" for the whole video. No phone, app, watch, logo or brand.",
+    "spoken": "لازم تمشي عشرة آلاف خطوة كل يوم؟ خرافة.",
+    "onScreen": "لازم 10,000 خطوة؟ خرافة"
+  },
+  "beats": [
+    {
+      "start": 0,
+      "end": 4,
+      "spokenAr": "لازم تمشي عشرة آلاف خطوة كل يوم؟ خرافة.",
+      "captionEn": "Do you need to walk 10,000 steps every day? Myth.",
+      "onScreen": "لازم 10,000 خطوة؟ خرافة",
+      "visual": "Full-frame number first frame: the typed number \"10,000\" in very large flat type fills the 9:16 frame, with the typed word \"لازم؟\" above it, and the hook text \"لازم 10,000 خطوة؟ خرافة\" types on from frame one. Dr. Ahmed (AI avatar, waist-up, calm, hands still, speaking to camera) sits in a rounded inset at the lower left, outside the right 15% and bottom 22% platform UI zones. On the spoken word \"خرافة\" the red myth-series stamp \"خرافة\" lands on the typed word \"لازم؟\" only; the number 10,000 itself is never crossed out, struck through or tinted red. A small steady tag \"مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice\" stays on screen for the whole video, top-left, outside the right 15% and bottom 22% UI zones. Standard footer stays on screen above the bottom 22% UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\". It runs from the first frame to the last. No phone, app screen, watch, pedometer, logo, brand or clinic name in the frame; all text is typed overlay."
+    },
+    {
+      "start": 4,
+      "end": 11,
+      "spokenAr": "الرقم ده غالبًا أصله اسم عدّاد خطوات ياباني كان بيتباع سنة ألف وتسعمية وخمسة وستين.. مش دراسة.",
+      "captionEn": "That number most likely comes from the name // of a Japanese step counter sold in 1965.. not from a study.",
+      "onScreen": "الأصل على الأرجح: اسم جهاز ياباني (1965)",
+      "visual": "Flat illustration of a generic old-style pedometer (no logo, no company name, no printed text on the drawing) slides in beside the typed year \"1965\"; a small typed tag reads: عدّاد 10,000 خطوة. Small typed source line: Lee et al., JAMA Intern Med 2019. Dr. Ahmed (AI avatar, waist-up, calm, hands still) stays in the corner inset, speaking to camera. The small AI tag stays on screen. Standard footer stays on screen above the bottom 22% UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\"."
+    },
+    {
+      "start": 11,
+      "end": 22,
+      "spokenAr": "تحليل لخمستاشر دراسة رصدية: اللي بيمشوا حوالي خمسة آلاف وتمنمية خطوة في اليوم، خطر الوفاة أقل بحوالي أربعين في المية من اللي بيمشوا حوالي تلاتة آلاف وستمية.",
+      "captionEn": "An analysis of 15 observational studies: people who walked about 5,800 steps a day // had about 40% lower risk of death than people who walked about 3,600.",
+      "onScreen": "حوالي 5,800 مقابل حوالي 3,600 خطوة في اليوم // خطر الوفاة أقل بحوالي 40% (نسبي) // دراسات رصدية: ارتباط مش إثبات سبب",
+      "visual": "Exact typed two-bar chart on a plain background, drawn from zero and to scale (about 3,600 and about 5,800 steps a day, from the group medians 3,553 and 5,801). Each bar is labelled as that group's median steps per day: typed labels \"حوالي 3,600\" and \"حوالي 5,800\", axis note \"وسيط الخطوات في اليوم لكل مجموعة\". At about 17.5 s, as the bracket \"خطر الوفاة أقل بحوالي 40% (نسبي)\" appears between the bars, a large banner (same size as the main text, not footer size) reads: دراسات رصدية: ارتباط مش إثبات سبب. The banner stays to the end of the beat (about 4.5 s, never under 2 s). Small typed source line: Paluch et al., Lancet Public Health 2022. Dr. Ahmed (AI avatar, calm, hands still) in a small inset, speaking to camera. The small AI tag stays on screen. Standard footer stays on screen above the bottom 22% UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\"."
+    },
+    {
+      "start": 22,
+      "end": 31,
+      "spokenAr": "الخطر بيقل لحد حوالي ستة لتمانية آلاف خطوة من الستين فأكتر، وتمانية لعشرة آلاف تحت الستين.. وبعدها الفايدة مبتزيدش في التحليل ده.",
+      "captionEn": "Risk fell until about 6,000 to 8,000 steps for people 60 and older, // and 8,000 to 10,000 under 60.. then, in this analysis, the benefit stops growing.",
+      "onScreen": "60 فأكتر: 6,000 إلى 8,000 // أقل من 60: 8,000 إلى 10,000 // بعدها المنحنى بيسطح (في التحليل ده)",
+      "visual": "Simple flat animated curve graphic with typed labels: risk of death falls and then flattens, with two shaded zones typed \"60 فأكتر\" (6,000 إلى 8,000) and \"أقل من 60\" (8,000 إلى 10,000), and a small typed note \"بعدها المنحنى بيسطح (في التحليل ده)\". Each range is typed as two numbers joined by the word \"إلى\", never an en dash, so the right-to-left layout cannot reverse it. 10,000 sits inside the under-60 zone and is never crossed out or marked as useless. Dr. Ahmed (AI avatar, waist-up, calm, hands still) back on camera at the end of the beat. The small AI tag stays on screen. Standard footer stays on screen above the bottom 22% UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\"."
+    },
+    {
+      "start": 31,
+      "end": 40,
+      "spokenAr": "والإرشادات الكندية بتتكلم بالدقايق مش بالخطوات: على الأقل مية وخمسين دقيقة في الأسبوع نشاط متوسط لشديد.. وأي تقدّم ناحية الهدف ليه فايدة.",
+      "captionEn": "Canadian guidelines use minutes, not steps: // at least 150 minutes a week of moderate to vigorous activity.. // and any progress toward it has some benefit.",
+      "onScreen": "على الأقل 150 دقيقة في الأسبوع // نشاط متوسط إلى شديد // البالغين من 18 إلى 64 سنة · CSEP 2020",
+      "visual": "Dr. Ahmed (AI avatar, waist-up, calm, hands still) speaks to camera beside a clean flat card graphic: a weekly calendar strip and the typed text \"150 دقيقة\". Small typed source line: Canadian 24-Hour Movement Guidelines (CSEP, 2020). The \"18 إلى 64\" range is typed with the word \"إلى\", never an en dash. The small AI tag stays on screen. Standard footer stays on screen above the bottom 22% UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\"."
+    },
+    {
+      "start": 40,
+      "end": 44,
+      "spokenAr": "اسأل دكتورك: كام دقيقة حركة في الأسبوع تناسب حالتي؟",
+      "captionEn": "Ask your doctor: how many weekly minutes of activity suit me?",
+      "onScreen": "اسأل دكتورك: كام دقيقة حركة في الأسبوع تناسب حالتي؟",
+      "visual": "Dr. Ahmed (AI avatar, waist-up, warm, calm, hands still) to camera, closing the video. A flat question card beside him shows a doctor icon and the typed text \"اسأل دكتورك: كام دقيقة حركة في الأسبوع تناسب حالتي؟\". For the last 4 seconds only (40 to 44 s): lower third with the credential exactly: د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP). The small AI tag stays on screen. Standard footer stays on screen above the bottom 22% UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\". No logo, clinic name, booking text, phone number, URL, QR code or handle."
+    }
+  ],
+  "captions": {
+    "ytTitle": "لازم 10 آلاف خطوة في اليوم؟ خرافة ولا حقيقة؟",
+    "ytDescription": "لازم تمشي 10 آلاف خطوة في اليوم؟ هنشوف الدراسات والإرشادات الكندية بتقول إيه عن المشي وعدد الخطوات، في أقل من دقيقة.\n\nSummary: Do you need 10,000 steps a day? That number most likely comes from the name of a Japanese pedometer sold in 1965, not from a study. In a meta-analysis of 15 observational studies, the group walking a median of about 5,800 steps a day had about 40% lower (relative) risk of death than the group walking about 3,600. In that analysis, risk kept falling up to roughly 6,000 to 8,000 steps a day for people 60 and older and 8,000 to 10,000 for people under 60, and then levelled off. This is an association, not proof of cause. The Canadian guidelines set the target in minutes per week (at least 150 minutes of moderate to vigorous activity for adults 18 to 64), not in steps.\n\nالمقدّم وصوته في الفيديو ده معمولين بالذكاء الاصطناعي (AI) — نسخة رقمية من د. أحمد عوض.\nThe presenter and voice in this video are AI-generated (a digital likeness of Dr. Ahmed Awad).\n\nالدراسات اللي في التحليل ده اتعملت في دول عالية الدخل، والمشاركين فيها متطوعين أغلبهم من البيض ومش من مجموعات مرضى، فالأرقام وصف لمجموعات مش هدف شخصي.\n\nالمصادر:\n- Lee IM et al., Association of Step Volume and Intensity With All-Cause Mortality in Older Women, JAMA Internal Medicine 2019: https://pmc.ncbi.nlm.nih.gov/articles/PMC6547157/\n- Paluch AE et al., Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts, The Lancet Public Health 2022: https://pubmed.ncbi.nlm.nih.gov/35247352/\n- Canadian 24-Hour Movement Guidelines for Adults 18-64 years, Canadian Society for Exercise Physiology (CSEP): https://csepguidelines.ca/adults-18-64/\n\nالمعلومات دي عامة للتوعية، ومش بديل عن الكشف أو الاستشارة الطبية.\nد. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)\n\n#المشي #الصحة #خرافة_ولا_حقيقة #Shorts",
+    "instagram": "لازم تمشي 10 آلاف خطوة كل يوم؟ خرافة.. الرقم ده غالبًا أصله اسم جهاز، مش دراسة.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nفي دراسات رصدية، خطر الوفاة كان أقل بحوالي 40% (نسبيًا) عند اللي بيمشوا حوالي 5800 خطوة في اليوم، مقارنة باللي بيمشوا حوالي 3600. والخطر بيقل لحد حوالي 6 لـ 8 آلاف خطوة من الستين فأكتر، و8 لـ 10 آلاف تحت الستين، وبعدها الفايدة مبتزيدش في التحليل ده. ده ارتباط، مش إثبات سبب.\n\nوالإرشادات الكندية للبالغين من 18 لـ 64 سنة بتتكلم بالدقايق: على الأقل 150 دقيقة في الأسبوع نشاط متوسط لشديد، وأي تقدّم ناحية الهدف ليه فايدة.\n\nاسأل دكتورك: كام دقيقة حركة في الأسبوع تناسب حالتي؟\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n\nالمصادر: Paluch وآخرين، Lancet Public Health 2022؛ Lee وآخرين، JAMA Internal Medicine 2019؛ الإرشادات الكندية للحركة على مدار 24 ساعة (CSEP، 2020).\n\n#المشي #الصحة #خطوات #خرافة_ولا_حقيقة",
+    "tiktok": "لازم تمشي 10 آلاف خطوة كل يوم؟ خرافة.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\nالرقم ده غالبًا أصله اسم جهاز، مش دراسة. وفي دراسات رصدية: حوالي 5800 خطوة في اليوم مرتبطة بخطر وفاة أقل بحوالي 40% (نسبيًا) من حوالي 3600. ده ارتباط، مش إثبات سبب.\nاسأل دكتورك: كام دقيقة حركة في الأسبوع تناسب حالتي؟\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n#المشي #الصحة #خطوات #خرافة_ولا_حقيقة",
+    "facebook": "سمعت إن لازم تمشي 10 آلاف خطوة كل يوم؟ خرافة.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nالرقم ده غالبًا أصله اسم عدّاد خطوات ياباني من سنة 1965، مش دراسة. في دراسات رصدية، خطر الوفاة كان أقل بحوالي 40% (نسبيًا) عند اللي بيمشوا حوالي 5800 خطوة في اليوم مقارنة باللي بيمشوا حوالي 3600. ده ارتباط، مش إثبات سبب. والإرشادات الكندية للبالغين من 18 لـ 64 سنة بتتكلم بالدقايق: على الأقل 150 دقيقة في الأسبوع نشاط متوسط لشديد.\n\nاسأل دكتورك: كام دقيقة حركة في الأسبوع تناسب حالتي؟\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n\n#المشي #الصحة #خطوات"
+  },
+  "claims": [
+    {
+      "claim": "The goal of 10,000 steps a day most likely derives from the trade name of a pedometer sold in Japan in 1965 (the device name translates to '10,000 steps meter'); the origin is described as unclear and the number has limited scientific basis. The script keeps the hedge 'غالبًا' / 'على الأرجح' and names no company.",
+      "source": "Lee IM et al., Association of Step Volume and Intensity With All-Cause Mortality in Older Women. JAMA Internal Medicine 2019 (PMID 31141585). PMC page opened in Review 2: 'the origin of the goal of 10 000 steps per day is unclear. It likely derives from the trade name of a pedometer sold in 1965 by Yamasa Clock and Instrument Company in Japan called Manpo-kei, which translates to \"10 000 steps meter\"'; abstract: 'this number has limited scientific basis'.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6547157/",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "There is little evidence to support the 10,000 steps per day recommendation; the goal is not based on evidence and originates from a marketing campaign in Japan. Supports 'مش دراسة' and the verdict that 10,000 is not required (it does not say 10,000 is useless).",
+      "source": "Paluch AE et al., Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. The Lancet Public Health 2022 (PMID 35247352). PMC full text opened in Review 2: abstract 'there is little evidence to support this recommendation'; Introduction 'it is not based on evidence, but instead originates from a marketing campaign in Japan'.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289978/",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Meta-analysis of 15 studies (47,471 adults, 3,013 deaths, median follow-up 7.1 years): the group with median about 5,800 steps a day (5,801) had an adjusted hazard ratio for all-cause mortality of 0.60 (95% CI 0.51-0.71), i.e. about 40% lower (a relative figure), than the lowest group with median about 3,600 steps a day (3,553). Shown on screen as 'نسبي' (relative).",
+      "source": "Paluch AE et al., Lancet Public Health 2022 (PMID 35247352). PMC full text opened in Review 2: 'Quartile median steps per day were 3553 for quartile 1, 5801 for quartile 2 ... the adjusted HR for all-cause mortality was 0.60 (95% CI 0.51-0.71) for quartile 2'; '47 471 adults, among whom there were 3013 deaths ... over a median follow-up of 7.1 years'.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35247352/",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "These step studies are observational: they show an association, and causal inference cannot be made (residual confounding and reverse causality may remain). Said aloud as 'دراسات رصدية' and shown large on screen as 'ارتباط مش إثبات سبب'.",
+      "source": "Paluch AE et al., Lancet Public Health 2022. PMC full text opened in Review 2, Limitations: 'The data are derived from observational studies; therefore, causal inferences cannot be made ... residual confounding and reverse causality might still be present.' Interpretation: 'was associated with a progressively lower risk'.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289978/",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "In this analysis, risk of death fell progressively with more steps per day up to about 6,000-8,000 steps in adults aged 60 and older, and up to about 8,000-10,000 steps in adults younger than 60; the hazard ratio plateaus after that (age interaction p=0.012). The Short scopes this with 'في التحليل ده' and does not say more steps are useless: in the same paper the quartile medians 7,842 and 10,901 had HR 0.55 and 0.47 versus the lowest quartile, and 'we did not find that high step volumes were associated with increased risk of mortality'. 10,000 sits inside the under-60 zone and is never marked as useless.",
+      "source": "Paluch AE et al., Lancet Public Health 2022 (PMID 35247352). PMC full text opened in Review 2: 'There was a significant interaction (p=0.012) by age group ... The number of daily steps at which the HR for mortality plateaus among adults aged 60 years and older was approximately 6000-8000 steps per day and among adults younger than 60 years was approximately 8000-10 000 steps per day'; quartile HRs 0.60 / 0.55 / 0.47 with medians 5801 / 7842 / 10 901.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289978/",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "The Canadian 24-Hour Movement Guidelines for adults 18-64 set the physical activity target in minutes: at least 150 minutes per week of moderate to vigorous aerobic physical activity. The adult page gives no step-count target. The spoken line says 'على الأقل' (at least); the on-screen text and the Facebook caption add the 18-64 age band and 'moderate to vigorous'.",
+      "source": "Canadian 24-Hour Movement Guidelines: Adults 18-64 years, Canadian Society for Exercise Physiology (CSEP), 2020. CSEP page opened in Review 2: 'Moderate to vigorous aerobic physical activities such that there is an accumulation of at least 150 minutes per week'; no step target on the page. Full guideline citation (not re-opened in Review 2): Ross R et al., Appl Physiol Nutr Metab 2020;45(10 Suppl 2):S57-S102, PMID 33054332.",
+      "url": "https://csepguidelines.ca/adults-18-64/",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Under the Canadian guidelines, progressing toward any of the targets gives some health benefits, so partial progress still counts.",
+      "source": "Canadian 24-Hour Movement Guidelines: Adults 18-64 years, CSEP, 2020. CSEP page opened in Review 2: 'Progressing towards any of these targets will result in some health benefits.'",
+      "url": "https://csepguidelines.ca/adults-18-64/",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Applicability (YouTube description only): the included studies were all in high-income countries, and participants were volunteers primarily among White populations, restricting generalisability; eligibility was limited to non-patient populations. The description therefore says the numbers describe groups, not a personal target.",
+      "source": "Paluch AE et al., Lancet Public Health 2022. PMC full text opened in Review 2, Limitations: 'All included studies were in high-income countries and participants were volunteers primarily among White populations, restricting generalisability of the findings'; Methods: 'adult participants (aged >=18 years), and non-patient populations'.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289978/",
+      "status": "VERIFIED"
+    }
+  ],
+  "openChecks": [
+    "Non-blocking, production QA: check every exported frame for invented text, labels or brand marks on the flat pedometer, calendar, doctor-icon and chart graphics, and for any phone, app screen, watch or logo. The number 10,000 must never carry a strike-through, X or red tint in any frame (the red 'خرافة' stamp lands on the word 'لازم؟' only).",
+    "Non-blocking, production QA: the beat 3 banner 'دراسات رصدية: ارتباط مش إثبات سبب' must appear with the 40% bracket at about 17.5 s and stay at full size to the end of the beat (at least 2 seconds, planned about 4.5 s). The bars must be drawn from zero, to scale, and labelled as group medians per day, not a personal target. Number ranges are typed with 'إلى' and must read in the right order in the right-to-left layout.",
+    "Non-blocking, production QA: listen to the test render of the avatar voice for the spelled numbers in beats 2, 3, 4 and 5 (ألف وتسعمية وخمسة وستين، خمستاشر، خمسة آلاف وتمنمية، تلاتة آلاف وستمية، أربعين في المية، ستة لتمانية آلاف، تمانية لعشرة آلاف، مية وخمسين) and for the un-vowelled 'بيتباع' (it must be read 'is sold', not 'following'). Beat 3 is 27 words in 11 s (2.45 words per second): if the voice runs fast, extend the beat rather than cut a number.",
+    "Non-blocking, upload step: switch on each platform's own AI / synthetic-content label for YouTube, TikTok, Instagram and Facebook; the current name and location of each setting was not checked in this pass.",
+    "Deliberately not used: the 2025 Lancet Public Health meta-analysis (Ding et al., PMID 40713949), because a correction exists (PMID 40883040) whose text was not opened, and Banach et al. 2023 (PMID 37555441). The medical review reports that these papers put the benefit curve differently (Banach 'more the better'; Ding inflection around 5,000-7,000 steps, with 10,000 still a viable target for more active people); the editor did not open them. That is why the plateau is spoken and written as 'في التحليل ده' and never as a general rule. Australia's 2026 guidelines reportedly include a step figure, so the Short says 'الإرشادات الكندية' only and never says no guideline uses steps.",
+    "Applicability note, applied in Review 2: the cohorts were high-income-country, mostly White volunteers in non-patient populations; the YouTube description now says so in one line, and no spoken line tells the viewer that a number applies to them personally."
+  ],
+  "changesFromDraft": [
+    "Beat 3 spoken: added 'في اليوم' after the first figure so the Arabic matches the English caption (fact-check: unit missing).",
+    "Beat 3 spoken: added 'رصدية' ('تحليل لـ15 دراسة رصدية') so the observational caveat is said aloud, and the English caption now says 'observational'. Also dropped 'عندهم' to keep the beat inside its time.",
+    "Beat 3 on-screen and visual: the caveat 'دراسات رصدية: ارتباط مش إثبات سبب' is now a large banner shown for at least 2 seconds, not small footer text. The bars are labelled as group medians per day. The '40%' figure is unchanged.",
+    "Beat 2 on-screen: added the hedge, now 'الأصل غالباً: اسم جهاز ياباني (1965)', to match the spoken 'غالباً'.",
+    "Beat 4 spoken: replaced the ambiguous 'بتثبت' with 'مبتزيدش' ('وبعدها الفايدة مبتزيدش'); the English caption says 'stops growing'. Trimmed the connector 'و' before 'الخطر' and shortened the opening, keeping all four numbers.",
+    "Beat 4 on-screen: now '60 فأكتر' and 'أقل من 60' to match the paper's groups (60 and older, younger than 60). The visual shows risk falling and flattening and keeps 10,000 inside the under-60 zone, so nothing says 10,000 is useless.",
+    "Beat 5 spoken and caption: added 'على الأقل' before 150 minutes ('at least 150 minutes a week'); the on-screen text matches. Kept the 18-64 label and the 'any progress has some benefit' line.",
+    "Beat 1 and the hook: kept 'خرافة' tied to 'لازم' (not required), as the fact-checker advised; the title and every visual avoid saying 10,000 is bad. The first-frame prop changed from a hand-held phone to a plain paper card with a generic graphic (CPSA brand caution: no phone, app, watch or logo).",
+    "Disclaimer footer 'معلومة عامة، مش بديل لكلام طبيبك' now runs from Beat 5 through the end card (it was only on Beat 5). Still exactly one call to action: 'ابعته لحد في عيلتك'.",
+    "Re-timed: 93 spoken Arabic words over 41 seconds (about 2.27 words per second; the draft was 90 words over 40 s). Beats are 0-4, 4-10, 10-19, 19-28, 28-37, 37-41. Hook is 8 words spoken and 3 words on screen.",
+    "Claims table rebuilt, one row per claim now in the script, with an added row for the observational caveat. The PubMed records for Paluch 2022, Lee 2019 and the Canadian guideline, and the CSEP page, were re-opened in this task.",
+    "Nothing from the fact-checker was rejected or left unapplied. Nothing reinstated: the 2025 Ding figures stay out; there were no UNVERIFIED or WRONG claims.",
+    "Review 2: Beat 4 scope fix (medical FIX): 'وبعدها الفايدة مبتزيدش' became 'وبعدها الفايدة مبتزيدش في التحليل ده', with captionEn 'after that, in this analysis, the benefit stops growing' and a typed note 'بعدها المنحنى بيسطح (في التحليل ده)'. The same scope and 'ده ارتباط، مش إثبات سبب' are in the Instagram caption. Beat 4 also says 'من الستين فأكتر' (60 and older, as in the paper) instead of 'فوق الستين'.",
+    "Review 2: Facebook caption (medical FIX): now says 'للبالغين من 18 لـ 64 سنة' and 'نشاط متوسط لشديد' for the 150 minutes, and carries 'ده ارتباط، مش إثبات سبب' after the 40% figure.",
+    "Review 2: Hook visual and on-screen text (medical FIX plus editorial): the first frame is now a full-frame typed number '10,000' with the word 'لازم؟' above it; no paper-card prop and no X over the number. The red 'خرافة' stamp lands on the word 'لازم؟' only. On-screen text is 'لازم 10,000 خطوة؟ خرافة' (4 words), so a screenshot no longer reads '10,000 steps is a myth'.",
+    "Review 2: Relative risk (medical NIT): the beat 3 bracket and on-screen card read 'خطر الوفاة أقل بحوالي 40% (نسبي)'; captions and the YouTube summary say the 40% is relative.",
+    "Review 2: Beat 2 source line 'Lee et al., JAMA Intern Med 2019' added to the visual; YouTube description gets one applicability line (high-income countries, volunteers mostly White, non-patient groups; numbers describe groups, not a personal target), taken from the Paluch limitations.",
+    "Review 2: Titles: ytTitle and titleAr now start with 'لازم' ('لازم 10 آلاف خطوة في اليوم؟ خرافة ولا حقيقة؟'), matching the hook. The hook itself uses the single word 'خرافة', not the full series phrase.",
+    "Review 2: Language fixes: 'غالبًا' spelled with the series spelling; 'اتباع' replaced by 'كان بيتباع'; every spoken number spelled in Egyptian words (عشرة آلاف، ألف وتسعمية وخمسة وستين، خمستاشر، خمسة آلاف وتمنمية، تلاتة آلاف وستمية، أربعين في المية، ستة لتمانية آلاف، تمانية لعشرة آلاف، مية وخمسين); on-screen text uses 'حوالي' instead of '≈', 'إلى' instead of the en dash, '//' between cards, and no diacritics; captionEn split into short cues at ' // '. The Instagram emoji is removed.",
+    "Review 2: Timing: spelling the numbers made beats 2 and 3 longer, so the Short is 44 s (was 41 s). Beats are 0-4, 4-11, 11-22, 22-31, 31-40, 40-44 at 2.00, 2.43, 2.45, 2.44, 2.44 and 2.25 spoken words per second. Hook is 8 words spoken and 4 words on screen. No trim applied (S05 is not a trim pack).",
+    "Review 2: Call to action: 'ابعته لحد في عيلتك فاكر إن 10 آلاف أو مفيش' is replaced by one doctor question as the last spoken line, 'اسأل دكتورك: كام دقيقة حركة في الأسبوع تناسب حالتي؟', matching the 150-minutes message and the batch rule (CPSA share-bait concern). The same single question ends every caption; no second call to action remains.",
+    "Review 2: AI-presenter disclosure added: on-screen tag 'مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice' for the whole video (beat 1 visual); Arabic and English lines in the YouTube description after the English summary; short Arabic line directly after the hook line in Instagram, TikTok and Facebook.",
+    "Review 2: Footer and credential: one standard footer 'معلومات عامة للتثقيف، مش بديل لدكتورك' on screen from the first frame to the last (the medical NIT asked for 0 s); credential lower third only in the last 4 seconds (40-44 s); credential is in the YouTube description only. No emergency line (S05 is not an emergency-adjacent pack).",
+    "Review 2: Captions rebuilt: Instagram first line is a complete hook under 125 characters, then the AI line, a source line, 4 hashtags, no emoji; TikTok 4 hashtags; Facebook 3 hashtags; #Shorts only in the YouTube description; no 'full video' claim.",
+    "Review 2: Visual notes rewritten in English for the AI avatar (calm, hands still, speaking to camera); the paper card is gone, the pedometer, calendar, curve and chart are flat animated graphics with typed text only; the beat 3 banner now appears with the 40% bracket at about 17.5 s and stays to the end of the beat.",
+    "Review 2: Claims rebuilt after opening the Paluch and Lee PMC pages and the CSEP page in this pass; the plateau claim is rescoped ('in this analysis'), the 40% claim says relative, and a new applicability row was added. Removed: the unscoped plateau wording. openChecks rewritten: edit-stage checks became non-blocking production QA; the Ding 2025 and Banach 2023 note was extended to explain the 'في التحليل ده' scope.",
+    "Review 2: filmingNote rewritten as the AI-avatar production note (no live-filming instructions).",
+    "Review 2 (repair): English caption reading speed, beat 6: captionEn 'Ask your doctor: how many minutes of activity a week are right for me?' (70 characters in 4 s, 17.5 cps) became 'Ask your doctor: how many weekly minutes of activity suit me?' (61 characters, about 15 cps). Arabic spoken line and on-screen text unchanged.",
+    "Review 2 (repair): English caption reading speed, beat 4: captionEn trimmed to 'Risk fell until about 6,000 to 8,000 steps for people 60 and older, // and 8,000 to 10,000 under 60.. then, in this analysis, the benefit stops growing.' (cues of 67 and 81 characters, 149 in 9 s, about 16.6 cps, down from 162 characters, 18 cps). The medical scope phrase 'in this analysis' is kept; spoken Arabic, numbers and age groups unchanged.",
+    "Review 2 (repair): YouTube description applicability line now says 'الدراسات اللي في التحليل ده' instead of 'الدراسات دي كلها', so it is limited to the Paluch analysis whose limitation text supports it (the Lee cohort was not checked for it). No new claim; the claim row is unchanged.",
+    "Review 2 (repair): The older pre-Review-2 lines above (for example 'الأصل غالباً', the paper card, 41 s, the old footer, 'ابعته لحد في عيلتك') are superseded by the Review 2 lines and describe earlier drafts, not the final pack."
+  ],
+  "filmingNote": "AI-avatar production note. Dr. Ahmed is an AI avatar with a generated voice: waist-up, vertical 9:16, plain background, speaking to camera, calm, hands still. He does not hold, point at or touch anything, and no nod or expression is requested; the earlier hand-held paper card with an X is gone. The first frame is graphic-first: the typed number '10,000' fills the frame with the word 'لازم؟' above it, and he sits in a small inset at the lower left. The red 'خرافة' stamp lands on the word 'لازم؟' only; the number 10,000 is never crossed out, struck through or tinted red in any frame. Every object is an animated flat graphic placed beside or over him: the generic pedometer drawing (no logo, no company name, no printed text), the exact typed two-bar chart drawn from zero and to scale (group medians about 3,600 and about 5,800 steps a day), the 40% bracket marked 'نسبي', the large banner 'دراسات رصدية: ارتباط مش إثبات سبب' (appears with the bracket at about 17.5 s and stays to the end of beat 3), the risk curve with the two age zones and the note 'في التحليل ده', the weekly calendar strip with '150 دقيقة', and the closing question card. All text is typed overlay: no generated text on any icon, no real product, no brand, no logo, no phone, app screen or watch, no patient. Number ranges use the word 'إلى', never an en dash. Check each exported frame for invented text or brand marks before upload. Spoken Arabic is Egyptian colloquial with no Latin-script words and no digits; read 'غالبًا' and 'بيتباع' clearly and let the voice say the spelled numbers naturally. Always on screen: from frame one the small tag 'مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice' and the footer 'معلومات عامة للتثقيف، مش بديل لدكتورك', both outside the right 15% and bottom 22% platform UI zones. No emergency line (not an emergency-adjacent topic). Credential lower third exactly 'د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)' in the last 4 seconds only (40 to 44 s). One call to action only, as the last spoken line: the doctor question. No clinic name, booking text, phone number, URL, QR code or handle anywhere. Switch on each platform's AI / synthetic-content label at upload."
+}

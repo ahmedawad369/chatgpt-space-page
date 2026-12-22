@@ -1,0 +1,187 @@
+{
+  "id": "S09",
+  "series": "qa",
+  "status": "READY",
+  "titleAr": "ضغطك بقى طبيعي وإنت واخد الدوا.. تبطّله؟",
+  "titleEn": "Blood pressure is normal now: can I stop my medicine?",
+  "targetSeconds": 30,
+  "hook": {
+    "screen": "Dr. Ahmed's AI avatar alone to camera, waist-up, calm, hands still, plain neutral background. No props and no icons in the first frame. Big typed hook text at the top; the small AI tag stays on screen for the whole video.",
+    "spoken": "ضغطك بقى طبيعي وإنت واخد الدوا.. تبطّله؟",
+    "onScreen": "الضغط طبيعي.. تبطل الدوا؟"
+  },
+  "beats": [
+    {
+      "start": 0,
+      "end": 3,
+      "spokenAr": "ضغطك بقى طبيعي وإنت واخد الدوا.. تبطّله؟",
+      "captionEn": "Blood pressure is normal on your medicine… stop it?",
+      "onScreen": "الضغط طبيعي.. تبطل الدوا؟",
+      "visual": "First frame is the doctor alone, with no props and no icons: Dr. Ahmed's AI avatar speaks to camera, waist-up, calm, hands still, plain neutral background. Big typed hook text at the top: الضغط طبيعي.. تبطل الدوا؟ Small steady tag for the whole video, placed outside the right 15% and bottom 22% platform UI zones, Arabic and English on one line: مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice."
+    },
+    {
+      "start": 3,
+      "end": 11,
+      "spokenAr": "الجواب باختصار: ماينفعش توقف الدوا من غير ما تكلم دكتورك.. الرقم الطبيعي غالباً معناه إن الدوا شغال.",
+      "captionEn": "Short answer: it's not OK to stop the medicine without talking to your doctor… A normal number usually means it's working.",
+      "onScreen": "ماينفعش توقفه من غير دكتورك\nالرقم الطبيعي غالبا معناه إن الدوا شغال",
+      "visual": "Dr. Ahmed's AI avatar to camera, waist-up, calm, hands still. First the safety line types in as an overlay beside him; then a flat pill icon with a green tick slides in next to the second line. No patients, no brand names, no generated text. AI tag stays. Static footer, kept above the bottom 22% UI zone: معلومات عامة للتثقيف، مش بديل لدكتورك."
+    },
+    {
+      "start": 11,
+      "end": 15,
+      "spokenAr": "الضغط العالي حالة مزمنة.. ومعظم الناس مابتحسش بأي أعراض.",
+      "captionEn": "High blood pressure is long-term… most people feel no symptoms.",
+      "onScreen": "حالة مزمنة.. وغالبا من غير أعراض",
+      "visual": "Full-frame flat graphic: a timeline arrow stretches to the right with the typed label مزمنة, then a flat neutral face icon (generic, no text) with a small dashed symptom bubble that fades out. In the last second the avatar returns to camera, calm and still. AI tag stays. Static footer: معلومات عامة للتثقيف، مش بديل لدكتورك."
+    },
+    {
+      "start": 15,
+      "end": 19,
+      "spokenAr": "ولو الدوا اتوقف.. الضغط في العادة بيرجع يعلى تاني.",
+      "captionEn": "If the medicine is stopped… blood pressure usually goes back up.",
+      "onScreen": "الضغط في العادة بيرجع يعلى",
+      "visual": "Simple illustrative line graphic: a flat line that then rises, drawn as an arrow only, with a small typed label رسم توضيحي، مش بيانات حقيقية. No axis values, no numbers. The avatar in a small still inset. AI tag stays. Static footer: معلومات عامة للتثقيف، مش بديل لدكتورك."
+    },
+    {
+      "start": 19,
+      "end": 24,
+      "spokenAr": "في حالات معينة، الدكتور ممكن يقلل الدوا أو يوقفه.. بخطة ومتابعة للضغط.",
+      "captionEn": "In certain cases, the doctor may lower or stop it… with a plan and BP follow-up.",
+      "onScreen": "أي تغيير: بخطة ومتابعة\nأمان وقف الدوا مش معروف لناس خطورتهم القلبية عالية",
+      "visual": "Dr. Ahmed's AI avatar to camera, calm and warm, hands still. A flat calendar icon with a check-in mark animates in beside the first typed line; the second typed line is a smaller static note under it. No patients, no numbers. AI tag stays. Static footer: معلومات عامة للتثقيف، مش بديل لدكتورك."
+    },
+    {
+      "start": 24,
+      "end": 30,
+      "spokenAr": "في الزيارة الجاية، اسأل دكتورك: هي خطة علاجي لسه مناسبة، وإزاي نتابع ضغطي؟",
+      "captionEn": "Next visit, ask your doctor: is my plan still right for me, and how do we track my blood pressure?",
+      "onScreen": "اسأل دكتورك: خطة علاجي لسه مناسبة؟\nوإزاي نتابع ضغطي؟",
+      "visual": "Dr. Ahmed's AI avatar to camera, waist-up, calm and warm, hands still; the typed question card sits beside him. For the last 4 seconds only, a lower third with the credentials exactly: د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP). Static footer and emergency line, all kept above the bottom 22% UI zone and left of the right 15%: معلومات عامة للتثقيف، مش بديل لدكتورك. الإسعاف: 123 (مصر) / 911 (كندا وأمريكا). AI tag stays. No logo, no clinic name, no contact details, no second call to action."
+    }
+  ],
+  "claims": [
+    {
+      "claim": "A normal blood pressure number while on treatment means the medicine is working (script hedges with 'غالباً').",
+      "source": "Managing your blood pressure: Take action to reduce your risk (patient booklet, V2.0, p.11), Heart & Stroke (Heart and Stroke Foundation of Canada), 2026",
+      "url": "https://www.heartandstroke.ca/-/media/1-stroke-best-practices/resources/patient-resources/hi-f20-blood-pressure-booklet-en-v3",
+      "status": "VERIFIED (reopened in Review 2: PDF text p.11 'Keep taking it even when your numbers return to normal — this means the medication is working.')"
+    },
+    {
+      "claim": "Do not stop blood pressure medicine without talking to your healthcare provider (the Short says 'دكتورك' only).",
+      "source": "Managing your blood pressure: Take action to reduce your risk (patient booklet, V2.0, p.11), Heart & Stroke (Heart and Stroke Foundation of Canada), 2026",
+      "url": "https://www.heartandstroke.ca/-/media/1-stroke-best-practices/resources/patient-resources/hi-f20-blood-pressure-booklet-en-v3",
+      "status": "VERIFIED (reopened in Review 2: PDF text p.11 'Don't stop taking medications without talking to your healthcare provider.'; attribution corrected, the 'or pharmacist' wording belongs to the CDC row)"
+    },
+    {
+      "claim": "Do not stop blood pressure medicine without talking to your health care team or pharmacist first (second source; the Short names the doctor only).",
+      "source": "Managing High Blood Pressure (Living With), CDC (US Centers for Disease Control and Prevention), reviewed October 13, 2026",
+      "url": "https://www.cdc.gov/high-blood-pressure/living-with/index.html",
+      "status": "VERIFIED (reopened in Review 2: 'Do not stop taking it without talking to your health care team or pharmacist first.')"
+    },
+    {
+      "claim": "Managing blood pressure is a lifelong commitment, and you may have to take medication for the rest of your life (script says only 'حالة مزمنة', a long-term condition).",
+      "source": "Managing High Blood Pressure Medications, American Heart Association, last reviewed Aug 14, 2025",
+      "url": "https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/managing-high-blood-pressure-medications",
+      "status": "VERIFIED (reopened in Review 2: 'Managing blood pressure is a lifelong commitment.' and 'You may have to take medication for the rest of your life.')"
+    },
+    {
+      "claim": "Managing high blood pressure is an ongoing process (second source for the long-term wording).",
+      "source": "Managing High Blood Pressure (Living With), CDC (US Centers for Disease Control and Prevention), reviewed October 13, 2026",
+      "url": "https://www.cdc.gov/high-blood-pressure/living-with/index.html",
+      "status": "VERIFIED (reopened in Review 2: 'Managing high blood pressure is an ongoing process.')"
+    },
+    {
+      "claim": "Blood pressure medicine is usually continued indefinitely (third source for the long-term wording).",
+      "source": "Withdrawal of antihypertensive medication: a systematic review (van der Wardt V, et al.), J Hypertens 2017;35(9):1742-1749, PMID 28486271, doi 10.1097/HJH.0000000000001405, PubMed / PMC5548513",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28486271/",
+      "status": "VERIFIED (reopened in Review 2: abstract and introduction 'Antihypertensive medication is usually continued indefinitely')"
+    },
+    {
+      "claim": "Most people with hypertension do not feel any symptoms.",
+      "source": "Hypertension (fact sheet), World Health Organization, 25 September 2025",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+      "status": "VERIFIED (reopened in Review 2: 'Most people with hypertension don't feel any symptoms.')"
+    },
+    {
+      "claim": "If the medicine is stopped, blood pressure goes back up (script softens to 'في العادة', usually). Secondary, licensed Healthwise content; the hedge is also backed by the review's conclusion that about three quarters of people attempting withdrawal returned to pressures that called for restarting treatment.",
+      "source": "High Blood Pressure: Care Instructions, MyHealth.Alberta.ca (Alberta Health Services), current as of July 31, 2024; plus Withdrawal of antihypertensive medication: a systematic review (van der Wardt V, et al.), J Hypertens 2017;35(9):1742-1749, PMID 28486271",
+      "url": "https://myhealth.alberta.ca/Health/aftercareinformation/pages/conditions.aspx?hwid=uh3886",
+      "status": "VERIFIED (reopened in Review 2: MyHealth.Alberta 'If you stop taking your medicine, your blood pressure will go back up.'; review Conclusion 'three quarters of patients attempting withdrawal will return to BPs that would indicate the need to offer restarting antihypertensive medication')"
+    },
+    {
+      "claim": "In certain cases a clinician may lower (down-titrate) or discontinue blood pressure medicines: 'successful lifestyle modification may allow for down-titration or discontinuation of medications in the future'. The Short says the doctor 'may' do this, with a plan and follow-up.",
+      "source": "Hypertension Canada guideline for the diagnosis and treatment of hypertension in adults in primary care (Goupil R, et al.), CMAJ 2025;197(20):E549-E564, PMID 40419299, Hypertension Canada",
+      "url": "https://hypertension.ca/guidelines/treatment",
+      "status": "VERIFIED (reopened in Review 2: guideline page sentence quoted above; citation checked on PubMed. The companion Can Fam Physician citation from the earlier draft was not opened and is no longer cited)"
+    },
+    {
+      "claim": "Prescribers can consider offering people with well-controlled hypertension a trial of withdrawal of treatment with subsequent regular blood pressure monitoring; stopping medication does not mean an end to monitoring (the review authors' recommendation).",
+      "source": "Withdrawal of antihypertensive medication: a systematic review (van der Wardt V, et al.), J Hypertens 2017;35(9):1742-1749, PMID 28486271, doi 10.1097/HJH.0000000000001405, PubMed / PMC5548513",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28486271/",
+      "status": "VERIFIED (reopened in Review 2: abstract last sentence; Conclusion 'stopping medication does not mean an end to monitoring')"
+    },
+    {
+      "claim": "Most studies in the 2017 review included middle-aged and early older people and excluded those who had cerebrovascular or cardiovascular events, so findings may not generalize to people at high vascular risk; the safety of withdrawal is not known for people at high cardiovascular risk. Used on screen (beat 5) and in the descriptions as a safety hedge.",
+      "source": "Withdrawal of antihypertensive medication: a systematic review (van der Wardt V, et al.), J Hypertens 2017;35(9):1742-1749, PMID 28486271, doi 10.1097/HJH.0000000000001405, PubMed / PMC5548513",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5548513",
+      "status": "VERIFIED (opened in Review 2: Discussion 'Most studies in this review included middle-aged and early older people and excluded those who had cerebrovascular or cardiovascular events...' and Conclusion 'the safety of this approach is not known for people at high cardiovascular risk')"
+    },
+    {
+      "claim": "Report side effects to your healthcare provider; if medicine has been stopped, regular blood pressure monitoring continues (description safety line; no symptom named).",
+      "source": "Managing your blood pressure: Take action to reduce your risk (patient booklet, V2.0, p.11), Heart & Stroke (Heart and Stroke Foundation of Canada), 2026; plus Withdrawal of antihypertensive medication: a systematic review (van der Wardt V, et al.), J Hypertens 2017;35(9):1742-1749, PMID 28486271",
+      "url": "https://www.heartandstroke.ca/-/media/1-stroke-best-practices/resources/patient-resources/hi-f20-blood-pressure-booklet-en-v3",
+      "status": "VERIFIED (opened in Review 2: H&S p.11 'Report side effects to your healthcare provider.'; review Conclusion 'stopping medication does not mean an end to monitoring')"
+    },
+    {
+      "claim": "Call the emergency number for heart attack or stroke signs; examples used in the descriptions: chest pain or pressure, sudden trouble speaking.",
+      "source": "High Blood Pressure: Care Instructions, MyHealth.Alberta.ca (Alberta Health Services), current as of July 31, 2024",
+      "url": "https://myhealth.alberta.ca/Health/aftercareinformation/pages/conditions.aspx?hwid=uh3886",
+      "status": "VERIFIED (opened in Review 2: 'Call 911 anytime you think you may need emergency care'; heart attack sign 'Chest pain or pressure, or a strange feeling in the chest'; stroke sign 'Sudden trouble speaking')"
+    },
+    {
+      "claim": "Emergency numbers: 123 is the ambulance number in Egypt; 911 is the emergency number in Canada and the United States.",
+      "source": "List of emergency telephone numbers, Wikipedia (secondary source; no government page opened)",
+      "url": "https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers",
+      "status": "VERIFIED (secondary source opened in Review 2: Egypt ambulance '123'; Canada and United States '911')"
+    }
+  ],
+  "captions": {
+    "ytTitle": "دوا الضغط: ضغطك بقى طبيعي، تبطله؟",
+    "ytDescription": "دوا الضغط: لو ضغطك بقى طبيعي وإنت واخده، ده غالباً معناه إن الدوا شغال. إيه الجواب باختصار، وإمتى الدكتور ممكن يقلل الدوا أو يوقفه؟\n\nSummary: a normal blood pressure reading on treatment usually means the medicine is working; stopping it is a decision to make with your own doctor.\nالمقدّم وصوته في الفيديو ده معمولين بالذكاء الاصطناعي (AI) — نسخة رقمية من د. أحمد عوض.\nThe presenter and voice in this video are AI-generated (a digital likeness of Dr. Ahmed Awad).\n\nعن وقف الدوا: في حالات معينة الدكتور ممكن يقلل الدوا أو يوقفه، بخطة ومتابعة للضغط. مراجعة منهجية سنة 2017 (J Hypertens) بتقول إن وقف الدوا مش معناه إن المتابعة تقف. المراجعة قديمة (البحث اتعمل لحد أبريل 2015)، وكتير من دراساتها صغيرة، وأغلبها استبعد ناس عندهم سكتة أو أزمة قلبية سابقة، وأمان وقف الدوا مش معروف لناس خطورتهم القلبية عالية.\n\nلو عندك أعراض جانبية من الدوا، أو لو وقفته فعلاً، الأمان إنك تكلم دكتورك وتتابع ضغطك بانتظام.\n\nلو عندك علامات أزمة قلبية أو سكتة دماغية (زي ألم أو ضغط في الصدر، أو صعوبة مفاجئة في الكلام)، اتصل بالإسعاف فوراً: 123 (مصر) / 911 (كندا وأمريكا)، أو رقم الطوارئ في بلدك.\n\nالمصادر:\n- Heart & Stroke: https://www.heartandstroke.ca/-/media/1-stroke-best-practices/resources/patient-resources/hi-f20-blood-pressure-booklet-en-v3\n- CDC: https://www.cdc.gov/high-blood-pressure/living-with/index.html\n- AHA: https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/managing-high-blood-pressure-medications\n- WHO: https://www.who.int/news-room/fact-sheets/detail/hypertension\n- Hypertension Canada (CMAJ 2025;197(20):E549-E564): https://hypertension.ca/guidelines/treatment\n- MyHealth.Alberta.ca: https://myhealth.alberta.ca/Health/aftercareinformation/pages/conditions.aspx?hwid=uh3886\n- J Hypertens 2017 (PubMed): https://pubmed.ncbi.nlm.nih.gov/28486271/\n\nالمعلومات دي عامة للتوعية، ومش بديل عن الكشف أو الاستشارة الطبية.\nد. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP).\n\n#ضغط_الدم #دوا_الضغط #Shorts",
+    "instagram": "ضغطك بقى طبيعي وإنت واخد الدوا؟ ده غالباً معناه إن الدوا شغال.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nالضغط العالي حالة مزمنة، ومعظم الناس مابتحسش بأي أعراض. ولو الدوا اتوقف، الضغط في العادة بيرجع يعلى. وماينفعش توقف الدوا من غير ما تكلم دكتورك.\n\nوفي حالات معينة، الدكتور ممكن يقلل الدوا أو يوقفه، بخطة ومتابعة للضغط. مراجعة منهجية سنة 2017 (J Hypertens) بتقول إن وقف الدوا مش معناه إن المتابعة تقف. المراجعة قديمة (البحث اتعمل لحد أبريل 2015)، وكتير من دراساتها صغيرة، وأغلبها استبعد ناس عندهم سكتة أو أزمة قلبية سابقة، وأمان وقف الدوا مش معروف لناس خطورتهم القلبية عالية.\n\nلو عندك أعراض جانبية من الدوا، أو لو وقفته فعلاً، الأمان إنك تكلم دكتورك وتتابع ضغطك بانتظام.\n\nفي الزيارة الجاية، اسأل دكتورك: هي خطة علاجي لسه مناسبة، وإزاي نتابع ضغطي؟\n\nالمصادر: Heart & Stroke، CDC، AHA، WHO، Hypertension Canada، MyHealth.Alberta.ca، J Hypertens 2017.\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\nلو عندك علامات أزمة قلبية أو سكتة دماغية: الإسعاف 123 (مصر) / 911 (كندا وأمريكا)، أو رقم الطوارئ في بلدك.\n\n#ضغط_الدم #دوا_الضغط #صحة #توعية_صحية",
+    "tiktok": "دوا الضغط: ضغطك بقى طبيعي، تبطله؟\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\nالرقم الطبيعي غالباً معناه إن الدوا شغال. ماينفعش توقفه من غير دكتورك.\nاسأل دكتورك في الزيارة الجاية: هي خطة علاجي لسه مناسبة، وإزاي نتابع ضغطي؟\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\nلو عندك علامات أزمة قلبية أو سكتة دماغية: الإسعاف 123 (مصر) / 911 (كندا وأمريكا).\n#ضغط_الدم #دوا_الضغط #صحة #توعية_صحية",
+    "facebook": "ضغطك بقى طبيعي وإنت واخد الدوا.. تبطّله؟\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nالجواب باختصار: ماينفعش توقف الدوا من غير ما تكلم دكتورك. الرقم الطبيعي غالباً معناه إن الدوا شغال، والضغط في العادة بيرجع يعلى لو الدوا اتوقف.\n\nوفي حالات معينة، الدكتور ممكن يقلل الدوا أو يوقفه، بخطة ومتابعة للضغط. أمان وقف الدوا مش معروف لناس خطورتهم القلبية عالية.\n\nلو عندك أعراض جانبية من الدوا، أو لو وقفته فعلاً، الأمان إنك تكلم دكتورك وتتابع ضغطك بانتظام.\n\nفي الزيارة الجاية، اسأل دكتورك: هي خطة علاجي لسه مناسبة، وإزاي نتابع ضغطي؟\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\nلو عندك علامات أزمة قلبية أو سكتة دماغية: الإسعاف 123 (مصر) / 911 (كندا وأمريكا)، أو رقم الطوارئ في بلدك.\n\n#ضغط_الدم #دوا_الضغط #صحة"
+  },
+  "openChecks": [
+    "Production QC, non-blocking and batch-wide (not a content check): before upload, check every exported frame for generated text, logos, brand-like marks or readable digits on the avatar render and on the flat icons (pill with tick, timeline arrow, neutral face, calendar). The earlier monitor and pill-organizer props are gone: the first frame is the doctor alone and every object is a flat vector icon.",
+    "Upload step, non-blocking and batch-wide: set each platform's AI/synthetic-content label in the upload flow (check the current name of the setting in each app; the platform pages were not opened).",
+    "Currency note, non-blocking: the 1-in-4 figure from the 2017 van der Wardt review was removed from the Short and from every caption (trim and safety reasons). The review is now cited only for the monitoring recommendation and its own limits, which are stated in the descriptions and on screen. The medical reviewer found no newer pooled estimate and no 2026 guideline telling people to stop; re-check only if a pooled figure is added back."
+  ],
+  "changesFromDraft": [
+    "Beat 5 (claim 9, fact-check required): Arabic line now says 'بعد حوالي سنتين أو أكتر' and 'تحت حد العلاج اللي حددته كل دراسة' (each study's own threshold); added 'تقريباً'; dropped the script's own framing word 'بس'; English caption rewritten to mirror it. 1 in 4 is not presented as a prediction for any individual.",
+    "Beat 5 on-screen text and graphic (fact-check required): the on-screen line and the circle labels now state what the 1 in 4 stayed below (تحت حد العلاج, per study); the grey circles are labelled مش تحت الحد; source line adds 'دراسات قديمة'; a small note says it is a pooled figure, not a prediction.",
+    "Review limits moved into the post descriptions (fact-check required): 2017 review, studies from 1975 to 2013, many small, thresholds differ by study, pooled figure not an individual prediction. Added to YouTube description and Instagram caption.",
+    "Beat 2 (fact-check required): the safety line is now explicit and spoken: 'ماينفعش توقف الدوا من غير ما تكلم دكتورك أو الصيدلي'. It is worded as a statement, not an instruction to change a medicine. The older 'القرار ده مش بتاخده لوحدك' was dropped to save time. On-screen text now carries both the safety line and the 'غالباً = الدوا شغال' line.",
+    "Beat 1 visual (fact-check required): the home monitor no longer shows a normal-range reading; the display is blank or dashes with no readable digits, still tagged مثال توضيحي, so viewers are not taught a 'normal' range to compare their own numbers against.",
+    "Beat 6 (fact-check optional, applied): 'وساعات' changed to 'في حالات معينة' so it is not heard as common or as something to ask the doctor for.",
+    "Footer and descriptions (fact-check optional, applied): 123 is labelled الإسعاف (Egypt ambulance); a line was added to the YouTube description, Instagram and Facebook captions saying to call the emergency number for signs of a heart attack or stroke (no symptom list, since none was sourced).",
+    "Egyptian phrasing (fact-check optional, applied): 'بيرجع يطلع' changed to 'بيرجع يعلى تاني'; 'طويلة المدى' changed to 'مزمنة' (on-screen and graphic label to match).",
+    "Re-timed from 35 s to 40 s: 91 spoken words, about 2.3 words per second overall (hook 7 words, on-screen hook text 4 words). The explicit safety line and the per-study wording lengthened beats 2 and 5. One call to action only (ask your doctor or pharmacist).",
+    "Claims table rebuilt to the final script: 11 rows, all VERIFIED by the fact-check (row 9 with the required rewording applied). Nothing the fact-checker did not verify was added. The draft's hook candidates, leftOut list and complianceNotes are not carried into this final package; the hook is the draft's chosen hook with the monitor digits removed.",
+    "Review 2: Trim, 40 s to 30 s (editorial, batch rule for S09): the 1-in-4 pooled-review beat (old 19-30 s) was removed from speech, on-screen text, graphic and every caption. Reason: the statistic can be heard as 'a quarter of people can stop' in a Short whose message is 'do not stop'. The safety line, the 'usually goes back up' line and the 'plan and follow-up' line are kept. Beats re-timed 3/8/4/4/5/6 s.",
+    "Review 2: Medical FIX (population caveat on the 1-in-4 figure) applied by scope: the figure is gone everywhere, and the caveat's safety substance is kept as a stand-alone hedge. Beat 5 on-screen small line now reads 'أمان وقف الدوا مش معروف لناس خطورتهم القلبية عالية', and the YouTube, Instagram and Facebook text says most studies excluded people with a previous stroke or heart attack and that safety of stopping is not known for people at high cardiovascular risk (both statements checked in the open PMC full text).",
+    "Review 2: Medical NIT applied: beat 5 (old beat 6) spoken and caption now say the doctor 'ممكن يقلل الدوا أو يوقفه' / 'may lower or stop it', matching the Hypertension Canada 'may allow' wording.",
+    "Review 2: Pharmacist removed from the stopping-medicine line and the closing question (batch rule: default 'doctor'; pharmacist only for interactions or dispensing). Spoken, on-screen, English captions and all captions now say 'دكتورك' only.",
+    "Review 2: Closing line is now one concrete question tied to the topic: 'اسأل دكتورك: هي خطة علاجي لسه مناسبة، وإزاي نتابع ضغطي؟' It is the only call to action and the last spoken line; the last beat is 6 s so it is not rushed.",
+    "Review 2: Hook on-screen text aligned to the spoken second person and made diacritics-free: 'الضغط طبيعي.. تبطل الدوا؟' (4 words). Spoken hook unchanged (7 words). YouTube title made diacritics-free.",
+    "Review 2: Language fixes: beat 2 on-screen no longer uses '=' and keeps the hedge ('غالبا معناه إن الدوا شغال'); tanwin and shadda removed from on-screen text; 'الجواب المختصر' changed to 'الجواب باختصار'; every English caption shortened to about 17 characters per second or less and '..' replaced by one ellipsis character.",
+    "Review 2: Visuals rewritten for an AI avatar plus graphics: first frame is the doctor alone (no monitor, no pill organizer, no tag props); the pill, timeline, face and calendar are flat vector icons; the avatar only speaks to camera with still hands; no generated text. The beat 4 line graphic keeps its 'رسم توضيحي' label with no numbers.",
+    "Review 2: Standard batch items added: AI-presenter tag in beat 1 (steady for the whole video, outside the right 15% and bottom 22% UI zones); exact Arabic and English AI-disclosure lines in the YouTube description after the English summary; short Arabic AI line directly after the hook in Instagram, TikTok and Facebook; standard footer from beat 2 to the end; emergency line '123 (مصر) / 911 (كندا وأمريكا)' in the last beat; credential lower third in the last 4 seconds only, and in the YouTube description only (never in Instagram, TikTok or Facebook captions).",
+    "Review 2: Descriptions: the '1975 لـ 2013' range was dropped (it is only a peer reviewer's remark); the review is described as 'قديمة (البحث اتعمل لحد أبريل 2015)'. Added the emergency examples (chest pain or pressure, sudden trouble speaking) and 'or your country's emergency number'; the TikTok caption now also carries the emergency line.",
+    "Review 2: Added a generic safety-net line for viewers who already stopped or have side effects ('الأمان إنك تكلم دكتورك وتتابع ضغطك بانتظام') in the YouTube, Instagram and Facebook text; no symptom is named because none was opened in a source.",
+    "Review 2: Claims table rebuilt: the 1-in-4 row removed; the pharmacist/provider attribution fixed (Heart & Stroke says 'healthcare provider', CDC adds 'pharmacist'); Hypertension Canada row cites CMAJ 2025;197(20):E549-E564 only; new rows for the population caveat, side effects and monitoring, emergency signs and emergency numbers. Every row was opened in this pass.",
+    "Review 2: filmingNote rewritten as the AI-avatar production note (avatar speaks to camera only; every object is a graphic; tag, footer, credential and emergency placement)."
+  ],
+  "filmingNote": "AI-avatar production note. Dr. Ahmed's AI avatar only speaks to camera: waist-up, calm and warm, hands still, plain neutral background; no props, no pointing, no nodding or requested expressions, no patients, no place that identifies anyone. First frame: the avatar alone with the big typed hook text, no icons. Every other object is an animated graphic placed beside or over him: flat vector icons (pill with green tick, timeline arrow, neutral face with dashed bubble, calendar with check-in mark), a flat-then-rising line arrow with the typed label رسم توضيحي، مش بيانات حقيقية and no axis values, and typed Arabic overlays only. No generated text, no logos or brand names, no readable digits on any icon. On screen: the small tag 'مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice' for the whole video, outside the right 15% and bottom 22% platform UI zones; the standard footer 'معلومات عامة للتثقيف، مش بديل لدكتورك' from beat 2 to the end; in the last beat only, the credential lower third exactly 'د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)' for the last 4 seconds, plus the emergency line 'الإسعاف: 123 (مصر) / 911 (كندا وأمريكا)'. Voice: Egyptian colloquial, calm, about 2.2 words per second. One call to action only, as the last spoken line. Check exported frames for generated text or marks before upload and set each platform's AI-content label."
+}

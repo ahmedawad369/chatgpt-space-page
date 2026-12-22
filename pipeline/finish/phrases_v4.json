@@ -1,0 +1,141 @@
+[
+ {
+  "n": 1,
+  "phrases": [
+   {
+    "ar": "بتقيس ضغطك غلط؟",
+    "en": "Measuring your blood pressure wrong?"
+   },
+   {
+    "ar": "7 حاجات في 30 ثانية.",
+    "en": "7 things in 30 seconds."
+   }
+  ],
+  "spans": [
+   [
+    0.125,
+    2.33
+   ],
+   [
+    2.52,
+    5.22
+   ]
+  ]
+ },
+ {
+  "n": 2,
+  "phrases": [
+   {
+    "ar": "نص ساعة قبلها:",
+    "en": "Half an hour before:"
+   },
+   {
+    "ar": "لا قهوة ولا سجاير",
+    "en": "no coffee, no cigarettes,"
+   },
+   {
+    "ar": "ولا رياضة.",
+    "en": "no exercise."
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "phrases": [
+   {
+    "ar": "اقعد،",
+    "en": "Sit"
+   },
+   {
+    "ar": "ضهرك مسنود،",
+    "en": "with your back supported"
+   },
+   {
+    "ar": "ورجليك على الأرض.",
+    "en": "and your feet flat on the floor."
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "phrases": [
+   {
+    "ar": "دراعك مكشوف ومسنود،",
+    "en": "Bare arm, supported,"
+   },
+   {
+    "ar": "والرباط في",
+    "en": "with the cuff"
+   },
+   {
+    "ar": "مستوى قلبك.",
+    "en": "at heart level."
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "phrases": [
+   {
+    "ar": "مقاس الرباط مظبوط،",
+    "en": "The right cuff size."
+   },
+   {
+    "ar": "وارتاح 5 دقايق..",
+    "en": "Rest 5 minutes,"
+   },
+   {
+    "ar": "ومتتكلمش.",
+    "en": "and don't talk."
+   }
+  ],
+  "spans": [
+   [
+    0.124,
+    1.433
+   ],
+   [
+    2.343,
+    3.66
+   ],
+   [
+    3.7,
+    4.67
+   ]
+  ]
+ },
+ {
+  "n": 6,
+  "phrases": [
+   {
+    "ar": "قيس مرتين،",
+    "en": "Measure twice,"
+   },
+   {
+    "ar": "بينهم دقيقة..",
+    "en": "a minute apart."
+   },
+   {
+    "ar": "اكتب النتايج",
+    "en": "Write down the results"
+   },
+   {
+    "ar": "أو التفاصيل.",
+    "en": "or details."
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "phrases": [
+   {
+    "ar": "أهم حاجة",
+    "en": "Most important:"
+   },
+   {
+    "ar": "ما تنساش إنك تحفظ الفيديو ده للمرة الجاية.",
+    "en": "don't forget to save this video for next time."
+   }
+  ]
+ }
+]

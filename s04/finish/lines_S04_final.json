@@ -1,0 +1,137 @@
+[
+  {
+    "n": 1,
+    "beat": 1,
+    "ar": "عندك سكر وناوي تصوم؟",
+    "en": "Have diabetes and plan to fast?",
+    "approxSeconds": 2.0,
+    "note": "الهوك: سؤال مباشر للمشاهد، بنبرة هادية ودافية. وقفة صغيرة بعد علامة الاستفهام.",
+    "noteEn": "Hook: a direct, calm, warm question to the viewer. Small pause after the question mark.",
+    "digits": false,
+    "words": 4
+  },
+  {
+    "n": 3,
+    "beat": 2,
+    "ar": "تصوم ولا لأ؟ ده مينفعش نجاوب عليه في فيديو…",
+    "en": "Fast or not? A video can't answer that.",
+    "approxSeconds": 4.0,
+    "note": "وقفة قصيرة عند الـ«…» بعد «فيديو». نبرة هادية وحاسمة، من غير تخويف.",
+    "noteEn": "Short pause at the '…' after 'فيديو'. Calm and firm, not alarming.",
+    "digits": false,
+    "words": 9
+  },
+  {
+    "n": 4,
+    "beat": 2,
+    "ar": "التقييم شخصي، ودكتورك ممكن ينصحك بالصيام أو لأ.",
+    "en": "The assessment is personal, and your doctor may advise you to fast or not.",
+    "approxSeconds": 3.6,
+    "note": "هادي وواثق. «بالصيام أو لأ» بوضوح.",
+    "noteEn": "Calm and confident. Say 'بالصيام أو لأ' clearly.",
+    "digits": false,
+    "words": 8
+  },
+  {
+    "n": 5,
+    "beat": 2,
+    "ar": "الإرشادات دي للبالغين بسكر من النوع الأول أو التاني.",
+    "en": "These guidelines are for adults with type 1 or type 2 diabetes.",
+    "approxSeconds": 4.9,
+    "note": "الصياغة دي هي اللي قالها الدكتور في التسجيل الجديد (clip05)؛ الكابشن بيتبع اللي اتقال مش نص الـ pack.",
+    "noteEn": "As-recorded wording (clip05): Dr. Awad said it differently from the pack; captions follow what was said, not the pack text.",
+    "digits": false,
+    "words": 9,
+    "asRecorded": true,
+    "packAr": "والإرشادات دي للبالغين بسكر نوع واحد أو اتنين.",
+    "packEn": "These guidelines are for adults with type 1 or 2 diabetes."
+  },
+  {
+    "n": 6,
+    "beat": 3,
+    "ar": "ليه؟ الهدف تقليل خطر هبوط السكر…",
+    "en": "Why? To lower the risk of low blood sugar.",
+    "approxSeconds": 2.7,
+    "note": "وقفة قصيرة عند الـ«…» بعد «السكر».",
+    "noteEn": "Short pause at the '…' after 'السكر'.",
+    "digits": false,
+    "words": 6
+  },
+  {
+    "n": 7,
+    "beat": 3,
+    "ar": "وفي الكشف بيتناقش معاك الأدوية والأكل وقياس السكر.",
+    "en": "At the visit you discuss medicines, meals and glucose checks.",
+    "approxSeconds": 3.3,
+    "note": "كمّل بنفس الهدوء. «الأدوية والأكل وقياس السكر» بوضوح، واحدة واحدة.",
+    "noteEn": "Keep the same calm. Say 'الأدوية والأكل وقياس السكر' clearly, one item at a time.",
+    "digits": false,
+    "words": 8
+  },
+  {
+    "n": 8,
+    "beat": 4,
+    "ar": "ولو في رمضان حصل هبوط سكر…",
+    "en": "If during Ramadan you have an episode of low blood sugar,",
+    "approxSeconds": 2.4,
+    "note": "ابدأ الجزء ده بجدية هادية، من غير توتر. وقفة قصيرة عند الـ«…». ابطّئ شوية في الجزء ده كله (المشهد 4).",
+    "noteEn": "Start this part with calm seriousness, no alarm. Short pause at the '…'. Slow down a little through this whole part (beat 4).",
+    "digits": false,
+    "words": 6
+  },
+  {
+    "n": 9,
+    "beat": 4,
+    "ar": "أو ظهرت أعراض ارتفاع السكر…",
+    "en": "or symptoms of high blood sugar…",
+    "approxSeconds": 2.1,
+    "note": "وقفة قصيرة عند الـ«…» وبعدها كمّل على طول.",
+    "noteEn": "Short pause at the '…', then continue.",
+    "digits": false,
+    "words": 5
+  },
+  {
+    "n": 10,
+    "beat": 4,
+    "ar": "الإرشادات بتنصح إنك تفطر وتطلب مساعدة طبية فورًا.",
+    "en": "the guidelines advise breaking the fast and getting medical help right away.",
+    "approxSeconds": 3.0,
+    "note": "واضح وبطيء شوية: «تفطر» و«مساعدة طبية فورًا».",
+    "noteEn": "Clear and a bit slower: 'تفطر' and 'مساعدة طبية فورًا'.",
+    "digits": false,
+    "words": 8
+  },
+  {
+    "n": 13,
+    "beat": 5,
+    "ar": "وماتغيّرش دواك لوحدك. اسأل دكتورك دلوقتي،",
+    "en": "Don't change your medicine on your own. Ask your doctor now,",
+    "approxSeconds": 3.0,
+    "note": "نبرة دافية وجادة. وقفة صغيرة بعد «لوحدك».",
+    "noteEn": "Warm and serious. Small pause after 'لوحدك'.",
+    "digits": false,
+    "words": 6
+  },
+  {
+    "n": 14,
+    "beat": 5,
+    "ar": "حتى لو رمضان قرّب: إمتى أعمل التقييم،",
+    "en": "even if Ramadan is close: when should I be assessed,",
+    "approxSeconds": 3.1,
+    "note": "وقفة صغيرة عند النقطتين، وبعدها السؤال الأول بنبرة سؤال حقيقية.",
+    "noteEn": "Small pause at the colon, then the first question in a real questioning tone.",
+    "digits": false,
+    "words": 7
+  },
+  {
+    "n": 15,
+    "beat": 5,
+    "ar": "وعلاجي محتاج يتعدّل ولا لأ؟",
+    "en": "and does my treatment need adjusting?",
+    "approxSeconds": 2.9,
+    "note": "آخر سطر: سؤال دافي ومفتوح (ده الـ call to action الوحيد). اسكت ثانيتين بعد ما تخلص.",
+    "noteEn": "Last line: a warm, open question (the only call to action). Hold about 2 seconds of silence after it.",
+    "digits": false,
+    "words": 5
+  }
+]

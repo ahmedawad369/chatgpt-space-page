@@ -1,0 +1,176 @@
+{
+  "id": "S07",
+  "series": "myth",
+  "status": "READY",
+  "titleAr": "العسل بدل السكر لمريض السكر.. خرافة ولا حقيقة؟",
+  "titleEn": "Honey instead of sugar for diabetes: myth or fact?",
+  "targetSeconds": 39,
+  "hook": {
+    "screen": "Graphic-first question card over the upper two-thirds of the frame from the first frame: hook text typed on a warm amber card with one small flat honey-dipper icon; Dr. Ahmed (AI avatar, waist-up, calm, hands still, speaking to camera) in the lower-middle, holding nothing. The word \"خرافة\" is in the typed text from frame 1 and the red myth-series stamp \"خرافة\" lands on the card at 0:03. Small steady AI tag \"مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice\" for the whole video, outside the right 15% and bottom 22% platform UI zones.",
+    "spoken": "فكرة إن العسل مش بيرفع السكر في الدم.. دي خرافة.",
+    "onScreen": "فكرة: العسل مش بيرفع سكر الدم؟ خرافة"
+  },
+  "beats": [
+    {
+      "start": 0,
+      "end": 4,
+      "spokenAr": "فكرة إن العسل مش بيرفع السكر في الدم.. دي خرافة.",
+      "captionEn": "The idea that honey doesn't raise blood sugar.. is a myth.",
+      "onScreen": "فكرة: العسل مش بيرفع سكر الدم؟ خرافة",
+      "visual": "Graphic-first opening on a typed question card, not a sugar-icon cold open: a warm amber card fills the upper two-thirds of the frame from the very first frame, with the hook text typed on it, \"فكرة: العسل مش بيرفع سكر الدم؟ خرافة\", and one small flat honey-dipper icon. Dr. Ahmed (AI avatar, waist-up, calm, hands still, speaking to camera) sits in the lower-middle of the frame, above the bottom 22% platform UI zone; he holds nothing and touches nothing. The word \"خرافة\" is already in the typed text from the first frame; at 0:03 the flat red myth-series stamp \"خرافة\" animates onto the card. Small steady tag for the whole video: \"مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice\", top-left, outside the right 15% and bottom 22% platform UI zones. No jar, sugar bowl, spoon, logo or brand in the frame; all text is typed overlay."
+    },
+    {
+      "start": 4,
+      "end": 11,
+      "spokenAr": "جمعية السكر الكندية بتقول: السكر الأبيض وعسل النحل والعسل الأسود.. كلهم بيرفعوا السكر في الدم.",
+      "captionEn": "Diabetes Canada says: white sugar, honey and molasses.. they all raise blood sugar.",
+      "onScreen": "كلهم بيرفعوا السكر في الدم",
+      "visual": "Dr. Ahmed (AI avatar, waist-up, calm, hands still) speaks to camera on one side of the frame. Beside him, three flat icons in a row: a sugar bowl, a honey jar and a jar of dark molasses. They are simple illustrations with no labels, no printed text and no brands on the objects, each with a small up-arrow above it. Typed captions under the icons: \"سكر أبيض\", \"عسل\", \"عسل أسود\". Typed source tag below: \"المصدر: جمعية السكر الكندية\" (text only, no logo, no year). The small AI tag stays on screen. Standard footer stays on screen above the bottom 22% UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\"."
+    },
+    {
+      "start": 11,
+      "end": 16,
+      "spokenAr": "ومفيش ميزة لمريض السكر في إنه يختار نوع سكر عن نوع تاني.",
+      "captionEn": "And for diabetes there's no advantage in choosing one type of sugar over another.",
+      "onScreen": "مفيش ميزة في نوع سكر عن تاني",
+      "visual": "Dr. Ahmed (AI avatar, waist-up, calm, hands still) speaks to camera; the large typed text sits on the side of the frame. Three typed words side by side, \"سكر أبيض · عسل · عسل أسود\", with one bracket under all three typed \"كلهم سكر مضاف بيرفع السكر في الدم\". No equals signs and no ranking between the three. The small AI tag stays on screen. Standard footer stays on screen above the bottom 22% UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\"."
+    },
+    {
+      "start": 16,
+      "end": 23,
+      "spokenAr": "حتى لو العسل طبيعي.. منظمة الصحة العالمية بتعتبر سكر العسل من السكريات اللي لازم نقلل منها.",
+      "captionEn": "Even if honey is natural.. the WHO counts the sugar in honey among sugars to limit.",
+      "onScreen": "سكر العسل من السكريات الحرة",
+      "visual": "Dr. Ahmed (AI avatar, waist-up, calm, hands still) speaks to camera. Beside him, a flat honey-jar icon with the typed tag \"طبيعي\"; a thin strike-through animates across the word \"طبيعي\" on the honey icon only (no fruit or milk icon appears and nothing else is struck out). Then the typed line \"سكر العسل من السكريات الحرة\" appears with the typed source \"المصدر: منظمة الصحة العالمية\" (text only, no logo). The small AI tag stays on screen. Standard footer stays on screen above the bottom 22% UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\"."
+    },
+    {
+      "start": 23,
+      "end": 31,
+      "spokenAr": "دراسات صغيرة، أغلبها على ناس مش مرضى سكر، شافت نزول بسيط في سكر الصايم.. بس الدليل ضعيف، والنتايج مش ثابتة.",
+      "captionEn": "Small studies, mostly in people without diabetes, // saw a small drop in fasting blood sugar.. but the evidence is weak and mixed.",
+      "onScreen": "نزول بسيط.. دليل ضعيف ومش ثابت",
+      "visual": "Dr. Ahmed (AI avatar, waist-up, calm, hands still) speaks to camera. Beside him, a flat gauge titled \"قوة الدليل\" animates to \"ضعيف\"; next to it a small flat down-arrow typed \"نزول بسيط\" and a zig-zag line typed \"مش ثابت\". Typed source line: \"المصدر: Nutrition Reviews، 2023\". No numbers anywhere on screen. The small AI tag stays on screen. Standard footer stays on screen above the bottom 22% UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\"."
+    },
+    {
+      "start": 31,
+      "end": 35,
+      "spokenAr": "المهم الكمية الكلية للسكر المضاف في يومك.. مش نوعه.",
+      "captionEn": "What matters is the total added sugar in your day.. not the type.",
+      "onScreen": "الكمية أهم من النوع",
+      "visual": "Dr. Ahmed (AI avatar, waist-up, calm, hands still) speaks to camera. Beside him, the typed word \"الكمية\" is highlighted with a coloured underline next to a flat teaspoon icon (an icon only: nothing is held or pointed at), and the typed word \"النوع\" beside it is dimmed. The small AI tag stays on screen. Standard footer stays on screen above the bottom 22% UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\"."
+    },
+    {
+      "start": 35,
+      "end": 39,
+      "spokenAr": "اسأل دكتورك أو أخصائي التغذية: الكمية المناسبة ليك كام؟",
+      "captionEn": "Ask your doctor or dietitian: what amount is right for you?",
+      "onScreen": "اسأل دكتورك أو أخصائي التغذية: كمية السكر المضاف المناسبة ليك كام؟",
+      "visual": "Dr. Ahmed (AI avatar, waist-up, warm, calm, hands still) speaks to camera, closing the video. Beside him, a flat question card with a doctor icon and the typed text \"اسأل دكتورك أو أخصائي التغذية: كمية السكر المضاف المناسبة ليك كام؟\". For the last 4 seconds only (35 to 39 s): lower third with the credential exactly: د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP). The small AI tag stays on screen. Standard footer stays on screen above the bottom 22% UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\". No logo, clinic name, booking text, phone number, URL, QR code or handle."
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Honey, like white sugar and molasses, raises blood sugar, so the idea that honey does not raise blood sugar is a myth. Diabetes Canada: \"White sugar, brown sugar, honey, maple syrup, and molasses all provide calories and few nutrients while raising blood sugar\" and \"All added sugars behave the same way.\" The beat 3 graphic calls the three \"added sugar that raises blood sugar\" on the strength of that same passage; it does not say they are identical. (Spoken in beats 1 and 2.)",
+      "source": "Sugars and Sweeteners (consumer web page), Diabetes Canada. Undated page; its footer says it reflects the 2018 Diabetes Canada Clinical Practice Guidelines. Page opened and both quotes read verbatim on 2026-12-17 in Review 2. No newer version found; not shown as a 2026 position and no year is shown on screen.",
+      "url": "https://www.diabetes.ca/sugars-and-sweeteners",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Diabetes Canada: \"There is no advantage to those with diabetes in using one type of sugar over another.\" (Spoken in beat 3.)",
+      "source": "Sugars and Sweeteners (consumer web page), Diabetes Canada. Undated; reflects the 2018 Clinical Practice Guidelines. Quote read verbatim on the opened page, 2026-12-17 (Review 2).",
+      "url": "https://www.diabetes.ca/sugars-and-sweeteners",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "WHO counts sugars naturally present in honey as free sugars, and says free sugars should be limited (to less than 10% of total daily energy intake; the 10% figure is not spoken). The spoken \"even if honey is natural\" is about honey only; it is not said about fruit or milk. (Spoken in beat 4 with the verb بتعتبر.)",
+      "source": "Healthy diet (fact sheet), World Health Organization, page dated 26 January 2026. Opened 2026-12-17 (Review 2): \"Free sugars include ... sugars naturally present in honey, syrups, fruit juices and fruit juice concentrates\" and \"The consumption of free sugars should be limited to less than 10% of total daily energy intake\".",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Some small trials saw a small drop in fasting blood sugar with honey (pooled mean difference -0.20 mmol/L, 95% CI -0.37 to -0.04, from 20 comparisons; trial sizes 8 to 72 participants; the numbers are not spoken or shown). (Spoken in beat 5.)",
+      "source": "Ahmed A et al. Effect of honey on cardiometabolic risk factors: a systematic review and meta-analysis. Nutrition Reviews 2023;81(7):758-774 (PubMed PMID 36379223). Full text opened via Europe PMC (PMC10251304) on 2026-12-17 (Review 2): \"18 controlled trials (33 trial comparisons, N = 1105 participants)\"; fasting glucose \"20 trials; MD = -0.20 mmol/L [95%CI, -0.37 to -0.04 mmol/L]\"; \"Trial size ranged from 8 to 72 participants\".",
+      "url": "https://doi.org/10.1093/nutrit/nuac086",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Most of the trials were in people without type 1 or type 2 diabetes. In the paper's Table 1 (underlying disease status, no. of studies; the entries add up to the 33 comparisons) type 1 or type 2 diabetes is 7 of 33, against healthy mixed weight 14, overweight or obesity 4, impaired glucose tolerance 3 and mixed health status 5; the text gives percentages and calls them percentages of participants (42%, 12%, 21%, 10%, 15%; 21% with type 1 or type 2 diabetes), but four of the five match counts out of 33 to the integer (14, 4, 7 and 5 of 33), so the participant-level reading is not established and is not claimed. Honey was compared mostly with the usual diet (70% of studies). Spoken in beat 5 as أغلبها على ناس مش مرضى سكر (mostly in people without diabetes). The paper does not break the 20 fasting-glucose comparisons down by disease status in the main text; at most 7 of the 33 comparisons are diabetes groups.",
+      "source": "Ahmed A et al. Nutrition Reviews 2023 (PubMed PMID 36379223). Full text opened via Europe PMC (PMC10251304) on 2026-12-17 (Review 2): Table 1 and the trial characteristics paragraph. Supplementary Table S4 could not be opened (the supplement returned 403/404), so the fasting-glucose subset is not broken down here.",
+      "url": "https://doi.org/10.1093/nutrit/nuac086",
+      "status": "VERIFIED (for all 33 comparisons; the 20-comparison fasting-glucose subset is not broken down in the main text, see openChecks)"
+    },
+    {
+      "claim": "Confidence in that result is low and the results are not consistent: GRADE rated the fasting glucose reduction as low certainty \"owing to downgrades for serious inconsistency and the presence of publication bias\"; heterogeneity I2 = 76.8%; after trim-and-fill the result lost significance (MD -0.10 mmol/L, 95% CI -0.30 to 0.09). (Spoken in beat 5 as الدليل ضعيف والنتايج مش ثابتة; no numbers are spoken or shown.)",
+      "source": "Ahmed A et al. Nutrition Reviews 2023 (PubMed PMID 36379223). Full text opened via Europe PMC (PMC10251304) on 2026-12-17 (Review 2): GRADE paragraph, \"substantial heterogeneity, I 2 = 76.8%\", and the publication-bias paragraph (\"MD = -0.10 mmol/L [95%CI, -0.30 to 0.09 mmol/L]\").",
+      "url": "https://doi.org/10.1093/nutrit/nuac086",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Diabetes Canada: \"Focusing on the total amount of added sugar rather than the type is key.\" (Spoken in beat 6.)",
+      "source": "Sugars and Sweeteners (consumer web page), Diabetes Canada. Undated; reflects the 2018 Clinical Practice Guidelines. Quote read verbatim on the opened page, 2026-12-17 (Review 2).",
+      "url": "https://www.diabetes.ca/sugars-and-sweeteners",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Diabetes Canada: \"it's best to talk to your health care team about what's right for you\" (the right amount of added sugar), so sending the viewer to their own doctor or dietitian matches the source. (Spoken in beat 7 as the question الكمية المناسبة ليك كام؟; the on-screen card spells it out as the amount of added sugar. No amount is given.)",
+      "source": "Sugars and Sweeteners (consumer web page), Diabetes Canada. Undated; reflects the 2018 Clinical Practice Guidelines. Quote read verbatim on the opened page, 2026-12-17 (Review 2).",
+      "url": "https://www.diabetes.ca/sugars-and-sweeteners",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Terminology only: العسل الأسود is an Arabic name for molasses (the word Diabetes Canada uses), so the spoken list white sugar, honey and العسل الأسود matches the source list. Arabic Wikipedia intro: دبس السكر أو العسل الأسود أو المولاس أو مولاس القصب.",
+      "source": "دبس السكر (Arabic Wikipedia, terminology reference only; not a medical claim), opened 2026-12-17 in the first pass (wording unchanged in Review 2).",
+      "url": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A8%D8%B3_%D8%A7%D9%84%D8%B3%D9%83%D8%B1",
+      "status": "VERIFIED (terminology)"
+    },
+    {
+      "claim": "Scope note in the YouTube description only (not spoken): the video is about added sugar in everyday food, not about treating low blood sugar; people on insulin or diabetes medicines should ask their doctor about their low-blood-sugar plan. It exists because honey and table sugar are both standard quick-sugar foods for treating a low (the note itself gives no amount and does not discourage treating a low).",
+      "source": "Learning About Low Blood Sugar (Hypoglycemia) in Diabetes, MyHealth.Alberta.ca patient handout. Opened 2026-12-17 (Review 2): lists \"1 tablespoon (15 mL) of table sugar\" and \"1 tablespoon (15 mL) honey\" among quick-sugar foods with 15 grams of carbohydrate, and tells readers to check with their doctor or diabetes educator about the amount for a child.",
+      "url": "https://myhealth.alberta.ca/Health/aftercareinformation/pages/conditions.aspx?HwId=abo5888",
+      "status": "VERIFIED (scope note: why the line is there; the line makes no medical claim)"
+    }
+  ],
+  "captions": {
+    "ytTitle": "العسل بدل السكر لمريض السكر.. خرافة ولا حقيقة؟",
+    "ytDescription": "العسل بدل السكر لمريض السكر.. خرافة ولا حقيقة؟ ملخص سريع لكلام جمعية السكر الكندية ومنظمة الصحة العالمية عن العسل والسكر في الدم.\n\nالعسل بيرفع السكر في الدم زي السكر الأبيض، ومفيش ميزة في نوع سكر عن نوع تاني. المهم الكمية الكلية للسكر المضاف في يومك. اسأل دكتورك أو أخصائي التغذية عن الكمية المناسبة ليك.\n\nEnglish summary: Honey raises blood sugar like other added sugars. Diabetes Canada sees no advantage in one type of sugar over another, WHO counts the sugar in honey as free sugars to limit, and small trials, mostly in people without diabetes, show only a small, low-certainty and inconsistent drop in fasting glucose.\n\nالمقدّم وصوته في الفيديو ده معمولين بالذكاء الاصطناعي (AI) — نسخة رقمية من د. أحمد عوض.\nThe presenter and voice in this video are AI-generated (a digital likeness of Dr. Ahmed Awad).\n\nالكلام ده عن السكر المضاف في الأكل اليومي، مش عن علاج هبوط السكر. لو بتاخد أنسولين أو أدوية للسكر، اسأل دكتورك عن خطة علاج الهبوط.\n\nالمصادر:\n- Diabetes Canada, Sugars and Sweeteners: https://www.diabetes.ca/sugars-and-sweeteners\n- WHO, Healthy diet (fact sheet): https://www.who.int/news-room/fact-sheets/detail/healthy-diet\n- Ahmed A et al., Nutrition Reviews 2023 (PubMed 36379223): https://doi.org/10.1093/nutrit/nuac086\n\nالمعلومات دي عامة للتوعية، ومش بديل عن الكشف أو الاستشارة الطبية.\nد. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP).\n\n#مريض_السكر #العسل #خرافة_ولا_حقيقة #Shorts",
+    "instagram": "فكرة إن العسل مش بيرفع السكر في الدم.. دي خرافة.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nجمعية السكر الكندية بتقول إن السكر الأبيض وعسل النحل والعسل الأسود كلهم بيرفعوا السكر في الدم، ومفيش ميزة لمريض السكر في إنه يختار نوع سكر عن نوع تاني.\nومنظمة الصحة العالمية بتعتبر سكر العسل من السكريات الحرة اللي لازم نقلل منها.\nوفيه دراسات صغيرة، أغلبها على ناس مش مرضى سكر، شافت نزول بسيط في سكر الصايم.. بس الدليل فيها ضعيف والنتايج مش ثابتة.\nالمهم الكمية الكلية للسكر المضاف في يومك.. مش نوعه.\n\nاسأل دكتورك أو أخصائي التغذية: الكمية المناسبة ليك كام؟\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\nالمصادر: Diabetes Canada (Sugars and Sweeteners)، منظمة الصحة العالمية (Healthy diet)، Ahmed وآخرين، Nutrition Reviews 2023.\n\n#مريض_السكر #السكري #العسل #خرافة_ولا_حقيقة #صحتك",
+    "tiktok": "فكرة إن العسل مش بيرفع السكر في الدم.. دي خرافة.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\nجمعية السكر الكندية: العسل بيرفع السكر في الدم زي السكر الأبيض، والكمية الكلية أهم من النوع.\nاسأل دكتورك أو أخصائي التغذية: الكمية المناسبة ليك كام؟\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n#مريض_السكر #العسل #السكري #خرافة_ولا_حقيقة",
+    "facebook": "فيه ناس فاكرة إن العسل مش بيرفع السكر في الدم.. وده مش صحيح.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nجمعية السكر الكندية بتقول إن السكر الأبيض وعسل النحل والعسل الأسود كلهم بيرفعوا السكر في الدم، ومفيش ميزة لمريض السكر في نوع سكر عن نوع تاني. المهم الكمية الكلية للسكر المضاف في يومك.\n\nاسأل دكتورك أو أخصائي التغذية: الكمية المناسبة ليك كام؟\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n\n#مريض_السكر #العسل #خرافة_ولا_حقيقة"
+  },
+  "openChecks": [
+    "Non-blocking, production QA: check every exported frame for generated text, labels or brand marks on the flat sugar-bowl, honey-jar, molasses-jar, honey-dipper and teaspoon icons (the icons carry no printed text; all words are typed overlays), for any prop that looks held or touched by the avatar, and for any equals sign between the three sugars. The strike-through must sit on the word \"طبيعي\" beside the honey icon only.",
+    "Non-blocking, production QA: the red \"خرافة\" stamp lands on the hook card at 0:03 and the word \"خرافة\" is already in the typed hook from frame 1. The hook is 10 words in 4 s (2.5 words per second) and beat 5 is 20 words in 8 s (2.5): listen to the test render, and if the voice runs fast extend the beat rather than cut a hedge. Also listen for the un-vowelled words \"الصايم\" (fasting) and \"بتعتبر\".",
+    "Non-blocking, upload step: switch on each platform's own AI / synthetic-content label for YouTube, TikTok, Instagram and Facebook; the current name and location of each setting was not checked in this pass.",
+    "Non-blocking, optional: Supplementary Table S4 of Ahmed et al. 2023 could not be opened, so the diabetes share inside the 20 fasting-glucose comparisons is not confirmed. The spoken \"أغلبها على ناس مش مرضى سكر\" rests on Table 1 (7 of 33 comparisons are type 1 or type 2 diabetes groups).",
+    "Non-blocking, optional: the Arabic name \"جمعية السكر الكندية\" is a translation of Diabetes Canada, put in the Egyptian form on the language review's advice; Dr. Ahmed may prefer the formal form \"جمعية السكري الكندية\" (a one-word change in beat 2 spoken text, its on-screen source tag, and the captions). Optional pinned comment with the YouTube scope line about low blood sugar."
+  ],
+  "changesFromDraft": [
+    "Beat 5 (claim 4) rewritten as the fact-check required. It now says the direction (نزول بسيط, a small drop), that the studies are small, that most participants are not people with diabetes, that confidence is low, and that results are not consistent. Beat 5 now runs 8 seconds (22 to 30) instead of 6.",
+    "Beat 5 wording detail: used معظم المشاركين فيها مش مرضى سكر instead of the fact-check's أغلبها على ناس مش مرضى سكر. The source gives 21% of PARTICIPANTS with type 1 or 2 diabetes (re-read in the full text), not a share of studies, so the line speaks of participants.",
+    "Added the clause والنتايج مش ثابتة (the fact-check's optional trailing clause). It is backed by the paper's I2 = 76.8% and the GRADE downgrade for serious inconsistency, both re-read in the full text, and it has its own row in the claims table. The 2025 umbrella review (PMID 41261111) is not quoted or cited.",
+    "Beat 5 on-screen changed from 'فرق بسيط.. وثقة ضعيفة' to 'نزول بسيط.. دليل ضعيف ومش ثابت'. No numbers on screen.",
+    "Beat 4 on-screen changed from 'سكر العسل = سكر حر (WHO)' to 'سكر العسل = من السكريات الحرة', matching WHO's Arabic term and the visual note. The credit now reads المصدر: منظمة الصحة العالمية (text only, no logo).",
+    "Hook (optional fix taken): 'السكر' changed to 'سكر الدم' in the spoken line and on-screen text, so the first words cannot be heard as table sugar. Spoken is 7 words and on-screen is 6 words, and the two match.",
+    "Diabetes Canada currency fixed: the draft called the page a 2026 position. The page is undated and its footer says it reflects the 2018 Clinical Practice Guidelines. The claims table now records that, and no year appears next to the Diabetes Canada credit on screen.",
+    "Source credit text in beat 2 now says 'من غير شعار ومن غير سنة' (text only, no logo, no year).",
+    "Beat 3: dropped the word أي (ومفيش ميزة) to ease pace. Beat 2 given 7 seconds for its 15 words, as the fact-check flagged it as slightly fast. Whole Short re-timed to 38 seconds: 87 spoken words, about 2.29 words per second.",
+    "Terminology item closed: العسل الأسود = molasses is now backed by the Arabic Wikipedia entry (دبس السكر أو العسل الأسود أو المولاس) and is a claims row. It is a terminology source only, so it is not listed in the YouTube sources.",
+    "Draft's unused hook candidates, leftOut notes and long complianceNotes are not carried into this package. The 10% figure, honey GI, honey for low blood sugar, floral or raw honey subgroups and any grams or teaspoons stay out. Nothing the fact-checker rejected was reinstated.",
+    "Review 2: Hook reworded to \"فكرة إن العسل مش بيرفع السكر في الدم.. دي خرافة.\" (medical: the old double negative could be heard as 'the myth is that honey raises sugar'; language: Egyptian form السكر في الدم). Spoken is now 10 words in 4 s (2.5 words per second); on-screen is \"فكرة: العسل مش بيرفع سكر الدم؟ خرافة\" (7 words, the batch cap, so it keeps the compact written form سكر الدم). captionEn: \"The idea that honey doesn't raise blood sugar.. is a myth.\" Instagram, TikTok and Facebook first lines follow.",
+    "Review 2: Language: جمعية السكري الكندية became جمعية السكر الكندية and سكر الدم became السكر في الدم everywhere in speech, on-screen source tags and captions, so the pack uses one Egyptian term. The hashtag #السكري stays for search.",
+    "Review 2: Beat 4 spoken: بتحسب became بتعتبر (language) and حتى لو طبيعي became حتى لو العسل طبيعي (medical: anchors \"natural\" to honey so it is not widened to fruit or milk). That makes 16 words, so beat 4 was lengthened from 6 s to 7 s (2.29 words per second); every later beat moves 1 s and targetSeconds went from 38 to 39. Total 91 words, about 2.33 per second.",
+    "Review 2: Beat 5 spoken: معظم المشاركين فيها became أغلبها على ناس (medical: Table 1 counts 7 of 33 comparisons, so the participant-level reading is not established; the new wording is true under either reading) and الثقة ضعيفة became الدليل ضعيف (language: one term, matching the on-screen text). Still 20 words in 8 s.",
+    "Review 2: captionEn of beats 2 to 6 shortened for reading speed, with every hedge kept (molasses instead of black molasses; \"mostly in people without diabetes\"; \"the evidence is weak and mixed\" in two cues).",
+    "Review 2: On-screen signs removed: the \"=\" between white sugar, honey and black honey (beat 3) became one bracket reading \"كلهم سكر مضاف بيرفع السكر في الدم\" (the source says all added sugars behave the same way, not that they are identical), and the \"=\" in the beat 4 text was dropped (\"سكر العسل من السكريات الحرة\").",
+    "Review 2: All visual notes rewritten in English for the AI avatar. The honey jar, sugar dish, held spoon and pointing hand are gone: the avatar only speaks to camera (waist-up, calm, hands still) and every object is a flat animated icon or typed overlay beside him. The first frame is now a graphic-first typed question card with a honey-dipper icon, so it does not look like the sugar-icon opening of the other sugar Short.",
+    "Review 2: AI-presenter disclosure added: the Arabic and English lines in the YouTube description after the English summary, the short line after the hook sentence in the Instagram, TikTok and Facebook captions, and the steady on-screen tag from beat 1 for the whole video.",
+    "Review 2: On-screen footer \"معلومات عامة للتثقيف، مش بديل لدكتورك\" added from beat 2 to the end (the captions use the same wording). The credential lower third stays in the last beat only (last 4 seconds) and in the YouTube description; it is in no other caption. No clinic name, booking text, phone, URL, QR code or handle.",
+    "Review 2: YouTube English summary now says \"small trials, mostly in people without diabetes, show only a small, low-certainty and inconsistent drop in fasting glucose\" (medical FIX: the old sentence dropped two of the video's qualifiers).",
+    "Review 2: YouTube description gained a scope line: the video is about added sugar in everyday food, not about treating low blood sugar; people on insulin or diabetes medicines should ask their doctor about their low-blood-sugar plan (medical NIT; new claims row 10). The spoken video is unchanged on this point.",
+    "Review 2: Instagram gained a one-line sources list (language FIX); Facebook now says السكر الأبيض وعسل النحل والعسل الأسود (language FIX) and got 3 hashtags; Instagram first line is the hook alone (48 characters), the AI line follows it, and Instagram now says الدليل فيها ضعيف.",
+    "Review 2: One call to action, as the last spoken line, kept: \"اسأل دكتورك أو أخصائي التغذية: الكمية المناسبة ليك كام؟\" (a concrete question, matches the Diabetes Canada advice to talk to the health care team). The on-screen question card spells out \"كمية السكر المضاف المناسبة ليك كام؟\" so it stands alone. No share-bait, no booking language.",
+    "Review 2: Claims rebuilt after opening the Diabetes Canada page, the WHO fact sheet, the Europe PMC full text of Ahmed et al. 2023 and the MyHealth.Alberta handout in this pass; claim 5 was reworded to the comparison-count reading (Table 1: 7 of 33) and a scope-note row was added. openChecks rewritten (production QA, upload labels, optional S4 and name-form notes). The editorial note says not to trim this pack, so no trim was made.",
+    "Review 2: filmingNote rewritten as the AI-avatar production note (no live-filming instructions, no props)."
+  ],
+  "filmingNote": "AI-avatar production note. Dr. Ahmed's AI avatar only speaks to camera: waist-up, calm and warm, hands still, plain neutral background; no props, no pointing, no nodding or requested expressions, no patients. First frame: a graphic-first typed question card (warm amber, one flat honey-dipper icon) over the upper two-thirds of the frame, avatar in the lower-middle; the red 'خرافة' stamp animates onto the card at 0:03. Every other object is an animated graphic placed beside him: flat icons for a sugar bowl, a honey jar, a jar of dark molasses, a teaspoon, a gauge, a down-arrow and a zig-zag line, with typed Arabic overlays only. No generated text, no logos or brand names, no labels or printed text on any icon, no equals signs, no numbers in beat 5. On screen: the small tag 'مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice' for the whole video, outside the right 15% and bottom 22% platform UI zones; the standard footer 'معلومات عامة للتثقيف، مش بديل لدكتورك' from beat 2 to the end; in the last beat only (35 to 39 s) the credential lower third exactly 'د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)'. No clinic name, booking text, phone number, URL, QR code or handle. Voice: Egyptian colloquial, calm, about 2.3 words per second (the hook and beat 5 run about 2.5). One call to action only, as the last spoken line. Check exported frames for generated text or marks before upload and set each platform's AI-content label."
+}

@@ -1,0 +1,123 @@
+{
+ "1": {
+  "file": "lines/line01.wav",
+  "src_start": 0.0,
+  "src_end": 3.78,
+  "duration": 3.78,
+  "speech": [
+   0.01,
+   3.8
+  ],
+  "gain_db": -0.4
+ },
+ "2": {
+  "file": "lines/line02.wav",
+  "src_start": 3.78,
+  "src_end": 8.73,
+  "duration": 4.95,
+  "speech": [
+   -0.02,
+   4.97
+  ],
+  "gain_db": -1.0
+ },
+ "3": {
+  "file": "lines/line03.wav",
+  "src_start": 8.73,
+  "src_end": 10.93,
+  "duration": 2.2,
+  "speech": [
+   -0.02,
+   2.22
+  ],
+  "gain_db": -2.1
+ },
+ "4": {
+  "file": "lines/line04.wav",
+  "src_start": 10.93,
+  "src_end": 15.47,
+  "duration": 4.54,
+  "speech": [
+   -0.02,
+   4.56
+  ],
+  "gain_db": -2.0
+ },
+ "5": {
+  "file": "lines/line05.wav",
+  "src_start": 15.47,
+  "src_end": 21.03,
+  "duration": 5.56,
+  "speech": [
+   -0.02,
+   5.58
+  ],
+  "gain_db": -0.4
+ },
+ "6": {
+  "file": "lines/line06.wav",
+  "src_start": 21.03,
+  "src_end": 23.79,
+  "duration": 2.76,
+  "speech": [
+   -0.02,
+   2.78
+  ],
+  "gain_db": -1.8
+ },
+ "7": {
+  "file": "lines/line07.wav",
+  "src_start": 23.79,
+  "src_end": 26.41,
+  "duration": 2.62,
+  "speech": [
+   -0.02,
+   2.61
+  ],
+  "gain_db": -0.5
+ },
+ "8": {
+  "file": "lines/line08.wav",
+  "src_start": 26.41,
+  "src_end": 30.56,
+  "duration": 4.15,
+  "speech": [
+   -0.01,
+   4.14
+  ],
+  "gain_db": -0.9
+ },
+ "9": {
+  "file": "lines/line09.wav",
+  "src_start": 30.56,
+  "src_end": 34.03,
+  "duration": 3.47,
+  "speech": [
+   0.01,
+   3.49
+  ],
+  "gain_db": -0.7
+ },
+ "10": {
+  "file": "lines/line10.wav",
+  "src_start": 34.03,
+  "src_end": 37.18,
+  "duration": 3.15,
+  "speech": [
+   -0.02,
+   3.17
+  ],
+  "gain_db": -0.2
+ },
+ "11": {
+  "file": "lines/line11.wav",
+  "src_start": 37.18,
+  "src_end": 40.72,
+  "duration": 3.54,
+  "speech": [
+   -0.02,
+   3.35
+  ],
+  "gain_db": -0.5
+ }
+}

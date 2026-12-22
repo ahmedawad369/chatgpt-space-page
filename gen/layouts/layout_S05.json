@@ -1,0 +1,37 @@
+{
+ "pack": "S05",
+ "gen": {
+  "tagAr": "مقدّم وصوت بالذكاء الاصطناعي",
+  "tagEn": "AI-generated presenter & voice",
+  "footer": "معلومات عامة للتثقيف، مش بديل لدكتورك",
+  "credential": "د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)",
+  "desc": "S05 - Do you need 10,000 steps a day? Myth or fact | Dr. Ahmed Awad - Family Physician | AI-generated presenter and voice"
+ },
+ "beats": [
+  {"beat": 1, "rows": [
+    {"kind": "hero", "text": "لازم 10,000 خطوة؟", "static": true},
+    {"kind": "stamp", "text": "خرافة", "static": true}
+   ]},
+  {"beat": 2, "rows": [
+    {"kind": "pill", "text": "الأصل على الأرجح:\nاسم جهاز ياباني", "line": 2, "f": 0.1},
+    {"kind": "hero", "text": "1965", "line": 3, "f": 0.35}
+   ], "band": {"kind": "src", "text": "Lee et al., JAMA Intern Med 2019"}},
+  {"beat": 3, "rows": [
+    {"kind": "pill", "text": "حوالي 5,800 مقابل\nحوالي 3,600 خطوة في اليوم", "line": 4, "f": 0.6},
+    {"kind": "hero", "text": "خطر الوفاة أقل بحوالي \u200e40% (نسبي)\nدراسات رصدية: ارتباط مش إثبات سبب", "line": 6, "f": 0.4}
+   ], "band": {"kind": "src", "text": "Paluch et al., Lancet Public Health 2022"}},
+  {"beat": 4, "rows": [
+    {"kind": "pill", "text": "60 فأكتر: 6,000 إلى 8,000", "line": 8, "f": 0.2},
+    {"kind": "pill", "text": "أقل من 60: 8,000 إلى 10,000", "line": 9, "f": 0.15},
+    {"kind": "hero", "text": "بعدها المنحنى بيسطح (في التحليل ده)", "line": 10, "f": 0.2}
+   ], "band": {"kind": "src", "text": "Paluch et al., Lancet Public Health 2022"}},
+  {"beat": 5, "rows": [
+    {"kind": "hero", "text": "على الأقل 150 دقيقة في الأسبوع", "line": 11, "f": 0.75},
+    {"kind": "pill", "text": "نشاط متوسط إلى شديد", "line": 12, "f": 0.7},
+    {"kind": "pill", "text": "أي تقدّم ناحية الهدف ليه فايدة", "line": 13, "f": 0.15}
+   ], "band": {"kind": "src", "text": "البالغين من 18 إلى 64 سنة · CSEP 2020"}},
+  {"beat": 6, "rows": [
+    {"kind": "ask", "label": "اسأل دكتورك:", "text": "كام دقيقة حركة في الأسبوع\nتناسب حالتي؟"}
+   ]}
+ ]
+}

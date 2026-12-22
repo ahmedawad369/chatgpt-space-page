@@ -1,0 +1,199 @@
+{
+  "id": "S03",
+  "series": "myth",
+  "status": "READY",
+  "titleAr": "هل حقنة الإنفلونزا ممكن تجيب لك الإنفلونزا؟",
+  "titleEn": "Can the flu shot give you the flu?",
+  "targetSeconds": 43,
+  "hook": {
+    "screen": "Graphic-first first frame: an animated cause-and-effect card over the upper two-thirds (flat syringe icon, right-pointing arrow with a large question mark, flat virus icon) with the hook text typed on it from frame one. Dr. Ahmed (AI avatar, waist-up, calm, hands still, speaking to camera) in the lower third. Small steady tag \"مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice\" for the whole video. No logo, brand or clinic name anywhere in the frame.",
+    "spoken": "حقنة الإنفلونزا بتجيب لك الإنفلونزا.. خرافة ولا حقيقة؟",
+    "onScreen": "الحقنة بتجيب لك الإنفلونزا؟ خرافة ولا حقيقة؟"
+  },
+  "beats": [
+    {
+      "start": 0,
+      "end": 4,
+      "spokenAr": "حقنة الإنفلونزا بتجيب لك الإنفلونزا.. خرافة ولا حقيقة؟",
+      "captionEn": "Does the flu shot give you the flu? Myth or fact?",
+      "onScreen": "الحقنة بتجيب لك الإنفلونزا؟ خرافة ولا حقيقة؟",
+      "visual": "First frame is graphic-first: across the upper two-thirds of the 9:16 frame an animated cause-and-effect card shows a flat syringe icon on one side, a right-pointing arrow with a large question mark in the middle, and a flat virus icon on the other side, with the hook text typed over the card from the very first frame. Dr. Ahmed (AI avatar, waist-up, calm, hands still, speaking to camera) fills the lower third and is already speaking. Small steady tag \"مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice\" stays on screen for the whole video, on one line, outside the right 15% and bottom 22% platform UI zones. All icons are flat, simple and unbranded; no generated text on any icon (all text is typed overlay); no logo, brand or clinic name; no credential in this beat."
+    },
+    {
+      "start": 4,
+      "end": 7,
+      "spokenAr": "الإجابة: خرافة. الحقنة مش ممكن تعدّيك بالإنفلونزا.",
+      "captionEn": "The answer: myth. The shot cannot give you the flu.",
+      "onScreen": "خرافة",
+      "visual": "A large red \"خرافة\" stamp animates onto the arrow and crosses it out while the question mark fades (the myth-series signature, used here only because the Short does call this a myth). Dr. Ahmed stays on camera, waist-up, calm, hands still; no nod or expression is requested. Standard footer stays on screen from here to the end, above the bottom 22% platform UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\". The AI tag stays."
+    },
+    {
+      "start": 7,
+      "end": 12,
+      "spokenAr": "ليه؟ عشان الحقنة مفيهاش فيروس حي يعدّيك.. وأغلب الحقن فيها فيروس ميت.",
+      "captionEn": "Why? No live virus in it to infect you. // Most flu shots use a killed (inactivated) virus.",
+      "onScreen": "مفيش فيروس حي // أغلب الحقن: فيروس ميت · inactivated",
+      "visual": "Simple flat graphic beside Dr. Ahmed: a generic unbranded vial icon; next to it a live-virus icon crossed out, with the typed label \"مفيش فيروس حي\"; below it a greyed-out virus icon with the typed label \"أغلب الحقن: ميت / inactivated\". No protein shapes, no mRNA graphic, no other vaccine types and no real product shown. Dr. Ahmed returns to camera on the last words, waist-up, calm, hands still. Standard footer stays on screen from here to the end, above the bottom 22% platform UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\". The AI tag stays."
+    },
+    {
+      "start": 12,
+      "end": 21,
+      "spokenAr": "طب ليه ناس بتتعب بعدها؟ أعراض بسيطة عادةً: وجع في الدراع، وأحيانًا حرارة خفيفة أو صداع.. وغالبًا بتخلص لوحدها في كام يوم.",
+      "captionEn": "Why do some people feel unwell afterwards? // Usually mild: a sore arm, sometimes a low-grade fever or headache. // Usually gone on their own in a few days.",
+      "onScreen": "وجع دراع · حرارة خفيفة · صداع",
+      "visual": "Dr. Ahmed to camera for the question, then a simple flat arm icon with the shoulder highlighted appears beside him. Three short typed labels animate in one by one (وجع دراع / حرارة خفيفة / صداع) and a thin timeline bar fills to the typed label \"كام يوم\". Emergency line stays on screen from here to the end, above the footer: \"صعوبة تنفس أو دوخة بعد التطعيم؟ إسعاف: 123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك\", with each number set as its own left-to-right run next to its country label so the digits and brackets do not flip in the right-to-left layout. Standard footer stays on screen from here to the end, above the bottom 22% platform UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\". The AI tag stays."
+    },
+    {
+      "start": 21,
+      "end": 34,
+      "spokenAr": "وفي دراسة قديمة على تمنمية وتسعة وأربعين بالغ سليم: في الأسبوع بعد حقنة وهمية، خمسة وتلاتين في المية حسوا بأعراض زي التعب والصداع والحرارة.. وبعد التطعيم الحقيقي أربعة وتلاتين في المية.",
+      "captionEn": "In one older study of 849 healthy adults: in the week after a placebo shot, // 35% had symptoms like tiredness, headache or fever. After the real vaccine? 34%.",
+      "onScreen": "حقنة وهمية: 35% | تطعيم حقيقي: 34% // مفيش فرق ملحوظ في الدراسة دي",
+      "visual": "Exact typed two-bar chart on a plain background, drawn to scale from the study figures (35.2% and 34.1%) with the axis starting at zero, bar labels typed as 35% and 34%, bar names \"حقنة وهمية\" and \"تطعيم حقيقي\", the label \"مفيش فرق ملحوظ في الدراسة دي\" between the bars, and the time frame \"أعراض عامة في أول أسبوع بعد الحقنة\" under the bars. Small plain-text source tag: Nichol et al., Arch Intern Med, 1996 (healthy working adults, PubMed 8687262). Dr. Ahmed on camera before and after the chart, waist-up, calm, hands still. No patients, no lab report, no photos. Emergency line stays on screen from here to the end, above the footer: \"صعوبة تنفس أو دوخة بعد التطعيم؟ إسعاف: 123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك\", with each number set as its own left-to-right run next to its country label so the digits and brackets do not flip in the right-to-left layout. Standard footer stays on screen from here to the end, above the bottom 22% platform UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\". The AI tag stays."
+    },
+    {
+      "start": 34,
+      "end": 38,
+      "spokenAr": "يعني التعب بعد الحقنة مش معناه إنها عدّتك.",
+      "captionEn": "So feeling tired after the shot does not mean it gave you the flu.",
+      "onScreen": "التعب بعد الحقنة مش معناه إنها عديتك",
+      "visual": "Dr. Ahmed to camera, waist-up, calm and direct, hands still, with the two-bar chart faded behind him. Emergency line stays on screen from here to the end, above the footer: \"صعوبة تنفس أو دوخة بعد التطعيم؟ إسعاف: 123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك\", with each number set as its own left-to-right run next to its country label so the digits and brackets do not flip in the right-to-left layout. Standard footer stays on screen from here to the end, above the bottom 22% platform UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\". The AI tag stays."
+    },
+    {
+      "start": 38,
+      "end": 43,
+      "spokenAr": "لو الأعراض طوّلت.. اسأل دكتورك: دي من الحقنة ولا حاجة تانية؟",
+      "captionEn": "If symptoms last, ask your doctor: is it the shot or something else?",
+      "onScreen": "لو الأعراض طولت // اسأل دكتورك: الأعراض دي من الحقنة ولا حاجة تانية؟",
+      "visual": "Dr. Ahmed to camera, waist-up, warm, hands still, closing the video. An animated question card beside him shows a flat doctor icon with the typed text \"اسأل دكتورك: الأعراض دي من الحقنة ولا حاجة تانية؟\" and a smaller typed line \"لو الأعراض طولت\". For the last 4 seconds only (39 to 43 s): lower third with the credential exactly: د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP). Emergency line stays on screen from here to the end, above the footer: \"صعوبة تنفس أو دوخة بعد التطعيم؟ إسعاف: 123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك\", with each number set as its own left-to-right run next to its country label so the digits and brackets do not flip in the right-to-left layout. Standard footer stays on screen from here to the end, above the bottom 22% platform UI zone: \"معلومات عامة للتثقيف، مش بديل لدكتورك\". The AI tag stays. No clinic name, no logo, no brand, no handle, no URL, no QR code, no booking details; everything sits above the bottom 22% and left of the right 15%."
+    }
+  ],
+  "claims": [
+    {
+      "claim": "You cannot get the flu from the flu vaccine (the flu shot).",
+      "source": "Flu (seasonal influenza): Get your flu vaccine (flu shot) - Public Health Agency of Canada, Government of Canada (page details 2026-10-27; page opened in Review 2: 'You cannot get the flu from the flu vaccine.')",
+      "url": "https://www.canada.ca/en/public-health/services/diseases/flu-influenza/get-your-flu-shot.html",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Flu vaccines cannot cause flu illness.",
+      "source": "Misconceptions About Seasonal Flu and Flu Vaccines - Centers for Disease Control and Prevention (CDC), Sept. 6, 2024 (page opened in Review 2: 'Flu vaccines cannot cause flu illness.')",
+      "url": "https://www.cdc.gov/flu/prevention/misconceptions.html",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "The flu shot has no live virus in it that could infect you, and most flu shots contain a killed (inactivated) virus. (Spoken as 'مفيهاش فيروس حي' and 'أغلب الحقن فيها فيروس ميت'. 'Most' is deliberate: a Canadian-authorised mRNA flu injection now exists (next claim) and Egypt's registered products were not checked. The nasal spray is live and weakened; the Short says 'الحقنة' throughout and never describes the spray.)",
+      "source": "Key Facts About Seasonal Flu Vaccine - Centers for Disease Control and Prevention (CDC), updated Sept. 1, 2026 (page opened in Review 2: 'The viruses in a flu shot are killed (inactivated), so you cannot get flu from a flu shot.' The page does not mention mRNA.)",
+      "url": "https://www.cdc.gov/flu/vaccines/keyfacts.html",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Background only, not spoken or shown: the Canadian Immunization Guide lists 'mFLUSIVA, influenza mRNA vaccine' (Moderna) and says NACI is reviewing the evidence and has not yet published recommendations; the same page says no recombinant influenza vaccine (RIV) product is authorized in Canada. This is why beat 3 says 'most' and 'no live virus' and not 'the shot contains a killed virus'.",
+      "source": "Influenza vaccines: Canadian Immunization Guide - Public Health Agency of Canada (page details 2026-12-02; page opened in Review 2: lists mFLUSIVA under mRNA influenza vaccines; 'There is no longer any recombinant influenza vaccine (RIV) product authorized for use in Canada.')",
+      "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-4-active-vaccines/page-10-influenza-vaccine.html",
+      "status": "NEEDS_CHECK: the Guide listing and NACI wording were confirmed in Review 2, but the FDA approval (5 Aug 2026, adults 50+) and the Health Canada authorisation (about 5 Nov 2026) are known only from secondary reports named in the medical review (Goodwin Law, US Pharmacist, CTV); neither regulator's own notice was opened, and the Egyptian Drug Authority registry was not checked. No approval date, age group or product name is spoken, shown or captioned, so this does not affect the script."
+    },
+    {
+      "claim": "The most common side effects of the flu shot are soreness, redness, tenderness or swelling where it was given; low-grade fever, headache and muscle aches also may occur.",
+      "source": "Misconceptions About Seasonal Flu and Flu Vaccines - Centers for Disease Control and Prevention (CDC), Sept. 6, 2024 (page opened in Review 2; the page also says these reactions 'usually begin soon after vaccination and last 1-2 days')",
+      "url": "https://www.cdc.gov/flu/prevention/misconceptions.html",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "A sore arm is common after a flu vaccine and most people have no other side effects; side effects that do occur are generally mild and go away on their own within a few days.",
+      "source": "Flu (seasonal influenza): Get your flu vaccine (flu shot) - Public Health Agency of Canada, Government of Canada (page details 2026-10-27; page opened in Review 2: 'Though a sore arm can be common after a flu vaccine, most people don't have any other side effects. If they do, side effects are generally mild and go away on their own within a few days.')",
+      "url": "https://www.canada.ca/en/public-health/services/diseases/flu-influenza/get-your-flu-shot.html",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Systemic reactions after influenza vaccination (myalgia, headache, fatigue, malaise) are usually mild and short-lived; injection-site soreness lasting up to 2 days is common.",
+      "source": "Influenza vaccines: Canadian Immunization Guide - Public Health Agency of Canada (page details 2026-12-02; page opened in Review 2: 'Any systemic reactions e.g., myalgia, headache, fatigue and malaise, are usually mild and short-lived' and 'soreness at the injection site lasting up to 2 days')",
+      "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-4-active-vaccines/page-10-influenza-vaccine.html",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "In one older randomized, double-blind, placebo-controlled trial of 849 healthy working adults (recruited Oct-Nov 1994, published 1996), 35.2% of placebo recipients and 34.1% of vaccine recipients reported at least one systemic symptom (fever, myalgias, fatigue, malaise or headache) in the week after the injection; no significant difference (P = .78). Arm soreness was more common with the vaccine (63.8% vs 24.1%; not spoken). The Short says 'in one older study', limits it to healthy adults, and does not say the vaccine never causes fever or headache.",
+      "source": "Nichol KL, Margolis KL, Lind A, et al. Side effects associated with influenza vaccination in healthy working adults. A randomized, placebo-controlled trial. Archives of Internal Medicine 1996;156(14):1546-50, PubMed PMID 8687262 (abstract opened in Review 2; no DOI returned)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8687262/",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Background only, not spoken: in a Cochrane review of 25 studies of inactivated vaccine versus placebo or no intervention in healthy adults, 'Inactivated vaccines cause an increase in fever from 1.5% to 2.3%', and the authors conclude 'Vaccines increase the risk of a number of adverse events, including a small increase in fever.' This is why beat 4 says a low-grade fever can follow the shot and why beat 5 says 'in one older study' and 'no noticeable difference in this study' instead of 'no difference'.",
+      "source": "Demicheli V, Jefferson T, Ferroni E, Rivetti A, Di Pietrantonj C. Vaccines for preventing influenza in healthy adults. Cochrane Database Syst Rev 2018;2:CD001269, DOI 10.1002/14651858.CD001269.pub6, PubMed PMID 29388196 (abstract opened in Review 2)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29388196/",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Feeling tired or unwell after the shot does not mean the shot gave you the flu (the shot cannot cause flu, and in the trial a similar share of placebo recipients reported tiredness, headache or fever). A person who feels unwell after the shot may have something else: in the same trial a coincidental upper respiratory illness was independently associated with higher rates of systemic symptoms (OR 4.6, 95% CI 3.2-6.6). The beat 7 advice to ask your own doctor if symptoms last longer is a general-advice line from the medical review and carries no number or interval.",
+      "source": "Public Health Agency of Canada, Flu (seasonal influenza): Get your flu vaccine (flu shot); supported by Nichol et al., Arch Intern Med 1996, PubMed 8687262 (both opened in Review 2)",
+      "url": "https://www.canada.ca/en/public-health/services/diseases/flu-influenza/get-your-flu-shot.html",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Caption only, not spoken: flu vaccines cause antibodies to develop about two weeks after vaccination, and it is still possible to get sick with flu after being vaccinated. 'Not complete' paraphrases CDC's 'Flu vaccination is not a perfect tool'.",
+      "source": "Key Facts About Seasonal Flu Vaccine - CDC, updated Sept. 1, 2026 ('Flu vaccines cause antibodies to develop in the body about two weeks after vaccination'; 'It's possible to get sick with flu even if you have been vaccinated'); Canadian Immunization Guide (protective antibody levels 'are achieved approximately 2 weeks after vaccination'); all opened in Review 2",
+      "url": "https://www.cdc.gov/flu/vaccines/keyfacts.html",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "Signs of a severe allergic reaction can include difficulty breathing, hives, a fast heartbeat or dizziness, most likely within a few minutes to a few hours after the vaccine; for a severe allergic reaction or other emergency that can't wait, call the emergency number and get to the nearest hospital (CDC wording: 9-1-1). On-screen emergency line only, not spoken.",
+      "source": "Flu Vaccine Safety - Centers for Disease Control and Prevention (CDC), Aug. 25, 2023 (page opened in Review 2)",
+      "url": "https://www.cdc.gov/flu/vaccine-safety/index.html",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "The ambulance number in Egypt is 123 (on-screen emergency line and captions only, not spoken).",
+      "source": "Egypt travel advice: Getting help - UK Foreign, Commonwealth and Development Office ('Ambulance: 123'); Egypt travel advice - Government of Canada (travel.gc.ca, date modified 01 December 2026: 'ambulance: 123'); both opened in Review 2",
+      "url": "https://www.gov.uk/foreign-travel-advice/egypt/getting-help",
+      "status": "VERIFIED"
+    },
+    {
+      "claim": "In Alberta, Canada, call 911 if you or someone is in medical distress (on-screen emergency line and captions only, not spoken; the US 911 wording is in the CDC row above).",
+      "source": "When to call 911 - Government of Alberta ('Call 911 if you or someone is in medical distress.'; page opened in Review 2, no page date shown)",
+      "url": "https://www.alberta.ca/when-to-call-911",
+      "status": "VERIFIED"
+    }
+  ],
+  "captions": {
+    "ytTitle": "حقنة الإنفلونزا بتجيب لك الإنفلونزا؟ خرافة ولا حقيقة؟",
+    "ytDescription": "حقنة الإنفلونزا ممكن تجيب لك الإنفلونزا؟ لأ. في أقل من دقيقة: ليه الحقنة مش ممكن تعدّيك، وإيه الأعراض البسيطة اللي ممكن تحصل بعدها، ومتى تسأل دكتورك.\n\nEnglish summary: Public health agencies in Canada and the US say the flu shot cannot give you the flu. It contains no live virus (most flu shots use an inactivated virus), reactions are usually mild, and in one older trial of healthy adults 35% reported symptoms in the week after a placebo shot versus 34% after the real vaccine. If symptoms last longer, ask your own doctor.\n\nالمقدّم وصوته في الفيديو ده معمولين بالذكاء الاصطناعي (AI) — نسخة رقمية من د. أحمد عوض.\nThe presenter and voice in this video are AI-generated (a digital likeness of Dr. Ahmed Awad).\n\nولسه ممكن تاخد الإنفلونزا بعد الحقنة: الحماية بتاخد حوالي أسبوعين عشان تتكوّن، ومش كاملة.\nYou can still get the flu after the shot: protection takes about two weeks to develop and is not complete.\n\nصعوبة تنفس أو دوخة بعد التطعيم؟ إسعاف: 123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك.\n\nالمصادر:\n- Public Health Agency of Canada, Flu (seasonal influenza): Get your flu vaccine (flu shot): https://www.canada.ca/en/public-health/services/diseases/flu-influenza/get-your-flu-shot.html\n- CDC, Key Facts About Seasonal Flu Vaccine: https://www.cdc.gov/flu/vaccines/keyfacts.html\n- CDC, Misconceptions About Seasonal Flu and Flu Vaccines: https://www.cdc.gov/flu/prevention/misconceptions.html\n- CDC, Flu Vaccine Safety: https://www.cdc.gov/flu/vaccine-safety/index.html\n- Public Health Agency of Canada, Canadian Immunization Guide, Influenza vaccine: https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-4-active-vaccines/page-10-influenza-vaccine.html\n- Nichol KL et al., Arch Intern Med 1996 (PubMed 8687262): https://pubmed.ncbi.nlm.nih.gov/8687262/\n- Demicheli V et al., Vaccines for preventing influenza in healthy adults, Cochrane Database Syst Rev 2018;2:CD001269 (PubMed 29388196): https://pubmed.ncbi.nlm.nih.gov/29388196/\n\nالمعلومات دي عامة للتوعية، ومش بديل عن الكشف أو الاستشارة الطبية.\nد. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)\n\n#حقنة_الإنفلونزا #خرافة_ولا_حقيقة #Shorts",
+    "instagram": "حقنة الإنفلونزا بتجيب لك الإنفلونزا؟ خرافة، ومش ممكن تعدّيك بالإنفلونزا.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nالحقنة مفيهاش فيروس حي يعدّيك، وأغلب الحقن فيها فيروس ميت.\n\nالأعراض البسيطة بعد الحقنة عادةً: وجع في الدراع، وأحيانًا حرارة خفيفة أو صداع، وغالبًا بتخلص لوحدها في كام يوم.\n\nوفي دراسة قديمة على 849 بالغ سليم: في الأسبوع بعد حقنة وهمية، 35% حسوا بأعراض زي التعب والصداع والحرارة. وبعد التطعيم الحقيقي؟ 34%. يعني التعب بعد الحقنة مش معناه إنها عدّتك.\n\nولسه ممكن تاخد الإنفلونزا بعد الحقنة: الحماية بتاخد حوالي أسبوعين عشان تتكوّن، ومش كاملة.\n\nلو الأعراض طوّلت، اسأل دكتورك: دي من الحقنة ولا حاجة تانية؟\n\nصعوبة تنفس أو دوخة بعد التطعيم؟ إسعاف: 123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك.\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n\nالمصادر: وكالة الصحة العامة الكندية (PHAC)، CDC، دراسة Nichol وآخرين 1996 (PubMed 8687262)، مراجعة Cochrane 2018.\n\n#حقنة_الإنفلونزا #تطعيم_الإنفلونزا #خرافة_ولا_حقيقة #صحة",
+    "tiktok": "حقنة الإنفلونزا بتجيب لك الإنفلونزا؟ خرافة ولا حقيقة؟\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\nالحقنة مفيهاش فيروس حي ومش بتعدّيك، وأغلب الحقن فيها فيروس ميت. والأعراض البسيطة بعدها عادةً بتخلص في كام يوم.\nلو الأعراض طوّلت، اسأل دكتورك: دي من الحقنة ولا حاجة تانية؟\nصعوبة تنفس أو دوخة بعد التطعيم؟ إسعاف: 123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك.\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n#تطعيم_الإنفلونزا #خرافة_ولا_حقيقة #صحة #الإنفلونزا",
+    "facebook": "حقنة الإنفلونزا بتجيب لك الإنفلونزا؟ خرافة.\nالمقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).\n\nالحقنة مفيهاش فيروس حي يعدّيك، وأغلب الحقن فيها فيروس ميت. وبعدها ممكن يحصل وجع في الدراع، وأحيانًا حرارة خفيفة أو صداع، وعادةً بتخلص لوحدها في كام يوم. وفي دراسة قديمة على 849 بالغ سليم، 35% حسوا بأعراض في الأسبوع بعد حقنة وهمية، و34% بعد التطعيم الحقيقي.\n\nولسه ممكن تاخد الإنفلونزا بعد الحقنة: الحماية بتاخد حوالي أسبوعين عشان تتكوّن، ومش كاملة.\n\nلو الأعراض طوّلت، اسأل دكتورك: دي من الحقنة ولا حاجة تانية؟\n\nصعوبة تنفس أو دوخة بعد التطعيم؟ إسعاف: 123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك.\n\nمعلومات عامة للتثقيف، مش بديل لدكتورك.\n\n#حقنة_الإنفلونزا #تطعيم_الإنفلونزا #صحة"
+  },
+  "openChecks": [
+    "Non-blocking, background only: the FDA and Health Canada notices for mFLUSIVA (mRNA-1010) were not opened (the approval details come from secondary reports in the medical review), and the Egyptian Drug Authority registry was not checked. Nothing about mRNA, approval dates, age groups or Egyptian products is spoken, shown or captioned; the 'most' and 'no live virus' wording holds either way. Resolve before any follow-up Short on the new mRNA flu injection.",
+    "Non-blocking, upload step: switch on each platform's own AI / synthetic-content label for YouTube, TikTok, Instagram and Facebook; the current name and location of each setting was not checked in this pass.",
+    "Non-blocking, production QA: check every exported frame for invented labels or brand text on the flat icons; check that the digits, percent signs and brackets on the bar chart and the emergency line read in the right order in the right-to-left layout; check that the avatar voice says the spelled numbers in beat 5 (تمنمية وتسعة وأربعين، خمسة وتلاتين، أربعة وتلاتين) naturally in Egyptian."
+  ],
+  "changesFromDraft": [
+    "Claim 3 (WRONG for Canada): removed the 'or a single protein' clause from the spoken line, the on-screen text and the protein graphic. The Canadian Immunization Guide says no recombinant influenza vaccine is authorized in Canada. Beat 3 now says the shot contains a killed virus (inactivated), as the fact-check required. Egyptian products were not researched, so no product claim is made.",
+    "Beat 3: Arabic changed to 'ليه؟ لأن الحقنة فيها فيروس ميت (inactivated).. مفيش فيروس حي يعدّيك.' (fact-check wording); on-screen text is now 'فيروس ميت (inactivated)'.",
+    "Claims 6 and 7: added the hedge 'غالبًا' twice in the reactions beat ('أعراض بسيطة غالبًا' and 'وغالبًا بتخلص لوحدها في كام يوم') so the Arabic matches 'generally/usually mild' in Canada.ca and the Canadian Immunization Guide.",
+    "Claim 8: study line now says 'بالغ سليم' (adult) and 'في الأسبوع بعد حقنة وهمية' (week after the injection), so the Arabic and English captions match; the bar graphic gains the label 'مفيش فرق ملحوظ' (no significant difference), a note 'أعراض عامة في أول أسبوع', and a source tag showing the 1996 publication year with 'healthy working adults'.",
+    "Beat 4 and 5 tension (Cochrane 2018 shows a small real rise in fever after inactivated vaccine): the script keeps the sore arm as the clear vaccine effect and never says the vaccine does not cause fever or headache. The study is framed only as 'these symptoms also happen after a placebo shot'. The Cochrane figure itself is not stated, so it is not in the claims table.",
+    "Added a new short beat (32 to 36 s) as the tie-back the fact-check suggested: 'يعني التعب بعد الحقنة مش معناه إنها عدّتك.' It is supported by the PHAC and CDC statements and the trial, and it is added to the claims table.",
+    "Hook: changed 'التطعيم' to 'حقنة الإنفلونزا' in the spoken line (now 8 words), and in the on-screen text and series first frame, so the verdict is about the injection and not the nasal spray. On-screen text is 6 words: 'حقنة الإنفلونزا بتعدّيك؟ خرافة ولا حقيقة؟'.",
+    "Call to action trimmed to 'لو عندك سؤال عن حالتك.. اسأل دكتورك أو الصيدلي.' (dropped 'أي' and 'قبل التطعيم') to stay inside the word budget. It is still the one and only call to action; the emergency footer is a safety note, not a second call to action.",
+    "Not added: the optional line about protection taking about 2 weeks (CDC Key Facts, Canadian Immunization Guide). Adding it would push the script over 100 words once the tie-back is in. Suggested as a follow-up Short. No claim about it appears in the script or captions.",
+    "Re-timed to 7 beats, 91 spoken Arabic words over 40 s (about 2.3 words per second). Reactions beat is 22 words in 9 s; study beat is 26 words in 11 s.",
+    "Source checks repeated in this task: opened Canada.ca (2026-10-27), CDC Key Facts (updated Sept. 1, 2026), CDC Misconceptions (Sept. 6, 2024), CDC Flu Vaccine Safety (Aug. 25, 2023), the UK FCDO Egypt page (Ambulance: 123) and the PubMed record for PMID 8687262 (abstract confirms 'during the week following the injection', 35.2% vs 34.1%, P = .78). The Canadian Immunization Guide quotes come from the draft and fact-check; the page was not re-opened here.",
+    "Review 2: Beat 3 mechanism line (medical FIX, combined with the language FIX): the Canadian Immunization Guide now lists an mRNA flu injection (mFLUSIVA), so 'the shot contains a killed virus' no longer holds for every injectable. Spoken line is now 'ليه؟ عشان الحقنة مفيهاش فيروس حي يعدّيك.. وأغلب الحقن فيها فيروس ميت.' (12 words in 5 s): 'no live virus' is the universal claim, 'most' carries the killed-virus claim, 'لأن' became 'عشان', and the Latin '(inactivated)' left the speech and stays on screen as 'فيروس ميت · inactivated' (no brackets, so RTL cannot flip it). Caption and graphic labels changed to match; the YouTube English summary now says 'no live virus (most flu shots use an inactivated virus)'.",
+    "Review 2: Beat 5 study framing (medical FIX): spoken line now says 'دراسة قديمة' and the graphic label is 'مفيش فرق ملحوظ في الدراسة دي', so a single trial recruited in 1994 is not read as 'the shot never causes fever or headache'. A Cochrane 2018 row (PubMed 29388196, DOI 10.1002/14651858.CD001269.pub6) was added to claims[] and the YouTube sources to document why beat 4 and beat 5 do not contradict each other. YouTube, Instagram and Facebook study sentences say 'older study / دراسة قديمة'.",
+    "Review 2: Spoken numbers in beat 5 are now Egyptian words (تمنمية وتسعة وأربعين، خمسة وتلاتين، أربعة وتلاتين) while digits stay in captionEn, onScreen and the captions, so the checker's no-digits rule and the TTS pronunciation are both met.",
+    "Review 2: Re-timed 7 beats to 0-4-7-12-21-34-38-43 s; targetSeconds 43 (was 40). 99 spoken words; beats run 2.0 to 2.44 words per second (beat 5: 31 words in 13 s). The extra 3 s come from the medical word additions ('قديمة', the spelled numbers, the persistence trigger); no content was trimmed because S03 is not a trim pack, and the tie-back beat is kept.",
+    "Review 2: Beat 4 hedge: first 'غالبًا' became 'عادةً' (language NIT) so the two hedges do not repeat in one breath group; both hedges are kept. Caption split into three cues.",
+    "Review 2: Beat 7 and call to action: one concrete question for the viewer's own doctor, 'لو الأعراض طوّلت.. اسأل دكتورك: دي من الحقنة ولا حاجة تانية؟' (11 words in 5 s). It merges the medical NIT (add a persistence trigger) with the batch rule (a topic-specific question, no pharmacist, no share-bait). The pharmacist was removed from the spoken line, the on-screen card and all captions.",
+    "Review 2: Hook verb unified (editorial): spoken and on-screen now both say 'بتجيب لك الإنفلونزا'. On-screen text is 'الحقنة بتجيب لك الإنفلونزا؟ خرافة ولا حقيقة؟' (7 words, no diacritics) to stay inside the 7-word limit; the spoken hook is unchanged (8 words). The series phrase 'خرافة ولا حقيقة؟' stays here because S01 changed its spoken hook to 'بينفع ولا لأ؟', so the batch no longer repeats the same spoken skeleton back to back.",
+    "Review 2: Beat 6 on-screen text replaced with the spoken wording, 'التعب بعد الحقنة مش معناه إنها عديتك' (no '≠' sign, no diacritics). Beat 7 and ytTitle wording fixed per the language review (see the change log).",
+    "Review 2: Emergency line (medical NIT, merged with the batch order rule): 'صعوبة تنفس أو دوخة بعد التطعيم؟ إسعاف: 123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك', on screen from beat 4 to the end and in all captions. 'أعراض شديدة' was replaced by the CDC allergic-reaction signs, 'طوارئ' by 'إسعاف' (123 is the ambulance number on both government travel pages), and the order stays 123 then 911. The Egypt note no longer cites the stale 2026-03-19 Canada travel-page date; the page now shows 01 December 2026 and still says ambulance 123.",
+    "Review 2: Standard on-screen footer 'معلومات عامة للتثقيف، مش بديل لدكتورك' now runs from beat 2 (first content beat) to the end; the old emergency-only footer is now the separate emergency line above it.",
+    "Review 2: Credential moved from beat 2 (0:04) to the last beat only (last 4 seconds, 39 to 43 s), exactly 'د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)'. It appears in the YouTube description only (no trailing full stop now) and in no Instagram, TikTok or Facebook caption.",
+    "Review 2: AI-presenter disclosure added: on-screen tag 'مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice' for the whole video (beat 1 visual note); YouTube description gets the Arabic and English disclosure lines after the English summary; Instagram, TikTok and Facebook get 'المقدّم والصوت مولّدين بالذكاء الاصطناعي (AI).' directly after the hook sentence. Upload-step reminder to switch on each platform's AI label is in openChecks.",
+    "Review 2: All visual notes rewritten for an AI avatar plus animated graphics (editorial): no hand-held card and no nod; the card became a graphic. The first frame is a graphic-first cause-and-effect card (syringe icon, arrow with a question mark, virus icon) over the upper two-thirds with the avatar below, which differs from S01's capsule-and-virus card and S09's doctor-alone frame. The bar chart is an exact typed graphic with the axis from zero and the time frame typed under the bars. The red stamp is kept as the myth-series signature and lands on the arrow, not on a number.",
+    "Review 2: Captions rewritten: ytTitle 'حقنة الإنفلونزا بتجيب لك الإنفلونزا؟ خرافة ولا حقيقة؟' (no colon, with the question mark); YouTube description keeps one English summary paragraph, then the two disclosure lines; Instagram first line is a complete hook under 125 characters followed by the AI line; TikTok has 4 hashtags and no #Shorts; Facebook gets 3 hashtags; 'وكالة الصحة العامة الكندية (PHAC)' is used for the agency name; one optional caption line (protection takes about two weeks and is not complete) was added to YouTube, Instagram and Facebook from the medical NIT, worded from the CDC and Canadian Immunization Guide quotes and not as '100%'.",
+    "Review 2: claims[] updated to what is now spoken or shown. The killed-virus claim was reworded (no live virus; most are killed). New rows: mFLUSIVA background (NEEDS_CHECK, not spoken), Cochrane 2018, protection-takes-two-weeks (caption only), Alberta 911. Rows whose wording did not change keep VERIFIED, and every source was opened again in this pass. Pack status stays READY: the only open checks are non-blocking background and production items.",
+    "Review 2: filmingNote rewritten as the AI-avatar production note (what the avatar does, what the graphics do, the tag, footer, emergency line and credential timing)."
+  ],
+  "filmingNote": "AI-avatar production note. Dr. Ahmed is an AI avatar with a generated voice: waist-up, vertical 9:16, plain background, speaking to camera, calm, hands still. He does not hold, point at or touch anything, and no nod or expression is requested; the earlier hand-held syringe card is now a graphic. Every object is an animated flat graphic placed beside or over him: the syringe, arrow, question mark and virus icons of the first frame, the red 'خرافة' stamp (myth-series signature, landing on the arrow), the vial and crossed-out live-virus icons, the arm icon with three typed labels and the timeline bar, the exact two-bar chart (axis from zero, bars drawn from 35.2% and 34.1%, labelled 35% and 34%, with the time frame under the bars and a plain-text source tag), and the closing question card. No real product, no brand, no logo, no generated text on any icon (all text is typed overlay), no patient, no lab report. Spoken Arabic is Egyptian colloquial with no Latin-script words and no digits; the numbers in beat 5 are spelled out. Always on screen: from frame one the small tag 'مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice' outside the right 15% and bottom 22% UI zones; from beat 2 the footer 'معلومات عامة للتثقيف، مش بديل لدكتورك'; from beat 4 the emergency line 'صعوبة تنفس أو دوخة بعد التطعيم؟ إسعاف: 123 (مصر) / 911 (كندا وأمريكا) / أو رقم الطوارئ في بلدك', each number as its own left-to-right run. Credential lower third exactly 'د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)' in the last 4 seconds only (39 to 43 s). One call to action only, as the last spoken line. Before upload, check each exported frame for invented text or brand marks, and switch on each platform's AI / synthetic-content label."
+}

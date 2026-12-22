@@ -1,0 +1,31 @@
+{
+ "_about": "IPA segments typed in a script as /.../ -> the plain Arabic word they stand for. Keys have stress marks removed and g written as ɡ (U+0261). Seeded from clone/el/SXX_el_report*.json 'subs' and the calibration clips. Add entries here when a script uses a new IPA word; avwatch warns loudly about every segment it cannot map.",
+ "words": {
+  "bijirɡaʕ": "بيرجع",
+  "bithaːɡem": "بتهاجم",
+  "bitɡiːb": "بتجيب",
+  "bitʕaːleɡ": "بتعالج",
+  "biɡiːb": "بيجيب",
+  "elɡawaːb": "الجواب",
+  "elɡaːja": "الجاية",
+  "elɡebna": "الجبنة",
+  "elʔeɡaːba": "الإجابة",
+  "elʕaːɡela": "العاجلة",
+  "ennatiːɡa": "النتيجة",
+  "lelʕelaːɡ": "للعلاج",
+  "mofaːɡeʔ": "مفاجئ",
+  "moraːɡaʕa": "مراجعة",
+  "waɡaʕ": "وجع",
+  "welɡaːhez": "والجاهز",
+  "wennetaːjeɡ": "والنتايج",
+  "ħaɡaːt": "حاجات",
+  "ħaːɡa": "حاجة",
+  "ɡalˤtˤa": "جلطة",
+  "ɡamʕejja": "جمعية",
+  "ɡatlak": "جتلك",
+  "ɡaːb": "جاب",
+  "ɡraːm": "جرام",
+  "ʕaːɡela": "عاجلة",
+  "ʕelaːɡi": "علاجي"
+ }
+}

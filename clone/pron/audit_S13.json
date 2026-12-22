@@ -1,0 +1,566 @@
+{
+ "pack": "S13",
+ "items": [
+  {
+   "line": 1,
+   "word": "أكل",
+   "kind": "homograph",
+   "meaning_intended": "eating (noun)",
+   "egyptian_reading": "أَكْل",
+   "ipa": "/ˈʔakl/",
+   "why": "Unvowelled, an Arabic reader can take it as the verb akala (he ate) right before السكر; here it is the noun 'eating'. Egyptian ʔakl is one closed syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 1,
+   "word": "السُّكَّر",
+   "kind": "vowel_stress",
+   "meaning_intended": "sugar",
+   "egyptian_reading": "السُّكَّر",
+   "ipa": "/esˈsokːar/",
+   "why": "Egyptian reads the article as el- (assimilated: es-sokkar), u as o, geminate kk; stress on the heavy penult sok. Standard would give as-sukkar.",
+   "confidence": "medium"
+  },
+  {
+   "line": 1,
+   "word": "بيجيب",
+   "kind": "geem",
+   "meaning_intended": "causes / brings",
+   "egyptian_reading": "بِيجِيب",
+   "ipa": "/biˈɡiːb/",
+   "why": "ج=[ɡ]; bi- prefix; stress on the final superheavy ɡiːb.",
+   "confidence": "high"
+  },
+  {
+   "line": 1,
+   "word": "السُّكَّري",
+   "kind": "vowel_stress",
+   "meaning_intended": "diabetes",
+   "egyptian_reading": "السُّكَّري",
+   "ipa": "/esˈsokːari/",
+   "why": "Egyptian es-sokkari: assimilated article, u->o, short final -i; Cairene stress falls on the antepenult sok because the penult ka is light.",
+   "confidence": "medium"
+  },
+  {
+   "line": 2,
+   "word": "الجواب",
+   "kind": "geem",
+   "meaning_intended": "the answer",
+   "egyptian_reading": "الجَوَاب",
+   "ipa": "/elɡaˈwaːb/",
+   "why": "ج=[ɡ]; stress on the final superheavy waːb.",
+   "confidence": "high"
+  },
+  {
+   "line": 2,
+   "word": "نص",
+   "kind": "homograph",
+   "meaning_intended": "half",
+   "egyptian_reading": "نُصّ",
+   "ipa": "/ˈnosˤː/",
+   "why": "Unvowelled نص is read Standard as naṣṣ (text) or niṣf. Colloquial 'half' is nuṣṣ: emphatic geminate sˤː with o.",
+   "confidence": "high"
+  },
+  {
+   "line": 2,
+   "word": "الحقيقة",
+   "kind": "qaaf",
+   "meaning_intended": "the truth",
+   "egyptian_reading": "الحَقِيقَة",
+   "ipa": "/elħaˈʔiːʔa/",
+   "why": "Everyday word: ق=[ʔ] in Egyptian speech (not [q]); stress on the heavy penult ʔiː.",
+   "confidence": "medium"
+  },
+  {
+   "line": 3,
+   "word": "نص",
+   "kind": "homograph",
+   "meaning_intended": "half",
+   "egyptian_reading": "نُصّ",
+   "ipa": "/ˈnosˤː/",
+   "why": "Same as line 2: colloquial nuṣṣ (half), not naṣṣ (text).",
+   "confidence": "high"
+  },
+  {
+   "line": 3,
+   "word": "أكل",
+   "kind": "homograph",
+   "meaning_intended": "eating (noun)",
+   "egyptian_reading": "أَكْل",
+   "ipa": "/ˈʔakl/",
+   "why": "Unvowelled, an Arabic reader can take it as the verb akala (he ate) right before السكر; here it is the noun 'eating'. Egyptian ʔakl is one closed syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 3,
+   "word": "السُّكَّر",
+   "kind": "vowel_stress",
+   "meaning_intended": "sugar",
+   "egyptian_reading": "السُّكَّر",
+   "ipa": "/esˈsokːar/",
+   "why": "Same as line 1.",
+   "confidence": "medium"
+  },
+  {
+   "line": 3,
+   "word": "لوحده",
+   "kind": "vowel_stress",
+   "meaning_intended": "by itself / alone",
+   "egyptian_reading": "لِوَحْدُه",
+   "ipa": "/leˈwaħdu/",
+   "why": "Egyptian le-waħdu: prefix le-, suffix -u (not -ihi/-ahu); stress on the heavy penult waħ.",
+   "confidence": "medium"
+  },
+  {
+   "line": 3,
+   "word": "السُّكَّري",
+   "kind": "vowel_stress",
+   "meaning_intended": "diabetes",
+   "egyptian_reading": "السُّكَّري",
+   "ipa": "/esˈsokːari/",
+   "why": "Same as line 1.",
+   "confidence": "medium"
+  },
+  {
+   "line": 4,
+   "word": "النوع",
+   "kind": "vowel_stress",
+   "meaning_intended": "the type",
+   "egyptian_reading": "النُّوع",
+   "ipa": "/enˈnoːʕ/",
+   "why": "Cairene aw -> oː (nooʕ, not nawʕ); article assimilates (en-); stress on the final superheavy noːʕ.",
+   "confidence": "medium"
+  },
+  {
+   "line": 4,
+   "word": "ذاتية",
+   "kind": "th_dh_zh",
+   "meaning_intended": "autoimmune (lit. self-, auto-)",
+   "egyptian_reading": "زَاتِيَّة",
+   "ipa": "/zaːˈtejːa/",
+   "why": "Literary word, so ذ is read z in Egyptian (Standard would give an interdental ð); -iyya -> -eyya; stress on the heavy penult tej.",
+   "confidence": "medium"
+  },
+  {
+   "line": 5,
+   "word": "بتهاجم",
+   "kind": "geem",
+   "meaning_intended": "it attacks (fem. sg.)",
+   "egyptian_reading": "بِتْهَاجِم",
+   "ipa": "/bitˈhaːɡem/",
+   "why": "ج=[ɡ]; bi-t- prefix; stress on the long penult haː.",
+   "confidence": "high"
+  },
+  {
+   "line": 5,
+   "word": "بتعمل",
+   "kind": "vowel_stress",
+   "meaning_intended": "(they) make / produce",
+   "egyptian_reading": "بِتِعْمِل",
+   "ipa": "/biˈtiʕmel/",
+   "why": "Egyptian bi-tiʕmel (3rd fem. sg.); a Standard reader may say bitaʕmal. Stress on the heavy penult tiʕ.",
+   "confidence": "medium"
+  },
+  {
+   "line": 5,
+   "word": "الإنسولين",
+   "kind": "loanword",
+   "meaning_intended": "the insulin",
+   "egyptian_reading": "الإِنْسُولِين",
+   "ipa": "/elʔensuˈliːn/",
+   "why": "Loanword: Egyptian says ʔensuliːn with e and o-like u, stress on the final superheavy liːn.",
+   "confidence": "medium"
+  },
+  {
+   "line": 6,
+   "word": "النوع",
+   "kind": "vowel_stress",
+   "meaning_intended": "the type",
+   "egyptian_reading": "النُّوع",
+   "ipa": "/enˈnoːʕ/",
+   "why": "Same as line 4.",
+   "confidence": "medium"
+  },
+  {
+   "line": 6,
+   "word": "ليه",
+   "kind": "vowel_stress",
+   "meaning_intended": "it has (for it)",
+   "egyptian_reading": "لِيه",
+   "ipa": "/ˈleːh/",
+   "why": "Egyptian leːh (both 'has' and 'why'); Standard may produce layh/liyyah.",
+   "confidence": "medium"
+  },
+  {
+   "line": 7,
+   "word": "بيتغير",
+   "kind": "vowel_stress",
+   "meaning_intended": "it changes",
+   "egyptian_reading": "بِيتْغَيَّر",
+   "ipa": "/bitˈɣajːar/",
+   "why": "Egyptian bi-tɣayyar (form V, with bi- short); stress on the heavy penult ɣaj. Standard would give a long ii and a different vowel pattern.",
+   "confidence": "medium"
+  },
+  {
+   "line": 7,
+   "word": "زي",
+   "kind": "vowel_stress",
+   "meaning_intended": "like / such as",
+   "egyptian_reading": "زَيّ",
+   "ipa": "/ˈzajː/",
+   "why": "Egyptian zayy (one syllable, geminate y); the Standard reading ziː is wrong.",
+   "confidence": "medium"
+  },
+  {
+   "line": 7,
+   "word": "تاريخ",
+   "kind": "vowel_stress",
+   "meaning_intended": "history (family history)",
+   "egyptian_reading": "تَارِيخ",
+   "ipa": "/taˈriːx/",
+   "why": "Cairene taˈriːx (short first a, stress on the final superheavy riːx); Standard has a long first vowel and a different stress.",
+   "confidence": "medium"
+  },
+  {
+   "line": 7,
+   "word": "العيلة",
+   "kind": "vowel_stress",
+   "meaning_intended": "the family",
+   "egyptian_reading": "العِيلَة",
+   "ipa": "/elˈʕeːla/",
+   "why": "Colloquial ʕeːla (ay -> eː), stress on the heavy penult ʕeː; Standard would read ʕayla.",
+   "confidence": "medium"
+  },
+  {
+   "line": 7,
+   "word": "والسن",
+   "kind": "homograph",
+   "meaning_intended": "and age",
+   "egyptian_reading": "وِالسِّنّ",
+   "ipa": "/wesˈsinː/",
+   "why": "Unvowelled السن is also sunn/sīn/sinn (tooth); here 'age' = sinn, with we- and assimilated article; stress on the final superheavy sinː.",
+   "confidence": "medium"
+  },
+  {
+   "line": 8,
+   "word": "يتغير",
+   "kind": "vowel_stress",
+   "meaning_intended": "(it) changes",
+   "egyptian_reading": "يِتْغَيَّر",
+   "ipa": "/jitˈɣajːar/",
+   "why": "Egyptian yi-tɣayyar (not Standard yataɣayyaru); stress on the heavy penult ɣaj.",
+   "confidence": "medium"
+  },
+  {
+   "line": 8,
+   "word": "زي",
+   "kind": "vowel_stress",
+   "meaning_intended": "like / such as",
+   "egyptian_reading": "زَيّ",
+   "ipa": "/ˈzajː/",
+   "why": "Same as line 7.",
+   "confidence": "medium"
+  },
+  {
+   "line": 8,
+   "word": "وقلة",
+   "kind": "qaaf",
+   "meaning_intended": "and lack (of), construct state",
+   "egyptian_reading": "وِقِلِّةْ",
+   "ipa": "/weˈʔelːet/",
+   "why": "Colloquial qilla: ق=[ʔ]; in construct (before الحركة) it takes -et; stress on the heavy penult ʔel.",
+   "confidence": "medium"
+  },
+  {
+   "line": 9,
+   "word": "والنص",
+   "kind": "homograph",
+   "meaning_intended": "and the half",
+   "egyptian_reading": "وِالنُّصّ",
+   "ipa": "/wenˈnosˤː/",
+   "why": "Unvowelled النص is read Standard as an-naṣṣ (the text). Colloquial 'the half' = en-nuṣṣ, emphatic geminate; stress on the final superheavy nosˤː.",
+   "confidence": "medium"
+  },
+  {
+   "line": 9,
+   "word": "السكرية",
+   "kind": "vowel_stress",
+   "meaning_intended": "sugary (fem.)",
+   "egyptian_reading": "السُّكَّرِيَّة",
+   "ipa": "/essokːaˈrejːa/",
+   "why": "Egyptian es-sokkareyya: assimilated article, u->o, -iyya -> -eyya; stress on the heavy penult rej.",
+   "confidence": "medium"
+  },
+  {
+   "line": 10,
+   "word": "مراجعة",
+   "kind": "geem",
+   "meaning_intended": "a review",
+   "egyptian_reading": "مُرَاجَعَة",
+   "ipa": "/moˈraːɡaʕa/",
+   "why": "ج=[ɡ]; stress on the heavy antepenult raː (penult ɡa is light).",
+   "confidence": "high"
+  },
+  {
+   "line": 10,
+   "word": "لسبعتاشر",
+   "kind": "vowel_stress",
+   "meaning_intended": "of seventeen",
+   "egyptian_reading": "لِسَبَعْتَاشَر",
+   "ipa": "/lesabaʕˈtaːʃar/",
+   "why": "Colloquial numeral 17 (sabaʕtaːʃar) with prefix le-; a Standard reader cannot parse it. Stress on the long penult taː.",
+   "confidence": "medium"
+  },
+  {
+   "line": 10,
+   "word": "اليوم",
+   "kind": "vowel_stress",
+   "meaning_intended": "the day",
+   "egyptian_reading": "اليُوم",
+   "ipa": "/elˈjoːm/",
+   "why": "Cairene aw -> oː (yoːm, not yawm); stress on the final superheavy joːm.",
+   "confidence": "high"
+  },
+  {
+   "line": 11,
+   "word": "نسبية",
+   "kind": "vowel_stress",
+   "meaning_intended": "relative (fem.)",
+   "egyptian_reading": "نِسْبِيَّة",
+   "ipa": "/nesˈbejːa/",
+   "why": "Egyptian -iyya -> -eyya; stress on the heavy penult bej (Standard nisbiyya).",
+   "confidence": "medium"
+  },
+  {
+   "line": 11,
+   "word": "تلاتاشر",
+   "kind": "vowel_stress",
+   "meaning_intended": "thirteen",
+   "egyptian_reading": "تَلَتَّاشَر",
+   "ipa": "/talatˈtaːʃar/",
+   "why": "Colloquial numeral 13: short vowels in talat-, stress on the long penult taː. A letter-by-letter reader lengthens the first vowels.",
+   "confidence": "medium"
+  },
+  {
+   "line": 11,
+   "word": "المية",
+   "kind": "homograph",
+   "meaning_intended": "the hundred (in 'per cent': في المية)",
+   "egyptian_reading": "المِيَّة",
+   "ipa": "/elˈmijːa/",
+   "why": "Same spelling as المية 'the water' (mayya, line 15); here it is miyya = hundred (percent). Stress on the heavy penult mij.",
+   "confidence": "high"
+  },
+  {
+   "line": 12,
+   "word": "السُّكَّري",
+   "kind": "vowel_stress",
+   "meaning_intended": "diabetes",
+   "egyptian_reading": "السُّكَّري",
+   "ipa": "/esˈsokːari/",
+   "why": "Same as line 1.",
+   "confidence": "medium"
+  },
+  {
+   "line": 12,
+   "word": "النوع",
+   "kind": "vowel_stress",
+   "meaning_intended": "the type",
+   "egyptian_reading": "النُّوع",
+   "ipa": "/enˈnoːʕ/",
+   "why": "Same as line 4.",
+   "confidence": "medium"
+  },
+  {
+   "line": 13,
+   "word": "نحسب",
+   "kind": "vowel_stress",
+   "meaning_intended": "we account for / adjust for",
+   "egyptian_reading": "نِحْسِب",
+   "ipa": "/ˈneħseb/",
+   "why": "Egyptian ne-ħseb (1st pl. subjunctive); Standard would give naħsub/naħsib. Stress on the heavy penult neħ.",
+   "confidence": "medium"
+  },
+  {
+   "line": 13,
+   "word": "تأثير",
+   "kind": "th_dh_zh",
+   "meaning_intended": "effect / influence",
+   "egyptian_reading": "تَأْثِير",
+   "ipa": "/taʔˈsiːr/",
+   "why": "Literary word: ث is read s in Egyptian (Standard ð/θ would be wrong); stress on the final superheavy siːr.",
+   "confidence": "high"
+  },
+  {
+   "line": 14,
+   "word": "إثبات",
+   "kind": "th_dh_zh",
+   "meaning_intended": "proof",
+   "egyptian_reading": "إِثْبَات",
+   "ipa": "/ʔesˈbaːt/",
+   "why": "Literary word: ث is read s in Egyptian (esbaːt); stress on the final superheavy baːt.",
+   "confidence": "high"
+  },
+  {
+   "line": 15,
+   "word": "بس",
+   "kind": "homograph",
+   "meaning_intended": "but",
+   "egyptian_reading": "بَسّ",
+   "ipa": "/ˈbasː/",
+   "why": "Egyptian conjunction bass; unvowelled it can be read bus (bus) or bas.",
+   "confidence": "medium"
+  },
+  {
+   "line": 15,
+   "word": "جمعية",
+   "kind": "geem",
+   "meaning_intended": "association",
+   "egyptian_reading": "جَمْعِيَّة",
+   "ipa": "/ɡamʕeˈjːa/",
+   "why": "ج=[ɡ]; IPA as given in the task for this word.",
+   "confidence": "high"
+  },
+  {
+   "line": 15,
+   "word": "السُّكَّري",
+   "kind": "vowel_stress",
+   "meaning_intended": "diabetes",
+   "egyptian_reading": "السُّكَّري",
+   "ipa": "/esˈsokːari/",
+   "why": "Same as line 1.",
+   "confidence": "medium"
+  },
+  {
+   "line": 15,
+   "word": "الكندية",
+   "kind": "homograph",
+   "meaning_intended": "Canadian (fem.)",
+   "egyptian_reading": "الكَنَدِيَّة",
+   "ipa": "/elkanaˈdejːa/",
+   "why": "Unvowelled it can be read al-kindiyya (from Kinda/al-Kindi). It means Canadian: kanadeyya, stress on the penult dej.",
+   "confidence": "medium"
+  },
+  {
+   "line": 15,
+   "word": "بتوصي",
+   "kind": "homograph",
+   "meaning_intended": "(it) recommends",
+   "egyptian_reading": "بِتْوَصِّي",
+   "ipa": "/bitˈwasˤːi/",
+   "why": "Colloquial form II wassˤa: bi-twassˤi (emphatic sˤ, geminate). A Standard reader may produce bitawsiː / tūṣī.",
+   "confidence": "medium"
+  },
+  {
+   "line": 15,
+   "word": "بشرب",
+   "kind": "homograph",
+   "meaning_intended": "with drinking (bi- + shorb)",
+   "egyptian_reading": "بِشُرْب",
+   "ipa": "/beˈʃorb/",
+   "why": "Unvowelled it can be read baʃrab 'I drink'; here it is the preposition bi- plus the noun shorb (drinking). Stress on the final superheavy ʃorb.",
+   "confidence": "high"
+  },
+  {
+   "line": 15,
+   "word": "المَيّة",
+   "kind": "homograph",
+   "meaning_intended": "the water",
+   "egyptian_reading": "المَيَّة",
+   "ipa": "/elˈmajːa/",
+   "why": "Same spelling as المية 'the hundred' (miyya, line 11); with the fatha it is mayya = water. Stress on the heavy penult maj.",
+   "confidence": "medium"
+  },
+  {
+   "line": 15,
+   "word": "السكرية",
+   "kind": "vowel_stress",
+   "meaning_intended": "sugary (fem.)",
+   "egyptian_reading": "السُّكَّرِيَّة",
+   "ipa": "/essokːaˈrejːa/",
+   "why": "Same as line 9.",
+   "confidence": "medium"
+  },
+  {
+   "line": 16,
+   "word": "إنت",
+   "kind": "vowel_stress",
+   "meaning_intended": "you (masc.)",
+   "egyptian_reading": "إِنْتَ",
+   "ipa": "/ˈʔenta/",
+   "why": "Egyptian ʔenta; a Standard reader says ʔint.",
+   "confidence": "medium"
+  },
+  {
+   "line": 16,
+   "word": "عيلتك",
+   "kind": "vowel_stress",
+   "meaning_intended": "your family",
+   "egyptian_reading": "عِيلْتَك",
+   "ipa": "/ˈʕeːltak/",
+   "why": "Colloquial ʕeːltak (ay -> eː), stress on the heavy first syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 16,
+   "word": "عنده",
+   "kind": "vowel_stress",
+   "meaning_intended": "he has",
+   "egyptian_reading": "عَنْدُه",
+   "ipa": "/ˈʕandu/",
+   "why": "Egyptian ʕandu (not Standard ʕindahu); stress on the heavy first syllable.",
+   "confidence": "medium"
+  },
+  {
+   "line": 16,
+   "word": "السُّكَّري",
+   "kind": "vowel_stress",
+   "meaning_intended": "diabetes",
+   "egyptian_reading": "السُّكَّري",
+   "ipa": "/esˈsokːari/",
+   "why": "Same as line 1.",
+   "confidence": "medium"
+  },
+  {
+   "line": 17,
+   "word": "اسأل",
+   "kind": "homograph",
+   "meaning_intended": "ask! (imperative)",
+   "egyptian_reading": "اِسْأَل",
+   "ipa": "/ˈʔesʔal/",
+   "why": "Unvowelled it can be read as 'I ask' (ʔasʔal); here it is the imperative ʔesʔal.",
+   "confidence": "medium"
+  },
+  {
+   "line": 17,
+   "word": "دكتورك",
+   "kind": "loanword",
+   "meaning_intended": "your doctor",
+   "egyptian_reading": "دُكْتُورَك",
+   "ipa": "/dokˈtoːrak/",
+   "why": "Loanword: Egyptian doktoːr with o vowels; stress on the heavy penult toː.",
+   "confidence": "medium"
+  },
+  {
+   "line": 17,
+   "word": "إيه",
+   "kind": "vowel_stress",
+   "meaning_intended": "what",
+   "egyptian_reading": "إِيه",
+   "ipa": "/ˈʔeːh/",
+   "why": "Egyptian ʔeːh; a Standard reader may say ʔiyyah.",
+   "confidence": "medium"
+  },
+  {
+   "line": 17,
+   "word": "حالتي",
+   "kind": "vowel_stress",
+   "meaning_intended": "my condition / case",
+   "egyptian_reading": "حَالْتِي",
+   "ipa": "/ˈħaːlti/",
+   "why": "Colloquial ħaːlti (short -ti with no vowel after l); Standard ħaːlatiː is longer and differently stressed.",
+   "confidence": "medium"
+  }
+ ],
+ "notes": "Audited all 17 lines token by token. All 5 ج tokens are listed (بيجيب, الجواب, بتهاجم, مراجعة, جمعية). Every ق/ث/ذ token is covered: الحقيقة, وقلة (qaaf); تأثير, إثبات, ذاتية (th/dh). No ظ in the pack. Key semantic risks: أكل (verb 'ate' vs noun 'eating'), نص/والنص (naṣṣ 'text' vs nuṣṣ 'half'), المية (hundred, line 11) vs المَيّة (water, line 15), بشرب (baʃrab 'I drink' vs bi-ʃorb), اسأل. The script already carries partial tashkeel on السُّكَّر / السُّكَّري / المَيّة: these tokens are listed exactly as written (with the diacritics) because the dictionary matches whole tokens; if the diacritics are stripped, the entry must be re-keyed. Deliberately NOT listed (a standard Arabic TTS reads them acceptably, or the Egyptian form is uncertain): مش، سبب، مرض، مناعة، المناعة، الخلايا، اللي، التاني، عوامل، خطر، منها، ومنها، ممكن، الوزن، الحركة، الأول، أول، المشروبات، دراسة، كل، كوباية (kobbaaya vs koobaaya is uncertain, so no IPA), حوالي، حتى، بعد، مرتبطة، بزيادة، ارتباط، بدل، حد، آكل، وأشرب، ده، لو، أو. Stress follows the Cairene rule (final superheavy, else heavy penult, else antepenult). Geminates are written with ː, article assimilation with doubled letters (es-s, en-n, wes-s)."
+}

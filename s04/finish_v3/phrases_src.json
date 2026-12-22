@@ -1,0 +1,33 @@
+{
+ "_comment": "Hand-written caption phrase split of lines_S04_final.json (S04, 12-LINE version: pack lines 1,3,4,5,6,7,8,9,10,13,14,15; lines 2, 11 and 12 are removed and have no captions). One entry per spoken line; every phrase 2-5 words. 'ar' = burned caption (Egyptian Arabic, text exactly as in the lines file); 'en' = English sidecar chunk, '' = the previous English chunk simply continues over this Arabic phrase. No emergency numbers appear in any caption (they are not spoken). make_spans.py adds the 'spans' (seconds of the original clip) for the lines that are recorded.",
+ "lines": [
+ {"n": 1, "phrases": [{"ar": "عندك سكر وناوي تصوم؟", "en": "Have diabetes and plan to fast?"}]},
+ {"n": 3, "phrases": [{"ar": "تصوم ولا لأ؟", "en": "Fast or not?"},
+                                {"ar": "ده مينفعش نجاوب عليه", "en": "A video can't answer that."},
+                                {"ar": "في فيديو…", "en": ""}]},
+ {"n": 4, "phrases": [{"ar": "التقييم شخصي،", "en": "The assessment is personal,"},
+                                {"ar": "ودكتورك ممكن ينصحك", "en": "and your doctor may advise you"},
+                                {"ar": "بالصيام أو لأ.", "en": "to fast or not."}]},
+ {"n": 5, "phrases": [{"ar": "الإرشادات دي للبالغين", "en": "These guidelines are for adults"},
+                                {"ar": "بسكر من النوع الأول أو التاني.", "en": "with type 1 or type 2 diabetes."}]},
+ {"n": 6, "phrases": [{"ar": "ليه؟ الهدف", "en": "Why? To lower"},
+                                {"ar": "تقليل خطر", "en": "the risk"},
+                                {"ar": "هبوط السكر…", "en": "of low blood sugar."}]},
+ {"n": 7, "phrases": [{"ar": "وفي الكشف", "en": "At the visit"},
+                                {"ar": "بيتناقش معاك الأدوية", "en": "you discuss medicines,"},
+                                {"ar": "والأكل وقياس السكر.", "en": "meals and glucose checks."}]},
+ {"n": 8, "phrases": [{"ar": "ولو في رمضان", "en": "If during Ramadan"},
+                                {"ar": "حصل هبوط سكر…", "en": "you have an episode of low blood sugar,"}]},
+ {"n": 9, "phrases": [{"ar": "أو ظهرت أعراض", "en": "or symptoms"},
+                                {"ar": "ارتفاع السكر…", "en": "of high blood sugar…"}]},
+ {"n": 10, "phrases": [{"ar": "الإرشادات بتنصح", "en": "the guidelines advise"},
+                                {"ar": "إنك تفطر", "en": "breaking the fast"},
+                                {"ar": "وتطلب مساعدة طبية فورًا.", "en": "and getting medical help right away."}]},
+ {"n": 13, "phrases": [{"ar": "وماتغيّرش دواك لوحدك.", "en": "Don't change your medicine on your own."},
+                                {"ar": "اسأل دكتورك دلوقتي،", "en": "Ask your doctor now,"}]},
+ {"n": 14, "phrases": [{"ar": "حتى لو رمضان قرّب:", "en": "even if Ramadan is close:"},
+                                {"ar": "إمتى أعمل التقييم،", "en": "when should I be assessed,"}]},
+ {"n": 15, "phrases": [{"ar": "وعلاجي محتاج", "en": "and does my treatment"},
+                                {"ar": "يتعدّل ولا لأ؟", "en": "need adjusting?"}]}
+ ]
+}

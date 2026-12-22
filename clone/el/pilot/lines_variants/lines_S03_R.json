@@ -1,0 +1,145 @@
+[
+ {
+  "n": 1,
+  "beat": 1,
+  "ar": "حقنة الإنفلونزا بتجيب لك الإنفلونزا… خرافة ولا حقيقة؟",
+  "en": "Does the flu shot give you the flu? Myth or fact?",
+  "approxSeconds": 3.5,
+  "note": "الهوك: ابدأ بنبرة فضولية ودافية، ووقفة صغيرة عند الـ«…». وبعدها «خرافة ولا حقيقة؟» سؤال مفتوح للمشاهد.",
+  "noteEn": "Hook: start curious and warm, with a small pause at the '…'. Then 'خرافة ولا حقيقة؟' is an open question to the viewer.",
+  "digits": false,
+  "words": 8
+ },
+ {
+  "n": 2,
+  "beat": 2,
+  "ar": "الإجابة: خرافة. الحقنة مش ممكن تعديك بالإنفلونزا.",
+  "en": "The answer: myth. The shot cannot give you the flu.",
+  "approxSeconds": 3.0,
+  "note": "قول «خرافة» بوضوح وبثقة، وخد وقفة صغيرة بعدها قبل ما تكمّل. وادّي الدال المشدّدة في «تعدّيك» حقها. نبرة هادية.",
+  "noteEn": "Say 'خرافة' clearly and confidently, then take a small pause before you continue. Give the doubled 'د' in 'تعدّيك' its weight. Calm tone.",
+  "digits": false,
+  "words": 7
+ },
+ {
+  "n": 3,
+  "beat": 3,
+  "ar": "ليه؟ عشان الحقنة مفيهاش فيروس حي يعديك…",
+  "en": "Why? No live virus in it to infect you.",
+  "approxSeconds": 3.0,
+  "note": "قول «مفيهاش» و«حي» بوضوح، وماتبلعهمش، وادّي الدال المشدّدة في «يعدّيك» حقها. وقفة صغيرة عند الـ«…».",
+  "noteEn": "Say 'مفيهاش' and 'حي' (live) clearly, don't swallow them, and give the doubled 'د' in 'يعدّيك' its weight. Small pause at the '…'.",
+  "digits": false,
+  "words": 7
+ },
+ {
+  "n": 4,
+  "beat": 3,
+  "ar": "وأغلب الحقن فيها فيروس ميت.",
+  "en": "Most flu shots use a killed (inactivated) virus.",
+  "approxSeconds": 2.2,
+  "note": "قول «أغلب» بوضوح (ماتبلعهاش) و«ميت» واضحة، لأنها عكس «حي» في السطر اللي فات.",
+  "noteEn": "Say 'أغلب' (most) clearly, don't swallow it, and say 'ميت' (killed) clearly, since it is the opposite of 'حي' in the previous line.",
+  "digits": false,
+  "words": 5
+ },
+ {
+  "n": 5,
+  "beat": 4,
+  "ar": "طب ليه ناس بتتعب بعدها؟",
+  "en": "Why do some people feel unwell afterwards?",
+  "approxSeconds": 2.2,
+  "note": "سؤال حقيقي بنبرة فضول هادي، من غير تخويف. وقفة صغيرة بعد علامة الاستفهام.",
+  "noteEn": "A real question in a calm, curious tone, not alarming. Small pause after the question mark.",
+  "digits": false,
+  "words": 5
+ },
+ {
+  "n": 6,
+  "beat": 4,
+  "ar": "أعراض بسيطة عادةً: وجع في الدراع، وساعات حرارة خفيفة أو صداع…",
+  "en": "Usually mild: a sore arm, sometimes a low-grade fever or headache.",
+  "approxSeconds": 4.8,
+  "note": "نبرة هادية وبسيطة. قول «عادةً» و«أحيانًا» بوضوح (دول كلمات مهمة)، ووقفة صغيرة عند النقطتين والفاصلة وعند الـ«…» في آخر السطر.",
+  "noteEn": "Calm and simple. Say 'عادةً' and 'أحيانًا' clearly (they are key words); small pause at the colon, the comma and the '…' at the end of the line.",
+  "digits": false,
+  "words": 11
+ },
+ {
+  "n": 7,
+  "beat": 4,
+  "ar": "وغالبًا بتخلص لوحدها في كام يوم.",
+  "en": "Usually gone on their own in a few days.",
+  "approxSeconds": 2.6,
+  "note": "كمّل بنفس الهدوء. قول «غالبًا» بوضوح، و«لوحدها» و«في كام يوم» زي ما هي.",
+  "noteEn": "Keep the same calm. Say 'غالبًا' clearly, and read 'لوحدها' and 'في كام يوم' as written.",
+  "digits": false,
+  "words": 6
+ },
+ {
+  "n": 8,
+  "beat": 5,
+  "ar": "وفي دراسة قديمة على تمنمية وتسعة وأربعين بالغ سليم:",
+  "en": "In one older study of 849 healthy adults:",
+  "approxSeconds": 3.9,
+  "note": "اقرأ «تمنمية وتسعة وأربعين» زي ما هي مكتوبة بالحروف، ببطء وبوضوح. وقفة صغيرة عند النقطتين، والجملة لسه مكمّلة في السطر الجاي، فماتنزّلش صوتك كأنها خلصت.",
+  "noteEn": "Read 'تمنمية وتسعة وأربعين' exactly as spelled in letters, slowly and clearly. Small pause at the colon; the sentence continues in the next line, so do not drop your voice as if it had ended.",
+  "digits": true,
+  "words": 9
+ },
+ {
+  "n": 9,
+  "beat": 5,
+  "ar": "في الأسبوع بعد حقنة وهمية،",
+  "en": "in the week after a placebo shot,",
+  "approxSeconds": 2.2,
+  "note": "سطر قصير وهادي، ومكمّل للسطر اللي قبله. قول «وهمية» بوضوح، وبعدها وقفة صغيرة عند الفاصلة، وكمّل على طول من غير ما تنزّل صوتك.",
+  "noteEn": "Short, calm line that continues the previous one. Say 'وهمية' (placebo) clearly, then a small pause at the comma, and carry straight on without dropping your voice.",
+  "digits": false,
+  "words": 5
+ },
+ {
+  "n": 10,
+  "beat": 5,
+  "ar": "خمسة وتلاتين في المية حسوا بأعراض زي التعب والصداع والحرارة…",
+  "en": "35% had symptoms like tiredness, headache or fever.",
+  "approxSeconds": 4.3,
+  "note": "اقرأ «خمسة وتلاتين في المية» زي ما هي بالحروف، وخلّي «خمسة» واضحة ومختلفة عن «أربعة» في السطر الجاي. وقفة صغيرة عند الـ«…».",
+  "noteEn": "Read 'خمسة وتلاتين في المية' exactly as spelled; make 'خمسة' (five) clearly different from 'أربعة' (four) in the next line. Small pause at the '…'.",
+  "digits": true,
+  "words": 10
+ },
+ {
+  "n": 11,
+  "beat": 5,
+  "ar": "وبعد التطعيم الحقيقي أربعة وتلاتين في المية.",
+  "en": "After the real vaccine? 34%.",
+  "approxSeconds": 3.0,
+  "note": "اقرأ «أربعة وتلاتين في المية» زي ما هي بالحروف، وقول «أربعة» بوضوح عشان ماتتسمعش «خمسة». نبرة هادية ومحايدة.",
+  "noteEn": "Read 'أربعة وتلاتين في المية' exactly as spelled, and say 'أربعة' clearly so it is not heard as 'خمسة'. Calm, neutral tone.",
+  "digits": true,
+  "words": 7
+ },
+ {
+  "n": 12,
+  "beat": 6,
+  "ar": "يعني التعب بعد الحقنة مش معناه إنها عدّتك.",
+  "en": "So feeling tired after the shot does not mean it gave you the flu.",
+  "approxSeconds": 3.5,
+  "note": "نبرة دافية ومبسّطة، كأنك بتلخّص. قول «مش معناه» بوضوح، وادّي الدال المشدّدة في «عدّتك» حقها.",
+  "noteEn": "Warm and simple, like a wrap-up. Say 'مش معناه' clearly and give the doubled 'د' in 'عدّتك' its weight.",
+  "digits": false,
+  "words": 8
+ },
+ {
+  "n": 13,
+  "beat": 7,
+  "ar": "لو الأعراض طوّلت… اسأل دكتورك: دي من الحقنة ولا حاجة تانية؟",
+  "en": "If symptoms last, ask your doctor: is it the shot or something else?",
+  "approxSeconds": 4.8,
+  "note": "آخر سطر: وقفة صغيرة عند الـ«…» وعند النقطتين، وبعدها السؤال بنبرة دافية ومفتوحة (ده الـ call to action الوحيد). اسكت ثانيتين بعد ما تخلص.",
+  "noteEn": "Last line: small pause at the '…' and at the colon, then the question in a warm, open tone (the only call to action). Hold about 2 seconds of silence after it.",
+  "digits": false,
+  "words": 11
+ }
+]

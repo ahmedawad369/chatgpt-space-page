@@ -1,0 +1,41 @@
+{
+ "pack": "S12",
+ "gen": {
+  "tagAr": "مقدّم وصوت بالذكاء الاصطناعي",
+  "tagEn": "AI-generated presenter & voice",
+  "footer": "معلومات عامة للتثقيف، مش بديل لدكتورك",
+  "credential": "د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)",
+  "desc": "S12 - Can I paste my lab results into an AI chatbot? | Dr. Ahmed Awad - Family Physician | AI-generated presenter and voice"
+ },
+ "beats": [
+  {"beat": 1, "rows": [
+    {"kind": "hero", "text": "امسح 3 حاجات قبل الشات بوت", "static": true}
+  ]},
+  {"beat": 2, "rows": [
+    {"kind": "pill", "text": "الاسم · الرقم الصحي/القومي", "line": 3, "f": 0.1},
+    {"kind": "pill", "text": "تاريخ الميلاد (+ أي عنوان أو باركود)", "line": 3, "f": 0.65},
+    {"kind": "hero", "text": "بيقلل الخطر.. مش بيلغيه", "line": 4, "f": 0.3}
+  ],
+   "band": {"kind": "text", "text": "نصيحة عملية"}},
+  {"beat": 3, "rows": [
+    {"kind": "pill", "text": "ممكن يتخزن..", "line": 6, "f": 0.2},
+    {"kind": "pill", "text": "وممكن يدرب النظام", "line": 6, "f": 0.55}
+  ],
+   "band": {"kind": "src", "text": "مكتب مفوض الخصوصية في كندا - Your privacy and AI chatbots (2025)"}},
+  {"beat": 4, "rows": [
+    {"kind": "pill", "text": "دراسة على 1,298 شخص", "line": 7, "f": 0.2},
+    {"kind": "pill", "text": "حالات مكتوبة، مش تحاليل", "line": 8, "f": 0.1, "gold": true}
+  ],
+   "band": {"kind": "src", "text": "Nature Medicine 2026 - 1,298 مشارك في بريطانيا - نماذج من 2024"}},
+  {"beat": 5, "rows": [
+    {"kind": "pill", "text": "مرض مناسب للحالة (حالات مكتوبة، مش تحاليل)", "line": 9, "f": 0.35},
+    {"kind": "hero", "text": "الشات بوت لوحده \u200e94.9%", "line": 10, "f": 0.4},
+    {"kind": "hero", "text": "الناس مع الشات بوت أقل من \u200e34.5%", "line": 11, "f": 0.25}
+  ],
+   "band": {"kind": "src", "text": "Nature Medicine 2026 - 1,298 مشارك في بريطانيا - نماذج من 2024"}},
+  {"beat": 6, "rows": [
+    {"kind": "ask", "label": "اسأل دكتورك:", "text": "النتيجة دي معناها إيه\nبالنسبة لحالتي؟", "line": 13, "f": 0.3}
+  ],
+   "band": {"kind": "emerg", "text": "متستناش رد شات بوت: الإسعاف 123 (مصر) / 911 (كندا وأمريكا)"}}
+ ]
+}

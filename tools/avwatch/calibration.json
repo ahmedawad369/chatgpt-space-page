@@ -1,0 +1,367 @@
+{
+ "version": 1,
+ "generated": "2026-12-21 07:44:01",
+ "ground_truth": "Dr. Ahmed Awad, native Egyptian listener: of five clips only 1 and 5 sounded right",
+ "thresholds": {
+  "phone": {
+   "g_min": 0.5,
+   "g_over_dzh": 2.0,
+   "dzh_min": 0.5,
+   "dzh_over_g": 2.0,
+   "weak_margin": 0.7,
+   "q_stop_min": 0.5,
+   "interdental_min": 0.5,
+   "pad_s": 0.06
+  },
+  "deep": {
+   "glottal_min": 0.5,
+   "uvular_min": 0.5
+  },
+  "signal": {
+   "noise_hf_ratio": 0.45,
+   "noise_merge_ms": 6,
+   "noise_min_ms": 8,
+   "fric_min_ms": 14,
+   "fric_peak_hf": 0.6,
+   "velar_cen_max": 4000,
+   "velar_post_hf": 0.35,
+   "fric_voiced_lf_hf": -10.0,
+   "cen_lo": 2200,
+   "cen_hi": 5500,
+   "burst_rise_db": 18,
+   "burst_pre_db": 20
+  }
+ },
+ "clips": [
+  {
+   "file": "1_line1_raw_Hefnyz.mp3",
+   "human": "right",
+   "note": "plain Arabic, voice Hefnyz",
+   "suspect": 0,
+   "unknown": 3,
+   "ok": 0,
+   "tool": "passes",
+   "matches_human": true,
+   "items": [
+    {
+     "rule": "qaf_glottal",
+     "word": "دقيقة",
+     "asr_word": "دقيقة",
+     "verdict": "unknown",
+     "t0": 0.16,
+     "t1": 0.7,
+     "phones": "l l i d iː a",
+     "velar_tokens": [],
+     "asr_keeps_qaf": null
+    },
+    {
+     "rule": "qaf_glottal",
+     "word": "بتفرق.",
+     "asr_word": "بتفرق",
+     "verdict": "unknown",
+     "t0": 0.7,
+     "t1": 1.18,
+     "phones": "a d e ɾ f r y",
+     "velar_tokens": [],
+     "asr_keeps_qaf": null
+    },
+    {
+     "rule": "tisuqsh_dont_drive",
+     "word": "تسوقش",
+     "asr_word": "تسوقش",
+     "verdict": "unknown",
+     "t0": 1.74,
+     "t1": 2.14,
+     "phones": "m a ts oː",
+     "velar_tokens": [],
+     "asr_keeps_qaf": true
+    }
+   ]
+  },
+  {
+   "file": "2_line1_raw_Hefny.mp3",
+   "human": "not chosen",
+   "note": "same text, other cloned voice (Hefny); reason unknown",
+   "suspect": 0,
+   "unknown": 3,
+   "ok": 0,
+   "tool": "passes",
+   "matches_human": false,
+   "items": [
+    {
+     "rule": "qaf_glottal",
+     "word": "دقيقة",
+     "asr_word": "دقيقة",
+     "verdict": "unknown",
+     "t0": 0.14,
+     "t1": 0.7,
+     "phones": "l i d iː a",
+     "velar_tokens": [],
+     "asr_keeps_qaf": null
+    },
+    {
+     "rule": "qaf_glottal",
+     "word": "بتفرق.",
+     "asr_word": "بتفرق",
+     "verdict": "unknown",
+     "t0": 0.7,
+     "t1": 1.16,
+     "phones": "a p t i f r i",
+     "velar_tokens": [],
+     "asr_keeps_qaf": null
+    },
+    {
+     "rule": "tisuqsh_dont_drive",
+     "word": "تسوقش",
+     "asr_word": "تسوقش",
+     "verdict": "unknown",
+     "t0": 1.7,
+     "t1": 2.1,
+     "phones": "m a ts o ʃ",
+     "velar_tokens": [],
+     "asr_keeps_qaf": true
+    }
+   ]
+  },
+  {
+   "file": "3_line1_IPA_Hefnyz.mp3",
+   "human": "not chosen",
+   "note": "same sentence typed as IPA; reason unknown",
+   "suspect": 1,
+   "unknown": 2,
+   "ok": 0,
+   "tool": "flagged",
+   "matches_human": true,
+   "items": [
+    {
+     "rule": "qaf_glottal",
+     "word": "دقيقة",
+     "asr_word": "دقيقة",
+     "verdict": "unknown",
+     "t0": 0.14,
+     "t1": 0.78,
+     "phones": "u l d a iː a",
+     "velar_tokens": [],
+     "asr_keeps_qaf": null
+    },
+    {
+     "rule": "qaf_glottal",
+     "word": "بتفرق.",
+     "asr_word": "بتفرق",
+     "verdict": "unknown",
+     "t0": 0.78,
+     "t1": 1.38,
+     "phones": "a v i t f a r r a",
+     "velar_tokens": [],
+     "asr_keeps_qaf": null
+    },
+    {
+     "rule": "tisuqsh_dont_drive",
+     "word": "تسوقش",
+     "asr_word": "تسوش",
+     "verdict": "suspect",
+     "t0": 2.04,
+     "t1": 2.46,
+     "phones": "m a ts uː ʃ",
+     "velar_tokens": [],
+     "asr_keeps_qaf": false
+    }
+   ]
+  },
+  {
+   "file": "4_line2_raw_Hefnyz.mp3",
+   "human": "not chosen",
+   "note": "plain Arabic ج (probably [dʒ])",
+   "suspect": 3,
+   "unknown": 0,
+   "ok": 1,
+   "tool": "flagged",
+   "matches_human": true,
+   "items": [
+    {
+     "rule": "jeem_g",
+     "word": "جلطة",
+     "asr_word": "جلطة",
+     "verdict": "suspect",
+     "t0": 0.0,
+     "t1": 0.36,
+     "P_g": 0.003,
+     "P_dzh": 0.843,
+     "phone_reading": "[dʒ]",
+     "signal": "FRICATION_PRESENT"
+    },
+    {
+     "rule": "jeem_g",
+     "word": "وجمعية،",
+     "asr_word": "وجمعية",
+     "verdict": "suspect",
+     "t0": 0.88,
+     "t1": 1.88,
+     "P_g": 0.002,
+     "P_dzh": 0.816,
+     "phone_reading": "[dʒ]",
+     "signal": "FRICATION_PRESENT"
+    },
+    {
+     "rule": "jeem_g",
+     "word": "وحاجة،",
+     "asr_word": "وحاجة",
+     "verdict": "suspect",
+     "t0": 1.88,
+     "t1": 3.02,
+     "P_g": 0.002,
+     "P_dzh": 0.852,
+     "phone_reading": "[dʒ]",
+     "signal": "FRICATION_PRESENT?"
+    },
+    {
+     "rule": "jeem_g",
+     "word": "وجرام.",
+     "asr_word": "وقرام",
+     "verdict": "ok",
+     "t0": 3.02,
+     "t1": 3.7,
+     "P_g": 0.971,
+     "P_dzh": 0.001,
+     "phone_reading": "[g]",
+     "signal": "VELAR_STOP"
+    }
+   ]
+  },
+  {
+   "file": "5_line2_IPA_Hefnyz.mp3",
+   "human": "right",
+   "note": "IPA ɡ typed for each ج word",
+   "suspect": 0,
+   "unknown": 0,
+   "ok": 4,
+   "tool": "passes",
+   "matches_human": true,
+   "items": [
+    {
+     "rule": "jeem_g",
+     "word": "جلطة",
+     "asr_word": "قلطة",
+     "verdict": "ok",
+     "t0": 0.0,
+     "t1": 0.4,
+     "P_g": 0.567,
+     "P_dzh": 0.033,
+     "phone_reading": "[g]",
+     "signal": "VELAR_STOP"
+    },
+    {
+     "rule": "jeem_g",
+     "word": "وجمعية،",
+     "asr_word": "وقمعية",
+     "verdict": "ok",
+     "t0": 0.98,
+     "t1": 2.02,
+     "P_g": 0.894,
+     "P_dzh": 0.005,
+     "phone_reading": "[g]",
+     "signal": "VELAR_STOP"
+    },
+    {
+     "rule": "jeem_g",
+     "word": "وحاجة،",
+     "asr_word": "وحاجة",
+     "verdict": "ok",
+     "t0": 2.02,
+     "t1": 3.2,
+     "P_g": 0.913,
+     "P_dzh": 0.003,
+     "phone_reading": "[g]",
+     "signal": "SOFT_STOP_NO_FRICATION"
+    },
+    {
+     "rule": "jeem_g",
+     "word": "وجرام.",
+     "asr_word": "وقرام",
+     "verdict": "ok",
+     "t0": 3.2,
+     "t1": 4.04,
+     "P_g": 0.912,
+     "P_dzh": 0.003,
+     "phone_reading": "[g]",
+     "signal": "VELAR_STOP"
+    }
+   ]
+  }
+ ],
+ "separation": {
+  "g_labelled": [
+   {
+    "clip": "4",
+    "word": "وجرام.",
+    "P_g": 0.971,
+    "P_dzh": 0.001,
+    "signal": "VELAR_STOP"
+   },
+   {
+    "clip": "5",
+    "word": "جلطة",
+    "P_g": 0.567,
+    "P_dzh": 0.033,
+    "signal": "VELAR_STOP"
+   },
+   {
+    "clip": "5",
+    "word": "وجمعية،",
+    "P_g": 0.894,
+    "P_dzh": 0.005,
+    "signal": "VELAR_STOP"
+   },
+   {
+    "clip": "5",
+    "word": "وحاجة،",
+    "P_g": 0.913,
+    "P_dzh": 0.003,
+    "signal": "SOFT_STOP_NO_FRICATION"
+   },
+   {
+    "clip": "5",
+    "word": "وجرام.",
+    "P_g": 0.912,
+    "P_dzh": 0.003,
+    "signal": "VELAR_STOP"
+   }
+  ],
+  "dzh_labelled": [
+   {
+    "clip": "4",
+    "word": "جلطة",
+    "P_g": 0.003,
+    "P_dzh": 0.843,
+    "signal": "FRICATION_PRESENT"
+   },
+   {
+    "clip": "4",
+    "word": "وجمعية،",
+    "P_g": 0.002,
+    "P_dzh": 0.816,
+    "signal": "FRICATION_PRESENT"
+   },
+   {
+    "clip": "4",
+    "word": "وحاجة،",
+    "P_g": 0.002,
+    "P_dzh": 0.852,
+    "signal": "FRICATION_PRESENT?"
+   }
+  ],
+  "min_P_g_among_g": 0.567,
+  "max_P_g_among_dzh": 0.003,
+  "min_P_dzh_among_dzh": 0.816,
+  "max_P_dzh_among_g": 0.033
+ },
+ "result": "reproduces the human verdict on 4/5 clips (1 and 5 pass; 3 and 4 flagged; 2 NOT reproduced: no suspect flag raised)",
+ "caveats": [
+  "Ground truth is 5 clips and one listener ('1 and 5 sounded right'); the reason clips 2 and 3 were rejected is unknown.",
+  "Word-level labels (which ج was [g] or [dʒ]) are inferred from the clip-level verdict plus the model's own reading: circular, not independent.",
+  "Signal thresholds were fitted on the same 8 events (4 [g] vs 4 [dʒ]); the margin on clip 5 'جلطة' is thin (12 ms of frication vs the 14 ms limit).",
+  "The phone model never emits [ʔ], so ق can only be excluded (velar/uvular stop read), never confirmed, unless --deep is used.",
+  "The 'تسوقش' flag on clip 3 rests on Whisper dropping the ق: one clip, an ASR-side cue, not an acoustic measurement.",
+  "Clip 2 (other voice) is NOT reproduced: the tool raises no suspect flag on it, so a human-audible fault there is invisible to these measurements."
+ ]
+}

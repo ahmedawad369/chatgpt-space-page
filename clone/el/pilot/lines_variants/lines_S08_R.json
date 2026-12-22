@@ -1,0 +1,134 @@
+[
+ {
+  "n": 1,
+  "beat": 1,
+  "ar": "الإرشادات الكندية بتوصي إنك تنام من سبع لتسع ساعات،",
+  "en": "Canadian guidelines recommend 7 to 9 hours,",
+  "approxSeconds": 3.0,
+  "note": "الهوك: ابدأ بنبرة هادية وواثقة، ووقفة صغيرة عند النقطتين. اقرأ «سبع لتسع» زي ما هي مكتوبة بالحروف وبوضوح، وخلّي «سبع» و«تسع» كل واحدة مسموعة لوحدها.",
+  "noteEn": "Hook: start calm and confident, small pause at the colon. Read 'سبع لتسع' exactly as spelled in letters, clearly, keeping 'سبع' and 'تسع' each distinct (they sound alike).",
+  "digits": true,
+  "words": 7
+ },
+ {
+  "n": 2,
+  "beat": 1,
+  "ar": "وبتتغير من سن خمسة وستين.",
+  "en": "and it changes from age 65.",
+  "approxSeconds": 2.2,
+  "note": "قول «وبتتغير» بوضوح وسيب وقفة صغيرة جداً بعدها، عشان تتسمع «بتتغير من سن خمسة وستين» وماتتسمعش «بتختلف من خمسة وستين». اقرأ «خمسة وستين» بالحروف زي ما هي، وقول «ستين» واضحة (مش «سبعين»).",
+  "noteEn": "Say 'وبتتغير' clearly with a very small pause after it, so it is heard as 'changes from age 65' and not as 'varies from 65'. Read 'خمسة وستين' exactly as spelled in letters, and say 'ستين' clearly (not 'سبعين').",
+  "digits": true,
+  "words": 5
+ },
+ {
+  "n": 3,
+  "beat": 2,
+  "ar": "دي إرشادات الحركة على مدار أربعة وعشرين ساعة..",
+  "en": "These are the 24-hour movement guidelines…",
+  "approxSeconds": 3.5,
+  "note": "اقرأ «أربعة وعشرين ساعة» بالحروف زي ما هي وبوضوح (مش «24»). وقفة قصيرة عند الـ«..» بعد «ساعة».",
+  "noteEn": "Read 'أربعة وعشرين ساعة' exactly as spelled in letters and clearly (not '24'). Short pause at the '..' after 'ساعة'.",
+  "digits": true,
+  "words": 8
+ },
+ {
+  "n": 4,
+  "beat": 2,
+  "ar": "للبالغين من تمنتاشر لأربعة وستين سنة: نوم كويس بانتظام.",
+  "en": "For adults aged 18 to 64: good-quality sleep, on a regular basis.",
+  "approxSeconds": 3.9,
+  "note": "اقرأ «تمنتاشر» و«أربعة وستين» بالحروف وبوضوح، واحدة واحدة، ومتخلطهاش بـ«أربعة وعشرين» اللي قبلها. قول «لأربعة» بوضوح وماتبلعش اللام، و«ستين» واضحة. وقفة صغيرة عند النقطتين، وبعدها «نوم كويس بانتظام» بهدوء.",
+  "noteEn": "Read 'تمنتاشر' and 'أربعة وستين' exactly as spelled in letters and clearly, one at a time, and do not mix them with 'أربعة وعشرين' just before. Say 'لأربعة' clearly without swallowing the lam, and 'ستين' clearly. Small pause at the colon, then 'نوم كويس بانتظام' calmly.",
+  "digits": true,
+  "words": 9
+ },
+ {
+  "n": 5,
+  "beat": 3,
+  "ar": "ومن خمسة وستين سنة وأكتر: من سبع لتمان ساعات.",
+  "en": "And age 65 and older: 7 to 8 hours.",
+  "approxSeconds": 3.9,
+  "note": "نفس الهدوء. اقرأ «خمسة وستين» و«سبع لتمان» بالحروف زي ما هم وبوضوح، وقول «ستين» واضحة (مش «سبعين»)، و«سبع» و«تمان» كل واحدة لوحدها. وقفة صغيرة عند النقطتين، و«وأكتر» واضحة.",
+  "noteEn": "Same calm. Read 'خمسة وستين' and 'سبع لتمان' exactly as spelled in letters and clearly, say 'ستين' clearly (not 'سبعين'), and say 'سبع' and 'تمان' each on its own. Small pause at the colon, and say 'وأكتر' clearly.",
+  "digits": true,
+  "words": 9
+ },
+ {
+  "n": 6,
+  "beat": 4,
+  "ar": "الأكاديمية الأمريكية لطب النوم وجمعية أبحاث النوم بيقولوا:",
+  "en": "The American Academy of Sleep Medicine and Sleep Research Society say:",
+  "approxSeconds": 3.5,
+  "note": "أسماء طويلة: اقرأها براحة وبوضوح من غير استعجال، ووقفة صغيرة عند النقطتين. خلّي الإيقاع ثابت في الجزء ده كله (المشهد 4) من غير ما تبطّئ زيادة، لأن وقت المشهد ضيق.",
+  "noteEn": "Long names: read them calmly and clearly without rushing, small pause at the colon. Keep a steady pace through this whole part (beat 4) and do not slow down further, since the beat's time is tight.",
+  "digits": false,
+  "words": 8
+ },
+ {
+  "n": 7,
+  "beat": 4,
+  "ar": "النوم أقل من سبع ساعات بانتظام..",
+  "en": "Regularly sleeping under 7 hours…",
+  "approxSeconds": 2.6,
+  "note": "قول «أقل» بوضوح، و«سبع» بالحروف زي ما هي وواضحة. وقفة قصيرة عند الـ«..» بعد «بانتظام».",
+  "noteEn": "Say 'أقل' clearly, and 'سبع' exactly as spelled in letters and clearly. Short pause at the '..' after 'بانتظام'.",
+  "digits": true,
+  "words": 6
+ },
+ {
+  "n": 8,
+  "beat": 4,
+  "ar": "ده ليه علاقة بمشاكل زي زيادة الوزن والسكر والضغط العالي وأمراض القلب.",
+  "en": "is linked to problems like weight gain, diabetes, high blood pressure and heart disease.",
+  "approxSeconds": 4.3,
+  "note": "قول «مرتبط» بوضوح وبنبرة عادية من غير تهويل، وماتشدّدش عليها كأنها سبب. اقرأ القايمة واحدة واحدة براحة وبالـ«و» زي ما هي مكتوبة: «زيادة الوزن والسكر والضغط العالي وأمراض القلب»، ووقفة صغيرة جداً بين كل بند.",
+  "noteEn": "Say 'مرتبط' clearly in a plain tone, no alarm, and do not stress it as if it meant a cause. Read the list one item at a time, unhurried, keeping the 'و' between items exactly as written: 'زيادة الوزن والسكر والضغط العالي وأمراض القلب', with a very small pause between items.",
+  "digits": false,
+  "words": 10
+ },
+ {
+  "n": 9,
+  "beat": 5,
+  "ar": "أرقام عامة، مش تشخيص.",
+  "en": "General numbers, not a diagnosis.",
+  "approxSeconds": 1.7,
+  "note": "نبرة هادية وواضحة. وقفة صغيرة بعد «عامة»، وبعدها «مش تشخيص» بثبات.",
+  "noteEn": "Calm and clear. Small pause after 'عامة', then 'مش تشخيص' firmly.",
+  "digits": false,
+  "words": 4
+ },
+ {
+  "n": 10,
+  "beat": 5,
+  "ar": "ولو نومك مشكلة مستمرة، أو عندك أرق،",
+  "en": "If your sleep is an ongoing problem, or you have insomnia,",
+  "approxSeconds": 3.0,
+  "note": "كمّل بدفا وهدوء. وقفة صغيرة عند كل فاصلة، وقول «أرق» بوضوح.",
+  "noteEn": "Continue warm and calm. Small pause at each comma, and say 'أرق' clearly.",
+  "digits": false,
+  "words": 7
+ },
+ {
+  "n": 11,
+  "beat": 5,
+  "ar": "أو قلقان إنه قليل أو كتير..",
+  "en": "or you worry it's too little or too much…",
+  "approxSeconds": 2.6,
+  "note": "قول «قليل أو كتير» بوضوح، واحدة بعد التانية. ماتستعجلش في «أو قلقان إنه» وخلّي «إنه» واضحة. وقفة قصيرة عند الـ«..» قبل السؤال.",
+  "noteEn": "Say 'قليل أو كتير' clearly, one after the other. Do not rush 'أو قلقان إنه' and keep 'إنه' clear. Short pause at the '..' before the question.",
+  "digits": false,
+  "words": 6
+ },
+ {
+  "n": 12,
+  "beat": 5,
+  "ar": "اسأل دكتورك: كام ساعة نوم تكفيني؟",
+  "en": "Ask your doctor: how many hours of sleep are enough for me?",
+  "approxSeconds": 2.6,
+  "note": "آخر سطر: سؤال دافي ومفتوح (ده الـ call to action الوحيد). وقفة صغيرة بعد النقطتين، واسكت ثانيتين بعد ما تخلص.",
+  "noteEn": "Last line: a warm, open question (the only call to action). Small pause after the colon, then hold about 2 seconds of silence after it.",
+  "digits": false,
+  "words": 6
+ }
+]
