@@ -1,102 +1,102 @@
 {
- "status": "PROPOSAL - not approved, not recorded, not rendered",
+ "status": "PROPOSAL v3 - CSEP restored; not approved, not recorded, not rendered",
  "lines": [
   {
    "n": 1,
    "ar": "في ناس نادرة قوي بتنام أربع لخمس ساعات، وبتقول إنها مش محتاجة أكتر.",
-   "en": "There are very rare people who sleep only four to five hours, and feel rested!",
-   "on_screen": "4-5 ساعات نوم ومرتاحة؟ نادر جدًا"
+   "on_screen": "4-5 ساعات نوم؟ نادر قوي (حالات في عيلات قليلة)"
   },
   {
    "n": 2,
-   "ar": "طيب، البالغين الأصحاء لحد ستين سنة، محتاجين كام ساعة؟",
-   "en": "So, how many hours do healthy adults, up to age sixty, need?",
-   "on_screen": "البالغين الأصحاء | حتى 60 سنة"
+   "ar": "طيب، البالغين الأصحاء محتاجين كام ساعة؟",
+   "on_screen": "البالغين الأصحاء"
   },
   {
    "n": 3,
    "ar": "الأكاديمية الأمريكية لطب النوم وجمعية أبحاث النوم: سبع ساعات أو أكتر.",
-   "en": "The American Academy of Sleep Medicine and the Sleep Research Society: seven hours or more.",
-   "on_screen": "AASM + SRS (أمريكا): 7 ساعات أو أكتر"
+   "on_screen": "AASM + SRS (أمريكا) 18-60: 7 ساعات أو أكتر"
   },
   {
    "n": 4,
-   "ar": "والمؤسسة الوطنية للنوم الأمريكية، والخدمة الصحية البريطانية: حوالي سبعة لتسعة.",
-   "en": "The American National Sleep Foundation and the British NHS: seven to nine.",
-   "on_screen": "NSF (أمريكا) + NHS (بريطانيا): 7-9"
+   "ar": "والمؤسسة الوطنية للنوم الأمريكية: سبعة لتسعة.",
+   "on_screen": "NSF (أمريكا) 18-64: 7-9"
   },
   {
    "n": 5,
-   "ar": "وجمعية النوم العالمية، في حملة يوم النوم العالمي: سبع ساعات على الأقل.",
-   "en": "And World Sleep Society, on World Sleep Day: at least seven hours.",
-   "on_screen": "جمعية النوم العالمية: 7 على الأقل (توعية)"
+   "ar": "والجمعية الكندية لفسيولوجيا التمارين: برضه سبعة لتسعة.",
+   "on_screen": "CSEP (كندا) 18-64: 7-9"
   },
   {
    "n": 6,
-   "ar": "فريق من جامعة كاليفورنيا سان فرانسيسكو، في مجلة كارنت بيولوجي،",
-   "en": "A team from the University of California San Francisco, in the journal Current Biology,",
-   "on_screen": "UCSF | Current Biology 2021"
+   "ar": "والخدمة الصحية البريطانية: حوالي سبعة لتسعة.",
+   "on_screen": "NHS (بريطانيا): حوالي 7-9"
   },
   {
    "n": 7,
-   "ar": "لقى عيلتين، كل واحدة عندها تغيير نادر مختلف في نفس الجين.",
-   "en": "found two families with a rare change in a sleep-related gene.",
-   "on_screen": "تغيير نادر في جين GRM1"
+   "ar": "وجمعية النوم العالمية، في حملة يوم النوم العالمي: سبع ساعات على الأقل.",
+   "on_screen": "جمعية النوم العالمية (توعية): 7 على الأقل"
   },
   {
    "n": 8,
-   "ar": "واتنين بس من عيلة واحدة اتقاس نومهم: بين أربع وخمس ساعات.",
-   "en": "Two of them had their sleep measured for two weeks: between four and five hours.",
-   "on_screen": "4.6 و 4.1 ساعة | شخصين بس"
+   "ar": "فريق من جامعة كاليفورنيا سان فرانسيسكو، في مجلة كارنت بيولوجي،",
+   "on_screen": "UCSF | Current Biology 2021"
   },
   {
    "n": 9,
-   "ar": "ودراسة على حوالي مية واتنين وتسعين ألف شخص",
-   "en": "And a study of about one hundred ninety-two thousand people",
-   "on_screen": "191,929 شخص | PLoS Genetics 2022"
+   "ar": "لقى عيلتين، كل واحدة عندها تغيير نادر مختلف في نفس الجين.",
+   "on_screen": "تغييران نادران مختلفان في جين GRM1"
   },
   {
    "n": 10,
-   "ar": "لقت إن تغييرات زي دي، عند الناس العاديين، غالبًا مش بتدّي نوم قصير.",
-   "en": "found that changes like these, in ordinary people, often do not give short sleep.",
-   "on_screen": "غالبًا مش بتدّي نوم قصير"
+   "ar": "واتنين بس من عيلة واحدة اتقاس نومهم: بين أربع وخمس ساعات.",
+   "on_screen": "16 يوم: ساعة معصم + ليلتين معمل | 4.6 و 4.1"
   },
   {
    "n": 11,
-   "ar": "وفي تجربة معملية على أصحاء: نوم أربع أو ست ساعات لأسبوعين",
-   "en": "And in a lab experiment on healthy adults: sleeping four or six hours for two weeks",
-   "on_screen": "تجربة معملية | 4 أو 6 ساعات | 14 يوم"
+   "ar": "ودراسة على مية واتنين وتسعين ألف شخص لقت إن تغييرات زي دي، عند الناس العاديين، غالبًا مش بتدّي نوم قصير.",
+   "on_screen": "191,929 شخص | PLoS Genetics 2022"
   },
   {
    "n": 12,
-   "ar": "خلّى الأداء الذهني يقل يوم بعد يوم، وإحساسهم بالنعاس ثبت تقريبًا بعد أول كام يوم.",
-   "en": "made mental performance fall day after day, while their feeling of sleepiness barely changed.",
-   "on_screen": "الأداء قل، والإحساس بالنعاس تقريبًا ثابت"
+   "ar": "وفي تجربة معملية على أصحاء: نوم أربع أو ست ساعات لأسبوعين",
+   "on_screen": "تجربة معملية | 4 أو 6 ساعات | 14 يوم"
   },
   {
    "n": 13,
-   "ar": "يعني إحساسك بالنعاس لوحده مش دليل كفاية.",
-   "en": "So feeling fine on five hours is not proof that you are one of them.",
-   "on_screen": "الإحساس إنك تمام مش دليل"
+   "ar": "خلّى الأداء الذهني يقل يوم بعد يوم، وإحساسهم بالنعاس ثبت تقريبًا بعد أول كام يوم.",
+   "on_screen": "الأداء قل، والنعاس ثبت تقريبًا"
   },
   {
    "n": 14,
-   "ar": "أرقام عامة، مش تشخيص، ومش نصيحة إنك تنام أقل.",
-   "en": "General numbers, not a diagnosis.",
-   "on_screen": "أرقام عامة، مش تشخيص"
+   "ar": "يعني إحساسك بالنعاس لوحده مش دليل كفاية.",
+   "on_screen": "الإحساس لوحده مش دليل"
   },
   {
    "n": 15,
+   "ar": "أرقام عامة، مش تشخيص، ومش نصيحة إنك تنام أقل.",
+   "on_screen": "أرقام عامة، مش تشخيص"
+  },
+  {
+   "n": 16,
    "ar": "اسأل دكتورك: كام ساعة نوم تكفيني؟",
-   "en": "Ask your doctor: how many hours of sleep are enough for me?",
    "on_screen": "اسأل دكتورك: كام ساعة نوم تكفيني؟"
   }
  ],
+ "bodies": {
+  "canadian": "Canadian Society for Exercise Physiology (CSEP), 24-Hour Movement Guidelines for Adults 18-64: \"Getting 7 to 9 hours of good-quality sleep on a regular basis, with consistent bed and wake-up times.\" (page re-opened 2026-12-22: https://csepguidelines.ca/guidelines/adults-18-64/ )",
+  "american": [
+   "AASM + SRS 2015 consensus: 7 or more hours (18-60)",
+   "National Sleep Foundation 2015: 7-9 (18-64), 7-8 (65+)"
+  ],
+  "european": [
+   "UK NHS Every Mind Matters: around 7 to 9 hours for most healthy adults (public-information page; UK is not in the EU)"
+  ],
+  "international": [
+   "World Sleep Society: no formal guideline; World Sleep Day messaging \"at least 7 hours\""
+  ]
+ },
  "notes": [
-  "World Sleep Society has no formal adult sleep-duration guideline; line 5 is worded as World Sleep Day awareness messaging only.",
-  "WHO has no adult sleep guideline (only under 5 years), so it is not named.",
-  "European body used: UK NHS (public-information page). ESRS/ESC statements on adult sleep hours were not found.",
-  "No Canadian body is named, so the Canadian+American+European pairing rule is not triggered.",
-  "Line 13 is an editorial implication of the 2003 lab study and needs the owner approval before recording."
+  "Line 13 and 14 are editorial implications of the 2003 lab study; owner must approve.",
+  "Length is above 58 s on paper: trim candidates are line 7 (move to captions) and the word \"طيب\"."
  ]
 }
