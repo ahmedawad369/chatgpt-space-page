@@ -1,0 +1,1270 @@
+{
+ "research": [
+  {
+   "summary": "I found no connector in this session that listens to audio and judges Egyptian dialect, accent or pronunciation. Every audio-capable tool I read is a transcriber, a summariser or a signal tool. None of their schemas or docs claims dialect, accent or pronunciation scoring.\n\nThe one possible exception is a general video-understanding model behind vidIQ's two \"watch\" tools. These accept a custom prompt, so you could ask about dialect. Nothing in the docs says they process the audio track, so that is UNVERIFIED.\n\nMethod: I loaded schemas and descriptions with ToolSearch. I called only free read tools:\n- Speko docs and its models list\n- VideoDB account usage\n- ElevenLabs account usage, model guide and node-type list\n- HeyGen's language list\n\nI did not upload, transcribe, generate or spend anything. I did not touch any of the owner's media.\n\nCross-cutting findings:\n- Speko's bundled benchmarks are English only (FLEURS English, EdAcc accented English). They publish no Arabic or Egyptian WER, so Arabic accuracy there is UNVERIFIED.\n- Speko's audio_transcribe has no model parameter in its schema, so I cannot pin an Arabic-specialised engine such as Munsit or Hamsa. They exist in Speko's model catalogue but are not selectable through this tool.\n- Several tools (Speko, VideoDB, Adobe, ElevenLabs upload) need a public HTTPS URL or an upload of the audio. That means sending the owner's audio to a third party.\n- Descript's schema lists its supported transcription languages and Arabic is not among them (verified from the schema text).\n- HeyGen lists \"Arabic (Egypt)\" only as a dubbing target language. That is a generation feature, not an analysis feature.",
+   "connectors": [
+    {
+     "tool_names": "VideoDB: upload_media, generate_transcript, get_transcript, understand_video, create_index, ask_video (get_account_usage read)",
+     "accepts": "upload_media takes only a public URL (video, audio or image). A local file goes through get_upload_link. generate_transcript takes media_id and an optional BCP-47 language_code. understand_video runs analyzers: spoken_words (language config), vlm (sampled frames plus an optional transcript as text), ocr, object detection and so on.",
+     "returns": "A timestamped transcript (word, sentence or time segments). Frame-level scene descriptions. ask_video answers questions from an index built over the text and scene artifacts.",
+     "cost_to_user": "Free plan now: 2 uploads, 2 transcripts, 2 searchable-video indexes, 1 video analysis left for the life of the account, mini/basic models only. Paid rates from get_account_usage: transcript $0.01/min, upload $0.09/GB, understand_video $0.80/hr per speech or visuals analyzer, ask_video about $0.0016 per 1k tokens, top-up from $5.",
+     "can_judge_accent_or_dialect": "No. The speech analyzer only transcribes. The VLM analyzes frames, and its prompt can take the transcript as text, so any dialect remark would be an LLM guess from the written words, not from sound.",
+     "how_verified": "Schemas and descriptions read via ToolSearch. Prices and remaining free allowance from get_account_usage (free read). Nothing was run.",
+     "arabic_or_dialect_support": "UNVERIFIED. The language_code field is free-form BCP-47. No supported-language list or Egyptian claim appears anywhere I could read.",
+     "worth_a_small_paid_test": "No. It duplicates what Whisper already gives, and the owner's audio would have to be uploaded. The 2 free transcripts could take one already-public clip if the owner wants a third-party transcript for comparison, but the expected gain is low."
+    },
+    {
+     "tool_names": "Speko: audio_transcribe (plus models_list, capabilities_search, docs_search, docs_get, all free reads)",
+     "accepts": "audio_url (HTTPS, mp3/wav/m4a/ogg/flac/webm, up to 25 MB, no sign-in), or a synthesis_id from Speko's own TTS. Parameters: language (BCP-47, default 'en'), keywords (up to 200 bias terms), word_timestamps. No model-selection parameter.",
+     "returns": "A transcript, optional per-word start/end ms, cost_usd and balance_after_usd.",
+     "cost_to_user": "Pay as you go. The pricing page says provider rate plus 10%, with $5 of signup credit and top-ups from $5. I did not check whether this account already has a balance. Provider list prices in the benchmark page are cents per audio hour (for example ElevenLabs Scribe v3 $0.20/hr, Google Gemini Transcribe about $0.0032/min), so a 60 s clip costs a fraction of a cent.",
+     "can_judge_accent_or_dialect": "No. Speech-to-text only. A second engine's transcript could expose disagreement hot-spots with Whisper (words the engines hear differently), which is a weak proxy for unclear pronunciation, not an accent judgement.",
+     "how_verified": "audio_transcribe schema, models_list output, and the speko-pricing and benchmark-stt docs read via docs_get. Nothing was called that spends.",
+     "arabic_or_dialect_support": "UNVERIFIED for Egyptian. The model catalogue lists Arabic-oriented engines (munsit, munsit-en-ar flagged nativeLanguageDetection, hamsa:s3) alongside many general ones. The benchmarks in the docs are English only, with no Arabic or Egyptian WER, and audio_transcribe cannot choose among them.",
+     "worth_a_small_paid_test": "Marginal. It costs about a cent and could give a different-engine cross-check, but it needs the audio hosted at a public URL and cannot pick an Arabic model. Only worth it if the owner is happy to host a clip publicly."
+    },
+    {
+     "tool_names": "ElevenLabs: creative_transcribe_audio (model eleven_scribe_v1 only), speech-to-text flow node; also voice isolator and LLM nodes in flows",
+     "accepts": "An audio node already on a flow. A file reaches it by an upload (create_asset_upload, PUT, finalize) or creative_attach_reference_file from a direct https URL. model_id enum is eleven_scribe_v1 only. estimate_only returns a cost without transcribing. Speech-to-text node options: include_timestamps, include_speakers.",
+     "returns": "Transcript with per-word start/end seconds, with a words_download_url for the full list. Optional diarization.",
+     "cost_to_user": "Account is on the Starter tier with 9,880 of 40,000 characters used this period. The credit price of a transcription is not stated in the tool text. estimate_only exists to find out first.",
+     "can_judge_accent_or_dialect": "No. It transcribes only. The flow also offers LLM nodes (Gemini, GPT, Claude families), but they are described as text generation, and I could not verify that they accept audio, so I cannot count them as an audio-listening judge.",
+     "how_verified": "Tool descriptions, creative_get_model_guide (generic, not STT-specific), creative_get_flow_node_types, and account_get_usage. Nothing transcribed.",
+     "arabic_or_dialect_support": "UNVERIFIED. The connector text gives no language list. The Speko benchmark page lists Scribe v3 only for English.",
+     "worth_a_small_paid_test": "Only after estimate_only shows the cost and the owner approves. It is another transcript, not a judgement."
+    },
+    {
+     "tool_names": "vidIQ: vidiq_watch_shortform_content, vidiq_video_watch, vidiq_video_transcript",
+     "accepts": "watch_shortform_content takes a full public Instagram, TikTok or YouTube Shorts URL, plus an optional free-text prompt. video_watch takes a long-form YouTube URL, or videoUrl for the user's own vidIQ upload or generated file (MP4/MOV, up to 10 min, 1 GiB), plus an optional prompt. video_transcript takes a YouTube, TikTok, Instagram, Facebook or X link and transcribes from audio when no captions exist.",
+     "returns": "A markdown scene-by-scene walkthrough, or a custom answer to your prompt. The transcript tool returns text. They are described as written analysis, not frames.",
+     "cost_to_user": "Credits. Short-form watch 10 credits per call. Own file 5 credits (at most 60 s and 50 MB) or 10 credits (at most 180 s and 150 MB). YouTube long-form 25 credits. Transcript 5 credits. Credit balance not checked.",
+     "can_judge_accent_or_dialect": "Possibly, but UNVERIFIED. This is the only tool I found that runs a general video-understanding model with a custom prompt, so it can be asked 'does the speaker sound Egyptian, and which words sound off'. The docs describe the output as visual scene analysis and make no claim that it listens to speech. Even if it does, the answer is an LLM opinion, prone to confident invention and not calibrated to Egyptian Arabic.",
+     "how_verified": "Tool descriptions and schemas only. Nothing was called.",
+     "arabic_or_dialect_support": "UNVERIFIED. No language support is stated for the watch tools. The transcript tool accepts a language code but states no Arabic coverage.",
+     "worth_a_small_paid_test": "Yes, the only one I would suggest, and only with the owner's approval. Run it on an already-public Short (no upload) for 10 credits, with a prompt asking it to describe the dialect and quote the words it hears. Add controls: one known Egyptian clip, one clearly Gulf or Levantine clip, and a clip with the language swapped. Keep it only if it discriminates the controls and its quoted words match the real audio. If not, drop it."
+    },
+    {
+     "tool_names": "Descript: transcribe_audio_video, prompt_project_agent (Agent Underlord)",
+     "accepts": "transcribe_audio_video takes a URL (direct media, Google Drive, Dropbox) or an attachment. prompt_project_agent takes a natural-language edit or query against a Descript project.",
+     "returns": "A new editable project and a transcript (txt/markdown/html/rtf/srt) after wait_for_job and export_transcript. Underlord returns edits or text answers.",
+     "cost_to_user": "Uses the Descript transcription allowance (media minutes) of the account. Plan and balance unknown.",
+     "can_judge_accent_or_dialect": "No. Transcript-based editing agent.",
+     "how_verified": "Schema text read. It lists the supported transcription languages: Catalan, Czech, Welsh, Danish, German, Greek, English, Spanish, Finnish, French, Hindi, Croatian, Hungarian, Italian, Latvian, Lithuanian, Malay, Norwegian, Dutch, Polish, Portuguese, Romanian, Slovak, Slovenian, Swedish, Turkish. Arabic is not listed.",
+     "arabic_or_dialect_support": "Not supported for transcription per the schema text (verified absence from the list).",
+     "worth_a_small_paid_test": "No."
+    },
+    {
+     "tool_names": "Cardboard: transcribe_media, detect_silence, look, plus measure_loudness and waveform tools",
+     "accepts": "Media already inside a Cardboard project. Files arrive only through upload_media, a picker card on the user's device. Files attached to the chat never reach the tools. transcribe_media takes a BCP-47 language (default: detect) and format text/words/srt/vtt/json.",
+     "returns": "A word-timed transcript from Cardboard's own transcription. Silence ranges, loudness and waveform data, and composited frames.",
+     "cost_to_user": "Not stated in the tool text. account_usage exists but I did not call it.",
+     "can_judge_accent_or_dialect": "No. Transcription plus signal measurement, the same kind of checks already done locally.",
+     "how_verified": "Schemas and descriptions only.",
+     "arabic_or_dialect_support": "UNVERIFIED. The engine is not named and no language list is given.",
+     "worth_a_small_paid_test": "No."
+    },
+    {
+     "tool_names": "Adobe: media_summarize, media_enhance_speech, media_extract_audio (needs adobe_mandatory_init first)",
+     "accepts": "assetId as an Adobe asset URN or a presigned HTTPS URL from an approved storage host.",
+     "returns": "media_summarize returns a summary of the spoken content. media_enhance_speech returns separated speech, background and reverb tracks. media_extract_audio returns an extracted audio asset.",
+     "cost_to_user": "Not stated. Adobe plan dependent.",
+     "can_judge_accent_or_dialect": "No. The summary is of content, not delivery. The separation tools are pre-processing only.",
+     "how_verified": "Tool descriptions only.",
+     "arabic_or_dialect_support": "UNVERIFIED. Nothing stated.",
+     "worth_a_small_paid_test": "No. Speech stem separation could be useful later to feed cleaner audio to the existing local tools, but that is not a judgement."
+    },
+    {
+     "tool_names": "Recording-library connectors: Jam (getVideoTranscript), Plaud (get_transcript), Granola, Read AI, Tactiq, Wispr Flow",
+     "accepts": "IDs of recordings already captured inside those products (Jam bug recordings, Plaud device files, meeting notes). They do not accept arbitrary uploaded audio or video.",
+     "returns": "Existing transcripts, notes and summaries.",
+     "cost_to_user": "Tactiq says transcript access needs a Team plan the user does not have. Others vary.",
+     "can_judge_accent_or_dialect": "No.",
+     "how_verified": "Descriptions and server instructions read.",
+     "arabic_or_dialect_support": "UNVERIFIED and not applicable to the owner's video files.",
+     "worth_a_small_paid_test": "No."
+    },
+    {
+     "tool_names": "Web and data connectors: Parallel_Search (web_fetch, web_search, find_verticals), Firecrawl (firecrawl_scrape, search, Alexandria), Apify",
+     "accepts": "URLs and text queries. Firecrawl scrape lists an 'audio' output format, but its description does not say what it does with it.",
+     "returns": "Page text, search results, structured records.",
+     "cost_to_user": "Per-request credits.",
+     "can_judge_accent_or_dialect": "No. They do not analyze media.",
+     "how_verified": "Schemas and descriptions only.",
+     "arabic_or_dialect_support": "Not applicable.",
+     "worth_a_small_paid_test": "No."
+    },
+    {
+     "tool_names": "HeyGen create_video_translation / list_video_translation_languages; ElevenLabs dubbing and TTS; vidIQ generation tools",
+     "accepts": "Video or audio to dub, or text to speak.",
+     "returns": "Generated or dubbed media.",
+     "cost_to_user": "Credits per generation.",
+     "can_judge_accent_or_dialect": "No. These generate speech and do not evaluate it. HeyGen's language list does include 'Arabic (Egypt)' as a dubbing target, verified by a free read, but that says nothing about judging.",
+     "how_verified": "Free language-list read for HeyGen. Descriptions for the rest.",
+     "arabic_or_dialect_support": "HeyGen: Arabic (Egypt) is listed as a dubbing target (verified). Not an analysis capability.",
+     "worth_a_small_paid_test": "No. Generation is also out of scope for this research."
+    }
+   ],
+   "recommendation": "Do not expect any current connector to replace listening. Of everything I checked, only one thing is worth a paid test, and only with the owner's approval of the spend.\n\nWorth one small paid test:\n- vidIQ vidiq_watch_shortform_content costs 10 credits per call. Run it on an already-public Short (no upload) with a prompt asking it to describe the dialect and quote the words it hears.\n- Add controls: a known Egyptian clip, a Gulf or Levantine clip, and a mismatched-language clip.\n- Keep it only if it discriminates the controls and its quoted words match the real audio. Whether it processes sound at all is UNVERIFIED. If it fails, nothing is lost beyond a few credits.\n\nNot worth testing:\n- All pure transcribers (VideoDB, Speko, ElevenLabs Scribe, Cardboard, Descript, Adobe summarize). They give another transcript. A second engine's disagreements with Whisper could flag hot-spots, but that is weak evidence.\n- Speko does list Arabic-focused models (Munsit, Hamsa), but audio_transcribe cannot select one and the benchmarks are English only.\n- Descript does not list Arabic.\n- Recording-library and web connectors cannot take the owner's files.\n- HeyGen and the ElevenLabs/vidIQ generation tools generate speech instead of judging it.\n\nPrivacy: every analysing route needs a public URL or an upload of the audio. Do not upload the owner's audio or video without his consent. The public-Short route for vidIQ avoids that.\n\nBest honest setup today:\n- Keep the local measurement stack (Egyptian Whisper, phone recogniser, dialect-ID classifier, signal checks) as the repeatable, free baseline.\n- Treat those outputs as evidence of intelligibility and dialect likelihood, not of naturalness.\n- Use the vidIQ test only to see whether an LLM-style second opinion adds anything.\n\nWhat no tool can replace, and what the owner's ear must decide:\n- Whether the voice-clone sounds like a natural Egyptian speaker: prosody, rhythm, stress, intonation and breath.\n- Clone artifacts such as metallic or robotic timbre, odd pauses and flattened emotion.\n- Pronunciation of medical terms in a colloquial register, and whether the register is right for the audience.\n- Cultural and idiomatic fit.\n\nASR transcripts and dialect-ID scores can be right while the delivery still sounds wrong to a native listener. Where the stakes are high, the owner, or a few native Egyptian listeners shown a short rubric, should make the final call on a sample of clips."
+  },
+  {
+   "summary": "The script is mostly natural spoken Egyptian. Numbers are said the Egyptian way (تلات، تلاتين، في المية), the verbs are Egyptian (بيلغيه، هتستخدمه), and there are no case endings or tanween. Four lines are stiff or unclear: 3 (رقمك الصحي), 5 (مفوّض), 6 (يدرّب النظام) and 9 (مرض مناسب للحالة). Two sound risks matter more than the wording. First, Egyptian says ق as a hamza, ج as hard g, and ذ/ظ as z, and a TTS voice may read them the MSA way. Second, in line 9 the article الـ merges with the first letter of الشات (assimilation), which hides the sound the owner is trying to fix. The study figures (more than a thousand people, about 95%, under 35%) match the abstract of arXiv 2504.18919 (1,298 participants; LLMs alone 94.9%; users with LLMs under 34.5%). I read only the abstract page. The Canadian-commissioner attribution and especially the proposed AMA/EMA follow-up are UNVERIFIED. Process note: before I was reminded of the no-credits rule, I ran two Firecrawl searches (about 4 credits). All other research used free fetches and searches.",
+   "chatbot_pronunciation": {
+    "how_it_is_written_now": "شات بوت in lines 1 and 9; in line 9 with the article: الشات بوت. The letters ش-ا-ت map to /ʃ/ (as in shower), so the voice model says 'shat', never 'chat' (/tʃ/ as in church). Because ش is a sun letter, الشات is read 'ash-shat' with a doubled /ʃʃ/.",
+    "two_pronunciations": "(1) /ʃ/: شات, roughly [ʃæt] or [ʃɑːt], bot = بوت [bot]. This is the Egyptianised form. (2) /tʃ/: تشات, [tʃæt], the English-style form, bot as [bɒt] or [bot]. Arabic script has no native letter for /tʃ/, so it is written with تش or the Persian letter چ.",
+    "evidence_for_each": "VERIFIED this session: (a) Arabic Wikipedia titles the article تشات جي بي تي and شات جي بي تي is a redirect to it, so both spellings are in real use; this is an editors' written convention, not proof of how Egyptians speak. (b) Arabic Wikipedia's chatbot article uses only native coinages (بوت المحادثة، بوت الدردشة، المدردش), so it does not help. (c) English Wikipedia's Egyptian Arabic phonology article says many Egyptians cannot pronounce /p, v, ʒ/ in loanwords and that foreign /dʒ/ is deaffricated to [ʃ] (garage mostly [ɡɑˈɾɑːʃ]); that is only an analogy, and the page does not discuss /tʃ/ or 'chat'. One search summary claimed Egyptian has a native /tʃ/; I found no support and it contradicts what I know, so treat it as unreliable. NOT VERIFIED: I found no Egyptian audio, ASR transcript, YouTube transcript or dictionary that settles which is more common (YouTube auto-captions show spelling not sound; vidIQ transcripts may cost credits so I did not use them). From general knowledge only (UNVERIFIED): شات /ʃæt/ has been Egyptianised since the chat-room and Facebook era and is probably the more common form among the general public; /tʃ/ is probably more common among English-fluent, younger and professional speakers; both almost certainly occur. Egyptian ج is /g/, so 'جي بي تي' is 'gi bi ti' either way.",
+    "recommended_spelling_for_the_voice_model": "The owner's words 'it's called chat bot' most likely mean English-style /tʃæt bɒt/. This is the most likely reading, not certain: he may instead object to the vowel (a long MSA-like شااات) or to the doubled ʃʃ in الشات. Run a short A/B/C listening test on this phrase only. A) تشات بوت: risk is that some Arabic G2P engines read ت and ش as two separate sounds ('t-shat') instead of a clean affricate. B) Write the English words inline, 'chat bot' (for example لـ chat bot): a multilingual model will most likely say a clean /tʃæt bɒt/ with an English accent. This is the most reliable way to get /tʃ/ and matches how many Egyptian doctors code-switch; cost: the accent switch can sound abrupt, and captions need their own Arabic spelling. C) Phonetic control: the ElevenLabs docs I fetched say phoneme tags work only with eleven_flash_v2 and not multilingual v2; Eleven v4 reads IPA between forward slashes, e.g. /tʃæt bɒt/; for v3 the page was silent. UNVERIFIED for the owner's actual voice-clone model, so if the model is unknown use B, or a pronunciation dictionary or alias entry if it has one. In all cases: drop the article in line 9 (شات بوت لوحده..., or التشات بوت with the test), use لتشات بوت in line 1, keep بوت rather than بُت, and use one spelling in every line. Note Whisper and the phone recogniser will transcribe either pronunciation as شات or chat, so they cannot confirm /tʃ/ vs /ʃ/. Only the owner's ear, or a spectrogram check for a closure plus burst before the fricative, can.",
+    "confidence": "Low to medium. High confidence that Arabic script has no native /tʃ/ letter, that line 9's article assimilates, that both spellings are in use, and in the three test options. Low confidence in which pronunciation is more common among Egyptians and in the guess that the owner wants /tʃ/; I found no primary audio or corpus evidence and the likelihood judgements are from general knowledge (UNVERIFIED)."
+   },
+   "line_review": [
+    {
+     "n": 1,
+     "current": "قبل ما تبعت تحليلك لشات بوت..",
+     "verdict": "natural_egyptian",
+     "issue": "Wording is good. Only the chatbot sound is a problem (/ʃ/ vs /tʃ/).",
+     "suggested": "قبل ما تبعت تحليلك لتشات بوت.. (or inline: لـ chat bot)",
+     "meaning_preserved": "yes"
+    },
+    {
+     "n": 2,
+     "current": "امسح تلات حاجات الأول.",
+     "verdict": "natural_egyptian",
+     "issue": "Natural; تلات is correct. No change.",
+     "suggested": "امسح تلات حاجات الأول.",
+     "meaning_preserved": "yes"
+    },
+    {
+     "n": 3,
+     "current": "اسمك.. ورقمك الصحي أو القومي.. وتاريخ ميلادك.",
+     "verdict": "acceptable",
+     "issue": "Egyptian listeners have no 'health number', so رقمك الصحي is unclear. القومي has ق, which TTS may say as /q/. Eight words, fine for one breath.",
+     "suggested": "اسمك.. ورقم بطاقتك الصحية أو القومي.. وتاريخ ميلادك.",
+     "meaning_preserved": "yes"
+    },
+    {
+     "n": 4,
+     "current": "وده بيقلّل الخطر.. بس مش بيلغيه.",
+     "verdict": "natural_egyptian",
+     "issue": "Natural and safe. Check that بيقلّل gets a hamza and not /q/.",
+     "suggested": "وده بيقلّل الخطر.. بس مش بيلغيه.",
+     "meaning_preserved": "yes"
+    },
+    {
+     "n": 5,
+     "current": "ومفوّض الخصوصية الكندي بيحذّر:",
+     "verdict": "sounds_msa_or_stiff",
+     "issue": "مفوّض is a formal MSA title. The proposed 'ومكتب مفوّض الخصوصية في كندا بيحذّر:' is more accurate and still one breath (6 words). بيحذّر has ذ, which TTS may say as /ð/ instead of Egyptian /z/. Safety: that the commissioner warns specifically about chatbots is UNVERIFIED, so keep a source ready.",
+     "suggested": "ومكتب مفوّض الخصوصية في كندا بيحذّر:",
+     "meaning_preserved": "yes"
+    },
+    {
+     "n": 6,
+     "current": "اللي بتكتبه ممكن يتخزّن، وممكن كمان يدرّب النظام.",
+     "verdict": "acceptable",
+     "issue": "يدرّب النظام is clipped and ambiguous (which system?). النظام has ظ. Eight words, fine.",
+     "suggested": "اللي بتكتبه ممكن يتخزّن، وممكن يتستخدم في تدريبه.",
+     "meaning_preserved": "yes"
+    },
+    {
+     "n": 7,
+     "current": "وفي دراسة على أكتر من ألف شخص،",
+     "verdict": "natural_egyptian",
+     "issue": "Natural. The figure fits arXiv 2504.18919 (1,298 participants).",
+     "suggested": "وفي دراسة على أكتر من ألف شخص،",
+     "meaning_preserved": "yes"
+    },
+    {
+     "n": 8,
+     "current": "على حالات مكتوبة مش تحاليل:",
+     "verdict": "natural_egyptian",
+     "issue": "Natural, and an important honest caveat.",
+     "suggested": "على حالات مكتوبة.. مش تحاليل حقيقية:",
+     "meaning_preserved": "yes"
+    },
+    {
+     "n": 9,
+     "current": "الشات بوت لوحده جاب مرض مناسب للحالة",
+     "verdict": "sounds_msa_or_stiff",
+     "issue": "جاب مرض مناسب للحالة is awkward and مناسب للحالة is stiff. الشات merges with ش and hides the /tʃ/ the owner wants. Keep the claim modest: 'identified the condition', not 'diagnosed'.",
+     "suggested": "شات بوت لوحده عرف المرض الصح",
+     "meaning_preserved": "yes"
+    },
+    {
+     "n": 10,
+     "current": "في حوالي خمسة وتسعين في المية..",
+     "verdict": "natural_egyptian",
+     "issue": "Number and في المية are correctly Egyptian. Never write مئة, which TTS reads as MSA.",
+     "suggested": "في حوالي خمسة وتسعين في المية..",
+     "meaning_preserved": "yes"
+    },
+    {
+     "n": 11,
+     "current": "والناس معاه؟ أقل من خمسة وتلاتين في المية.",
+     "verdict": "natural_egyptian",
+     "issue": "Natural; 'less than 35' matches the paper's 34.5%. معاه is terse but clear.",
+     "suggested": "والناس لما استخدموه؟ أقل من خمسة وتلاتين في المية.",
+     "meaning_preserved": "yes"
+    },
+    {
+     "n": 12,
+     "current": "لو هتستخدمه، اسأله عن معنى المصطلح بس..",
+     "verdict": "natural_egyptian",
+     "issue": "Natural. المصطلح is slightly formal; الكلمة الطبية is more colloquial but not needed.",
+     "suggested": "لو هتستخدمه، اسأله عن معنى الكلمة الطبية بس..",
+     "meaning_preserved": "yes"
+    },
+    {
+     "n": 13,
+     "current": "وأي قرار أو قلق في تحليلك، اسأل دكتورك:",
+     "verdict": "acceptable",
+     "issue": "Fine. في تحليلك is slightly unnatural; بخصوص تحليلك is more idiomatic. قرار and قلق have ق (hamza risk).",
+     "suggested": "وأي قرار أو قلق بخصوص تحليلك، اسأل دكتورك:",
+     "meaning_preserved": "yes"
+    },
+    {
+     "n": 14,
+     "current": "النتيجة دي معناها إيه بالنسبة لحالتي؟",
+     "verdict": "natural_egyptian",
+     "issue": "Natural, and a good closing question.",
+     "suggested": "النتيجة دي معناها إيه بالنسبة لحالتي؟",
+     "meaning_preserved": "yes"
+    },
+    {
+     "n": 15,
+     "current": "PROPOSED follow-up: والجمعية الطبية الأمريكية ووكالة الأدوية الأوروبية بينصحوا بنفس الحذر.",
+     "verdict": "wrong_or_unclear",
+     "issue": "Too long for one breath. بنفس الحذر claims the AMA and EMA say the same as the Canadian commissioner about patients sending lab results to chatbots; I could not verify this, and EMA's AI guidance is mostly about medicines regulation and staff use. ج in الجمعية must be read as hard g.",
+     "suggested": "Split in two, soften, and add only with a verified source for each body: 1) وجهات طبية كبيرة زي الجمعية الطبية الأمريكية 2) ووكالة الأدوية الأوروبية.. بتنصح بالحذر مع الذكاء الاصطناعي.",
+     "meaning_preserved": "only if each claim is verified"
+    }
+   ],
+   "words_the_voice_model_may_read_as_msa": "القومي، بيقلّل، قرار، قلق، قبل (ق should be a hamza, not /q/); بيحذّر (ذ should be /z/); النظام (ظ should be /z/); الجمعية (ج should be /g/); the الـ in الشات بوت (assimilation); مئة (never write it, use المية). تلات and تلاتين are already spelled with ت, which is right. No tanween, case endings or hamza problems appear. Fix with shadda and short vowels only where needed, or an optional respelling in the voice input only (for example بيحزّر for بيحذّر), keeping ذ in the on-screen captions; the respelling is UNVERIFIED on the owner's model.",
+   "overall": "Usable for dialect as is. Make four wording changes (lines 3, 5, 6, 9), settle the chatbot sound with a short A/B/C test (the most reliable option is the inline English words), and drop the article before the chatbot name. Do not add the AMA/EMA line until each attribution is sourced. No tool I have can confirm /tʃ/ vs /ʃ/ or the Egyptian colour of the final audio; the owner's own ear is the deciding check."
+  },
+  {
+   "summary": "Read-only survey; nothing was installed or run. Sources are HF model cards and API metadata (checked via curl), arXiv abstract pages and llama.cpp docs. Nothing was benchmarked here, so all speed and trust figures are my estimates. I found no open audio-language model with Egyptian-dialect speech evaluation or a published Egyptian-vs-MSA pronunciation-judging result. Qwen3-Omni lists Arabic as a speech-input language but names no dialects. Gemma 4 and Qwen2.5-Omni have no Arabic claim, or only an indirect one. Several others explicitly exclude Arabic audio. Two Arabic-centric speech-LLM papers (arXiv 2601.12494 and 2609.11892) state no weights release, and I found no matching HF repos. Machine facts: 4 cores, 15 GB RAM, Xeon with AVX2, AVX-512, VNNI and AMX flags, ffmpeg present. The venv has torch 2.16 CPU, transformers 5.27, ctranslate2, faster-whisper and onnxruntime. No llama.cpp binary is installed, and installing it needs your go-ahead. RAM is the main constraint. The best-supported candidate (Qwen3-Omni, 18.6 GB at Q4_K_M) does not fit resident. The ones that fit easily (Gemma 4 E4B, Qwen2.5-Omni) have little or no Arabic-audio evidence.",
+   "candidates": [
+    {
+     "name": "Qwen3-Omni-30B-A3B-Instruct (and Thinking, Captioner variants)",
+     "kind": "Audio-in LLM (MoE omni). llama.cpp supports audio input only via GGUF + mmproj; no speech output there",
+     "source_url": "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct ; https://arxiv.org/abs/2509.17765 ; https://huggingface.co/ggml-org/Qwen3-Omni-30B-A3B-Instruct-GGUF",
+     "what_it_can_judge": "Follows free-form questions about audio. Could in principle say whether speech sounds Egyptian colloquial or MSA, and flag odd words. These are untested abilities, not documented ones.",
+     "arabic_dialect_evidence": "Arabic is listed as a speech-input language, one of 19 (HF card; paper Table 3, 'ar' via WebFetch of arxiv.org/html/2509.17765v1). The paper reports Fleurs-avg over 19 languages of 5.33 WER, with no per-language Arabic number seen. The paper names no Arabic dialects, and I saw no Egyptian evaluation. Speech output does NOT include Arabic.",
+     "licence": "HF metadata says 'other / apache-2.0'. The paper says the Thinking and Captioner variants are released under Apache 2.0. Check the LICENSE file for the Instruct weights.",
+     "size_and_ram": "30B total / 3B active. ggml-org GGUF: Q4_K_M 18.56 GB, Q8_0 32.5 GB, bf16 61 GB, plus mmproj 1.33 GB (Q8). Reported BF16 transformers minimum is 78.85 GB. Smaller quants exist only for the Captioner fine-tune (mradermacher): IQ3_XXS 11.85 GB, Q2_K 11.26 GB, IQ3_M 13.5 GB, Q3_K_M 14.7 GB.",
+     "runs_on_this_machine": "Does not fit resident at Q4_K_M (18.6 GB > 15 GB RAM). It could run only via mmap paging from disk, which is I/O-bound. A 2-3-bit Captioner quant (about 12 GB + 1.3 GB mmproj) is marginally resident but quality-degraded, and the Captioner takes audio only with no text prompt, so you cannot ask it targeted questions. Only 3B parameters are active per token, so compute is fine; memory is the problem.",
+     "speed_estimate_for_65s_audio": "ESTIMATE, unmeasured. With mmap paging of the Q4_K_M file, expect minutes per clip (roughly 3-10 min including a ~200-token answer), dominated by disk reads. With a fully resident 2-3-bit quant, ~1-3 min. Treat as an offline, occasional check.",
+     "risks": "Memory fit. Heavy quantisation can hurt Arabic. No dialect evidence. Prompt sensitivity and hallucinated pronunciation commentary. Can't verify llama.cpp's audio path quality for Arabic without trying.",
+     "size_note": "see size_and_ram",
+     "verified": "VERIFIED from sources: Arabic in speech-input list; sizes from HF API; llama.cpp doc lists audio input support. UNVERIFIED: any dialect ability, speed, quality at low-bit quants."
+    },
+    {
+     "name": "Gemma 4 E4B-it and E2B-it (Google, audio-capable small models)",
+     "kind": "Audio+image+text-in LLM, text out",
+     "source_url": "https://huggingface.co/google/gemma-4-E4B-it ; https://huggingface.co/unsloth/gemma-4-E4B-it (card text) ; https://huggingface.co/ggml-org/gemma-4-E4B-it-GGUF ; https://arxiv.org/abs/2607.02770",
+     "what_it_can_judge": "The card documents ASR and speech-to-translated-text only. Free-form questions about audio are possible but undocumented for accent or dialect judgement.",
+     "arabic_dialect_evidence": "None found. The card says '35+ languages out-of-the-box, pre-trained on 140+ languages' (text/web data) and lists an audio FLEURS result (0.08 for E2B/E4B, language set not given). It does not name Arabic for audio. The Gemma 4 report abstract has no audio-language list. Arabic speech support is UNVERIFIED.",
+     "licence": "Apache 2.0 (HF metadata and card).",
+     "size_and_ram": "E4B: 4.5B effective / 8B with embeddings; ggml-org GGUF Q4_0 4.59 GB, Q8_0 8.03 GB, mmproj Q8 0.56 GB. E2B: 2.3B effective; Q4_0 2.84 GB, Q8_0 4.97 GB. About 300M-parameter audio encoder.",
+     "runs_on_this_machine": "Yes. Comfortably fits (E4B Q8_0 + mmproj ~8.6 GB). Needs llama.cpp (llama-mtmd-cli supports Gemma 4 audio per its docs/multimodal.md) or transformers 5.x (UNVERIFIED that the installed 5.27 knows gemma4).",
+     "speed_estimate_for_65s_audio": "ESTIMATE, unmeasured. Audio limit is 30 s per input, so 65 s must be split into 3 chunks (30+30+5). Expect roughly 1-3 min total on 4 cores at Q4/Q8 for short answers.",
+     "risks": "Audio is built for transcription and translation, not paralinguistics. Arabic speech coverage unproven. The 30 s limit loses cross-chunk context. May just transcribe MSA-ised text or confidently guess a dialect.",
+     "verified": "VERIFIED: licence, sizes, 30 s audio limit, llama.cpp support listed. UNVERIFIED: Arabic audio ability, dialect judgement, speed."
+    },
+    {
+     "name": "Qwen2.5-Omni-7B / 3B",
+     "kind": "Audio+vision+text in, text/speech out; llama.cpp audio-input GGUF available",
+     "source_url": "https://huggingface.co/Qwen/Qwen2.5-Omni-7B ; https://huggingface.co/ggml-org/Qwen2.5-Omni-7B-GGUF",
+     "what_it_can_judge": "Free-form questions about audio; prior-generation Qwen omni model.",
+     "arabic_dialect_evidence": "No Arabic mention on the model card (grep found none). Indirect evidence: Step-Audio 2's model card table reports FLEURS Arabic WER 25.13 for a column labelled 'Qwen-Omni' (version not stated), against 14-16 for Step-Audio 2 and 11.72 for GPT-4o Transcribe. That is MSA-type read speech; nothing on Egyptian.",
+     "licence": "HF metadata 'other / apache-2.0'.",
+     "size_and_ram": "7B: HF 10.7B params as shipped (BF16 ~21 GB; card says ~31 GB min for 15 s of audio). GGUF Q4_K_M 4.68 GB, Q8_0 8.1 GB, mmproj Q8 1.55 GB. 3B: Q4_K_M 2.1 GB, Q8_0 3.62 GB, mmproj 1.54 GB.",
+     "runs_on_this_machine": "Yes via llama.cpp GGUF (7B Q4_K_M + mmproj ~6.2 GB). Not feasible in bf16.",
+     "speed_estimate_for_65s_audio": "ESTIMATE, unmeasured: ~2-5 min for 7B Q4 (prefill of ~800 audio tokens plus ~200 output tokens at a few tok/s); ~1-2 min for 3B.",
+     "risks": "Weak Arabic ASR relative to peers (25 WER FLEURS by a third-party table). Very unlikely to separate Egyptian from MSA reliably.",
+     "verified": "VERIFIED: sizes, licence field, GGUF existence. Third-party Arabic WER figure is from Step-Audio's card, not Qwen's. UNVERIFIED: any dialect ability."
+    },
+    {
+     "name": "Step-Audio 2 mini (StepFun)",
+     "kind": "Audio LLM (understanding + speech conversation), 8.3B",
+     "source_url": "https://huggingface.co/stepfun-ai/Step-Audio-2-mini",
+     "what_it_can_judge": "Card advertises paralinguistic understanding in conversation (gender, emotion, style etc.), mostly Chinese-centred benchmarks.",
+     "arabic_dialect_evidence": "Card reports FLEURS Arabic ASR WER: 16.46 (mini), 14.22 (Step-Audio 2). That is MSA-type read speech. Chinese regional dialects are evaluated (Sichuan, Shanghai etc.). No Egyptian or Arabic dialect evaluation.",
+     "licence": "Apache 2.0.",
+     "size_and_ram": "8.3B params, safetensors (bf16 about 16.6 GB). I found no llama.cpp GGUF route.",
+     "runs_on_this_machine": "Not as shipped (bf16 > 15 GB RAM). Would need a CPU int8 conversion that I could not verify exists. Not recommended on this box.",
+     "speed_estimate_for_65s_audio": "ESTIMATE: impractical here without a working quantised CPU path.",
+     "risks": "Memory, no verified quantised runtime, no Egyptian evidence.",
+     "verified": "VERIFIED: card numbers, licence, size. UNVERIFIED: any CPU route."
+    },
+    {
+     "name": "Phi-4-multimodal-instruct (Microsoft)",
+     "kind": "5.6B text+vision+audio LLM",
+     "source_url": "https://huggingface.co/microsoft/Phi-4-multimodal-instruct",
+     "what_it_can_judge": "Documented for ASR, speech translation and speech QA.",
+     "arabic_dialect_evidence": "Card: Audio languages = English, Chinese, German, French, Italian, Japanese, Spanish, Portuguese. Arabic is NOT supported for audio (only for text). Card also warns speech performance is best for standard American English and degrades for other accents, dialects and non-English.",
+     "licence": "MIT.",
+     "size_and_ram": "5.57B params bf16 (~11 GB); quantised versions exist but were not examined.",
+     "runs_on_this_machine": "bf16 about fits; but pointless for Arabic.",
+     "speed_estimate_for_65s_audio": "ESTIMATE: several minutes; not worth testing.",
+     "risks": "Arabic audio explicitly unsupported.",
+     "verified": "VERIFIED from card."
+    },
+    {
+     "name": "Voxtral Mini 3B / Small 24B (Mistral, 2507) and Voxtral Mini 4B Realtime (2602)",
+     "kind": "Audio LLM (3B, 24B) with Q&A; 4B Realtime is streaming ASR",
+     "source_url": "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507 ; https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602 ; https://huggingface.co/ggml-org/Voxtral-Mini-3B-2507-GGUF",
+     "what_it_can_judge": "3B/24B: transcription and audio Q&A. 4B Realtime: transcription only.",
+     "arabic_dialect_evidence": "2507 models: card lists English, French, German, Spanish, Italian, Portuguese, Dutch, Hindi; Arabic not listed. 4B Realtime 2602: Arabic is in its 13-language FLEURS table (WER 22.53 at 480 ms, 13.54 for Voxtral Mini Transcribe 2.0 offline). Standard Arabic only; no dialects.",
+     "licence": "Apache 2.0 (all three).",
+     "size_and_ram": "3B: 4.68B params bf16 (~9.5 GB GPU RAM stated); GGUF Q4_K_M 2.47 GB + mmproj 0.72 GB. 24B: ~55 GB bf16. 4B Realtime: Apache 2.0 BF16.",
+     "runs_on_this_machine": "3B GGUF yes; 24B no. 4B Realtime is ASR only.",
+     "speed_estimate_for_65s_audio": "ESTIMATE: 3B Q4 about 1-2 min.",
+     "risks": "Arabic is not an official language for the 3B Q&A model.",
+     "verified": "VERIFIED from cards."
+    },
+    {
+     "name": "Kimi-Audio-7B-Instruct (Moonshot)",
+     "kind": "Audio foundation model, 9.77B params",
+     "source_url": "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct",
+     "what_it_can_judge": "ASR, audio QA, conversation.",
+     "arabic_dialect_evidence": "Card language metadata en, zh only; no Arabic evidence.",
+     "licence": "MIT (HF metadata; check the repo for the Qwen2.5-derived parts).",
+     "size_and_ram": "9.77B bf16 (~19.5 GB).",
+     "runs_on_this_machine": "No (needs quantisation, no verified CPU runtime).",
+     "speed_estimate_for_65s_audio": "Not practical.",
+     "risks": "No Arabic.",
+     "verified": "VERIFIED metadata."
+    },
+    {
+     "name": "Qwen2-Audio-7B-Instruct",
+     "kind": "Audio LLM, 8.4B",
+     "source_url": "https://huggingface.co/Qwen/Qwen2-Audio-7B-Instruct ; https://arxiv.org/abs/2407.10759 ; https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md",
+     "what_it_can_judge": "Audio analysis and voice chat.",
+     "arabic_dialect_evidence": "Card language metadata 'en'. The paper's abstract names no languages or Arabic. A third-party paper (Nuha-Speech, as summarised in a web search result) says demos are English and Chinese only; I did not read that paper. llama.cpp docs say a pre-quantised GGUF is not provided because quantised results were 'very poor'.",
+     "licence": "Apache 2.0.",
+     "size_and_ram": "8.4B bf16 (~16.8 GB).",
+     "runs_on_this_machine": "Not usefully (bf16 too big, quantisation reported poor).",
+     "speed_estimate_for_65s_audio": "Not practical.",
+     "risks": "No Arabic evidence; older.",
+     "verified": "VERIFIED metadata, llama.cpp doc statement."
+    },
+    {
+     "name": "SALMONN family (ByteDance/Tsinghua)",
+     "kind": "Whisper encoder + Vicuna-style LLM; later video-SALMONN 2",
+     "source_url": "https://github.com/bytedance/SALMONN ; https://huggingface.co/tsinghua-ee",
+     "what_it_can_judge": "General audio understanding.",
+     "arabic_dialect_evidence": "None found in the README I grepped (no Arabic or multilingual claims). UNVERIFIED.",
+     "licence": "Not verified here.",
+     "size_and_ram": "original ~7B+; video-SALMONN-2 4B/8B/32B exist on HF.",
+     "runs_on_this_machine": "Unclear; no verified CPU runtime.",
+     "speed_estimate_for_65s_audio": "Not estimated.",
+     "risks": "No Arabic evidence, English-centric.",
+     "verified": "Mostly UNVERIFIED."
+    },
+    {
+     "name": "Audio Flamingo 3 / Audio Flamingo Next (NVIDIA)",
+     "kind": "Audio-text LLM",
+     "source_url": "https://huggingface.co/nvidia/audio-flamingo-3-hf",
+     "what_it_can_judge": "Sound, music and speech understanding; English-centric.",
+     "arabic_dialect_evidence": "No Arabic mention found.",
+     "licence": "NVIDIA OneWay Noncommercial License (card) plus Qwen Research License for parts.",
+     "size_and_ram": "Not examined (7B-class).",
+     "runs_on_this_machine": "Unlikely without GPU; licence also restricts use.",
+     "speed_estimate_for_65s_audio": "Not estimated.",
+     "risks": "Non-commercial licence; no Arabic.",
+     "verified": "Licence VERIFIED from card."
+    },
+    {
+     "name": "MiDashengLM-7B, Granite-speech 5.0, LFM2.5-Audio-1.5B, Ultravox 0.5/0.6",
+     "kind": "Assorted small audio LLMs / ASR LLMs",
+     "source_url": "https://huggingface.co/mispeech/midashenglm-7b-1021-bf16 ; https://huggingface.co/ibm-granite/granite-speech-5.0-2b ; https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B ; https://huggingface.co/fixie-ai/ultravox-v0_5-llama-3_1-8b",
+     "what_it_can_judge": "MiDashengLM: audio captioning/understanding. Granite-speech: ASR. LFM2.5: speech chat, English-centric. Ultravox: speech-to-LLM chat.",
+     "arabic_dialect_evidence": "MiDashengLM, Granite and LFM2.5 cards: no Arabic mention (grep found none; LFM2.5 has a Japanese variant). Ultravox v0.5 8B HF metadata lists 'ar' among 42 languages, derived from Whisper/Llama; it is trained for conversational understanding, not dialect or pronunciation judgement.",
+     "licence": "MiDashengLM and Granite Apache 2.0; LFM2.5 LFM Open License v1.0; Ultravox MIT (HF metadata).",
+     "size_and_ram": "0.5-8B; many have GGUF (ggml-org lists ultravox 1B and 8B).",
+     "runs_on_this_machine": "Most would run; none has Arabic-dialect evidence.",
+     "speed_estimate_for_65s_audio": "ESTIMATE: 1-3 min for the small ones.",
+     "risks": "Not designed for accent or dialect judging.",
+     "verified": "VERIFIED metadata only."
+    },
+    {
+     "name": "SeamlessM4T v2 large (Meta) as a measurement tool",
+     "kind": "Speech translation/ASR model (not an LLM), 2.3B",
+     "source_url": "https://huggingface.co/facebook/seamless-m4t-v2-large",
+     "what_it_can_judge": "Cannot judge anything in prose. But it treats Egyptian Arabic (arz) as a distinct speech-input language, so ASR in arz vs arb could be compared against the existing Whisper/ASR output as an extra signal.",
+     "arabic_dialect_evidence": "Card table: arb Modern Standard Arabic (speech in and out), arz Egyptian Arabic (speech input + text output), ary Moroccan (speech input). A NADI 2025 paper (arXiv 2511.10090) fine-tuned a 'SeamlessM4T-v2 Large (Egyptian variant)' for dialect ASR.",
+     "licence": "CC-BY-NC 4.0 (non-commercial; check against your use).",
+     "size_and_ram": "2.3B (about 9 GB fp32 / 4.6 GB fp16, estimate).",
+     "runs_on_this_machine": "Yes via transformers (UNVERIFIED speed; likely tens of seconds per clip).",
+     "speed_estimate_for_65s_audio": "ESTIMATE: ~30-120 s.",
+     "risks": "Not a judge; NC licence.",
+     "verified": "VERIFIED card table."
+    },
+    {
+     "name": "Qwen3-ASR-1.7B / 0.6B",
+     "kind": "ASR with language ID (not a judge)",
+     "source_url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B ; https://huggingface.co/ggml-org/Qwen3-ASR-1.7B-GGUF",
+     "what_it_can_judge": "Transcription + language identification only.",
+     "arabic_dialect_evidence": "Arabic (ar) is in the 30-language list; listed dialects are Chinese only. Its CommonVoice benchmark includes ar. No Egyptian claim.",
+     "licence": "Apache 2.0.",
+     "size_and_ram": "GGUF Q8_0 2.17 GB + mmproj 0.36 GB (1.7B).",
+     "runs_on_this_machine": "Yes, easily.",
+     "speed_estimate_for_65s_audio": "ESTIMATE: well under a minute.",
+     "risks": "Another transcript for cross-checking, not human-like judgement.",
+     "verified": "VERIFIED card."
+    },
+    {
+     "name": "Nile-Chat-4B / 12B (MBZUAI-Paris), text-only Egyptian LLM",
+     "kind": "Text LLM, not audio",
+     "source_url": "https://huggingface.co/MBZUAI-Paris/Nile-Chat-4B",
+     "what_it_can_judge": "Could judge whether a Whisper TRANSCRIPT reads as natural Egyptian colloquial text (word choice, grammar). It cannot hear pronunciation.",
+     "arabic_dialect_evidence": "Trained on Egyptian Arabic (3.3B tokens continual pretraining, 1.9M instruction samples, per card). Based on Gemma 3 4B.",
+     "licence": "Gemma licence.",
+     "size_and_ram": "4B bf16 about 8 GB; GGUF versions exist.",
+     "runs_on_this_machine": "Yes.",
+     "speed_estimate_for_65s_audio": "ESTIMATE: seconds to a minute on transcript text.",
+     "risks": "Text only; transcript errors from ASR leak through.",
+     "verified": "VERIFIED card."
+    },
+    {
+     "name": "Arabic-centric speech LLM research (arXiv 2601.12494; Nuha-Speech arXiv 2609.11892)",
+     "kind": "Papers (Qwen-Omni fine-tunes for Arabic speech)",
+     "source_url": "https://arxiv.org/abs/2601.12494 ; https://arxiv.org/abs/2609.11892",
+     "what_it_can_judge": "2601.12494 covers dialect ID and speech tasks for an Arabic-centric audio LLM and claims to beat Gemini-2.5-Pro on discriminative tasks; Nuha-Speech builds a 1.5M-sample Arabic speech-QA corpus and fine-tunes Qwen-Omni variants.",
+     "arabic_dialect_evidence": "Abstracts only. Neither abstract names Egyptian or states released weights. My HF searches ('arabic speech llm', 'Nuha' etc.) found no matching model repos.",
+     "licence": "Unknown for models (2601.12494 paper is CC BY-NC-SA 4.0).",
+     "size_and_ram": "Unknown.",
+     "runs_on_this_machine": "Unknown; no weights found.",
+     "speed_estimate_for_65s_audio": "Unknown.",
+     "risks": "May never be released; worth re-checking later.",
+     "verified": "UNVERIFIED beyond abstracts."
+    }
+   ],
+   "recommendation": "Try at most two, in this order. Both need a llama.cpp build, which I did not install. Say yes to that first.\n\n1) Gemma 4 E4B-it (Q8_0 GGUF + mmproj, about 8.6 GB). It is the only audio-capable model that fits comfortably and has an Apache licence and a ready llama.cpp route. Its Arabic speech support is unverified, so treat the first run as a test of whether it has any dialect signal at all. Split the video audio into 25-30 s chunks (the card says 30 s max), run each chunk, and merge the answers.\n\n2) Qwen3-Omni-30B-A3B-Instruct (ggml-org Q4_K_M, 18.56 GB + 1.33 GB mmproj, via mmap) is the stronger candidate because Arabic is an explicit speech-input language. It does not fit resident in 15 GB, so expect slow, disk-bound runs of several minutes per clip. If that is unusable, the only smaller quants I found are of the Captioner fine-tune (Q2_K 11.3 GB, IQ3_XXS 11.9 GB). That variant takes audio only, with no text prompt, so use it only for general descriptions, not targeted questions.\n\nDo not spend time on Phi-4-multimodal or Voxtral 3B (Arabic audio not supported), Kimi-Audio, Qwen2-Audio, SALMONN or Audio Flamingo. Optional cheap extras are Seamless v2 arz-vs-arb ASR and Qwen3-ASR as second transcripts, and Nile-Chat on the transcript text as a text-only 'does this read like Egyptian' check.\n\nHow I would calibrate either model before trusting a single word of its output:\n- Build a labelled set of 30-second clips, at least 10 per class, with licences you are allowed to use:\n  (a) real Egyptian colloquial speakers, ideally including your own natural recordings from before voice cloning;\n  (b) MSA read speech (for example news-style reading or FLEURS Arabic);\n  (c) non-Egyptian dialects as negative controls (Gulf, Levantine, Maghrebi);\n  (d) your existing voice-clone output clips that you have already judged by ear as good or bad.\n- Use one fixed forced-choice prompt per model. For example: 'Answer in JSON: label in [Egyptian colloquial, MSA, other Arabic dialect, not Arabic], confidence 0-1, list up to 3 words that sound foreign or mispronounced with timestamps'. Run each clip at least 3 times with greedy or low-temperature decoding.\n- Score the following:\n  - Egyptian-vs-MSA accuracy and the confusion matrix, compared against your existing badrex/mms-300m-arabic-dialect-identifier classifier (if the LLM does not beat or complement it, it adds nothing).\n  - Run-to-run agreement; require at least 90%.\n  - Word-level claims: check them against your own ear on 20 or more clips. Any model that flags words on clips you consider clean has too many false alarms to be useful.\n  - Transcript hallucination: compare any transcript it produces with Whisper and your phone recogniser.\n- Minimum bar to rely on it even as a screening aid: at least 90% on Egyptian vs MSA over 20 or more clips, at least 90% run-to-run agreement, and no flagged words on clips you know are clean. Treat anything below that as noise.",
+   "what_no_tool_can_do": "I found no open audio-language model with published evidence of judging Egyptian pronunciation, and no Egyptian-dialect speech benchmark for audio LLMs (a web search for one came back empty; the Arabic-centric speech-LLM papers have no confirmed open weights). Even the best candidates are trained mainly for transcription, translation and Q&A, so their written 'judgements' are plausible-sounding text rather than perception. They cannot reliably tell Egyptian from MSA at the level of prosody, vowel quality or the sound of specific words, and they can invent mispronunciation comments. Quantising to fit 15 GB lowers quality further. They cannot tell you whether a voice clone sounds natural, warm, trustworthy or like you. Only your own ear and, for sensitive medical content, a second native Egyptian listener can judge that. The practical role of any model here is a cheap screening layer that flags clips for you to listen to. It must not replace listening or approve a video on its own."
+  },
+  {
+   "summary": "Summary: no model can judge whether a clip sounds like a native Egyptian speaker. What can be added is more independent, checkable evidence, with the owner's ear as the only final judge.\n\nLocal measurements I made, read-only, with outputs in /tmp/claude-0/s/239244097360/scratchpad/egy-speech-research/exp/:\n- I ran the two cached ASR models on the real memo (/home/user/shorts/voice/dr_awad_voice_raw.m4a, 48.9 s) and on the S02 clone (/home/user/shorts/clone/el/audio_S02/S02_el_Hefnyz_v1.mp3).\n- The Egyptian-tuned Whisper turbo (int8) took about 11.5 s per clip, roughly 0.25x real time on 4 cores. Whisper-large int8 took 34 to 46 s, roughly 0.7 to 1.1x real time. Model loads add 4 to 15 s.\n- Both ASRs wrote colloquial forms (مش، ده، دراع، برضو، دقايق). The Egyptian model also writes Egyptian orthography (ه for ة, no hamza, spelled-out numbers: تلاتين، خمس، واحد اتنين تلاتة). Large writes digits and sometimes MSA orthography (شيوعاً، حالاً، ثانية).\n- So the two-ASR contrast exists and is cheap. But it is one voice and two clips, not a validated metric.\n- The Egyptian model also made its own errors on the real memo (\"لا اهوه\" for \"لا قهوة\", \"مياس\" for \"مقياس\"). Spelling differences therefore reflect each ASR's language-model prior as much as the audio.\n- I summarised the existing badrex dialect-ID outputs in /home/user/shorts/tools/avwatch/out/dialect. On full 6 s windows only, the real memo has mean P(EGY) 0.963 with a minimum of 0.709. Clone takes range from 0.25 (s08 v1 video) to 0.97 (s07 video), and the pilot clones from 0.46 to 0.93.\n- The per-line dialect-ID results are unreliable for short lines. Pooled over about 98 per-line results, top-1 Egyptian is only 61 to 68% in every duration bin (<2.5 s, 2.5 to 4 s, 4 s and longer), and there is no clean length trend. Per-line dialect-ID should not be used to judge a line.\n- There is more real-voice audio than the single memo. /home/user/shorts/s04/voice/rec_S04_raw.m4a is 89.7 s and /home/user/shorts/s04/voice2/rec2_raw.m4a is 81.3 s. There is also a paired real/clone single line in /home/user/shorts/deliver/voice_test/ (A_real_voice_line4.m4a 5.5 s, B_cloned_voice_line4.m4a 4.2 s).\n\nLiterature findings:\n- Habibi (arXiv 2601.13802) evaluates dialect TTS with a general ASR, a dialect-specific ASR (the cached IbrahimAmin Egyptian XLSR is used for Egyptian), WavLM speaker similarity, UTMOS, and paid native raters (10 to 20 per dialect and dimension).\n- Habibi's authors say ASR WER is weak for Arabic dialects, and that SIM and UTMOS may generalise badly out of domain. On Egyptian, ground-truth UTMOS is 2.20, below ElevenLabs v3 at 2.99. So UTMOS cannot tell us whether speech is natively Egyptian.\n- The Trelis Egyptian-TTS write-up (vendor-reported, UNVERIFIED independently) uses an LLM checklist against Cairene features, blind review of every flag, and blind ASR CER. Its main failure mode is ق read as q.\n- Zero-shot audio LLMs are poor at Arabic dialect-ID. In arXiv 2601.12494, Qwen2.5-Omni-7B base scores 10.3 weighted-F1, GPT-audio 38.4 and Gemini-2.5-Pro 63.4. A fine-tuned Qwen reaches 87.8 to 88.8, but it is 7B and not CPU-practical.\n\nTwo further limits on the installed tools:\n- The w2v-bert phoneme model's card says it supports MSA and Quranic reading only, not dialects or casual speech. Its ʔ output on Egyptian ق is therefore out-of-domain evidence.\n- Any GOP check against an MSA canonical sequence will flag correct Egyptian (ق as ʔ, ج as g) as errors. Egyptian canonical forms must come from the existing rules/egyptian_rules.json.",
+   "candidates": [
+    {
+     "name": "badrex/mms-300m-arabic-dialect-identifier (Tamyiz-ADI5), already installed",
+     "kind": "dialect-ID, speech",
+     "source_url": "https://huggingface.co/badrex/mms-300m-arabic-dialect-identifier",
+     "what_it_can_judge": "Which of 5 broad classes (MSA, Egyptian+Sudani, Gulf, Levantine, Maghrebi) the acoustics resemble, on windows of 6 s or longer. Useful as a coarse 'not obviously Gulf or Levantine' check. It cannot say whether a given word's ج, ق or ث/ذ is right.",
+     "runs_on_this_machine": "Yes, already used (315.7M params).",
+     "verified": "VERIFIED from the model card and HF API; card and arXiv 2505.24713 give 80.73% accuracy on cross-domain MADIS-5. My window statistics are from existing local outputs.",
+     "licence": "CC-BY-4.0",
+     "size_and_ram": "1.26 GB on disk; about 1.5 GB RAM",
+     "arabic_dialect_evidence": "Trained on MGB-3 ADI-5 (Al Jazeera TV). Egyptian class includes Sudani, so it is not strictly Cairene.",
+     "speed_estimate_for_65s_audio": "A few seconds for about 21 windows.",
+     "risks": "The card itself says to use 5 to 10 s or more, that confidence may be uninformative, and not to use it for fluency, nativeness or register. A short tail window flips to MSA. Per-line use on 1.5 to 4 s lines is noise (61 to 68% top-1 Egyptian in all duration bins). Trained on broadcast speech, not health talks."
+    },
+    {
+     "name": "IbrahimAmin/hubert-arabic-spoken-dialect-classifier (HuBERT-base, 18 classes)",
+     "kind": "dialect-ID, speech (second opinion)",
+     "source_url": "https://huggingface.co/IbrahimAmin/hubert-arabic-spoken-dialect-classifier",
+     "what_it_can_judge": "MSA vs 17 country dialects including Egypt, trained on QASR (MSA) and ADI17. It is a second, independently trained vote to cross-check badrex, and it can separate Egyptian from Sudani, which badrex merges.",
+     "runs_on_this_machine": "Yes (94.6M params, CPU-friendly). Not run here: 378 MB, over the 50 MB download limit.",
+     "verified": "Licence, size and class list VERIFIED from the HF API and card. Accuracy is UNVERIFIED because the card gives no figure.",
+     "licence": "Apache-2.0",
+     "size_and_ram": "378 MB; under 1 GB RAM",
+     "arabic_dialect_evidence": "ADI17 is a YouTube-based 17-country corpus. No published accuracy on this card.",
+     "speed_estimate_for_65s_audio": "Under 10 s on 4 cores (estimate, UNVERIFIED).",
+     "risks": "Same short-window fragility is likely. Two models trained on similar data may share errors, so agreement is weaker than independence. Must be calibrated on the real memo first."
+    },
+    {
+     "name": "Elyadata/ADI-whisper-ADI17 (ADI-20 line, Whisper-large-v3 encoder + attention pooling)",
+     "kind": "dialect-ID, speech (strongest published, heavy)",
+     "source_url": "https://huggingface.co/Elyadata/ADI-whisper-ADI17",
+     "what_it_can_judge": "Same task as above. The related NADI 2025 ADI-20 system reports 79.83% accuracy (arXiv 2511.10090); the NADI 2025 overview (arXiv 2509.02038) reports about 79.8% as best spoken ADI.",
+     "runs_on_this_machine": "Probably, but slowly and awkwardly. SpeechBrain checkpoints of 2.5 GB to 5 GB, and the speechbrain package is not in the venv (verified) and cannot be installed under the constraints.",
+     "verified": "Architecture and file sizes VERIFIED from the card. Licence UNVERIFIED (not stated on the card). The accuracy figure applies to the ADI-20 variant, not necessarily this checkpoint.",
+     "licence": "UNVERIFIED",
+     "size_and_ram": "2.5 to 5 GB checkpoints; several GB RAM",
+     "arabic_dialect_evidence": "Interspeech 2025 ADI-20 paper; NADI 2025 shared-task result.",
+     "speed_estimate_for_65s_audio": "Roughly real time or slower on CPU (estimate, UNVERIFIED).",
+     "risks": "Setup cost is high for a marginal gain over badrex plus HuBERT. About 80% accuracy is a ceiling that is poor for judging single clips."
+    },
+    {
+     "name": "Audio-LLM judges (Qwen2.5-Omni-7B Arabic-tuned; Gemini-2.5-Pro, GPT-audio zero-shot)",
+     "kind": "audio LLM dialect or pronunciation judge",
+     "source_url": "https://arxiv.org/abs/2601.12494",
+     "what_it_can_judge": "Fine-tuned Qwen2.5-Omni-7B reaches 88.8 weighted-F1 on dialect-ID in that paper's setup. Zero-shot Gemini-2.5-Pro is 63.4 and GPT-audio 38.4. These are dialect-ID numbers, not pronunciation or nativeness judgement.",
+     "runs_on_this_machine": "No. A 7B model does not fit CPU and 15 GB RAM at usable speed. Proprietary APIs would upload the owner's audio and cost money, which are both disallowed here and need the owner's decision.",
+     "verified": "Numbers VERIFIED from Table 1 of the paper. Nothing was tested by me.",
+     "licence": "Proprietary APIs; Qwen2.5-Omni licence not checked (UNVERIFIED).",
+     "size_and_ram": "7B parameters; more than 15 GB at fp16",
+     "arabic_dialect_evidence": "Paper's ADI17+ADI5 test set.",
+     "speed_estimate_for_65s_audio": "Not feasible locally.",
+     "risks": "Zero-shot audio LLMs are unreliable at dialect, and an LLM praising a clip proves nothing. Privacy and consent issues if the audio is uploaded."
+    },
+    {
+     "name": "Marwan101/whisper-large-v3-turbo-egyptian-arabic-ct2-int8, already installed, plus Whisper-large int8 as the contrast ASR",
+     "kind": "Egyptian-tuned ASR; spelling as a dialect signal",
+     "source_url": "https://huggingface.co/Marwan101/whisper-large-v3-turbo-egyptian-arabic-ct2-int8",
+     "what_it_can_judge": "Which words come out in colloquial spelling (مش، ده، دلوقتي، بتاع، إزاي in Egyptian form) and where the two ASRs disagree. Disagreement flags words worth the owner's ear (candidate mispronunciations or unusual words). Agreement on colloquial forms is weak evidence the audio is intelligible as Egyptian, not that it is native-sounding.",
+     "runs_on_this_machine": "Yes, I ran it: about 11.5 s per clip, roughly 0.25x real time, against 34 to 46 s for Whisper-large.",
+     "verified": "Card WER 37.89% / CER 15.50% (Adapt Clean) and 32.96% / 14.31% (Noisy) VERIFIED. My two-clip transcripts VERIFIED, but n=2 clips and one voice. Licence UNVERIFIED (not stated; base model is Whisper turbo).",
+     "licence": "UNVERIFIED",
+     "size_and_ram": "814 MB; about 2 to 3 GB RAM",
+     "arabic_dialect_evidence": "Fine-tuned on a dataset labelled 'DeepArab'. The Egyptian-tuned model gave Egyptian orthography (خمس، تلاتين، النتايج, ه for ة); large-v3 gave MSA-ish spellings in places.",
+     "speed_estimate_for_65s_audio": "About 15 s (extrapolated from my 48.9 s run).",
+     "risks": "Both models normalise toward their language prior and can silently correct a mispronunciation (Habibi makes the same point). The Egyptian model hallucinated words on the real memo. Word timestamps from this model were never tested in the avwatch README."
+    },
+    {
+     "name": "oddadmix/whisper-large-v3-turbo-arabic-dialectal-v2",
+     "kind": "dialectal ASR (optional third transcript)",
+     "source_url": "https://huggingface.co/oddadmix/whisper-large-v3-turbo-arabic-dialectal-v2",
+     "what_it_can_judge": "A third ASR opinion. Card reports Egyptian slice WER 0.245 / CER 0.125 on its lahgtna-v3 balanced test (n=200); overall 0.332 / 0.125; Whisper-large-v3 baseline 0.320 overall.",
+     "runs_on_this_machine": "Yes, but it needs a 3.2 GB download (over the 50 MB limit; not downloaded) and a conversion for faster-whisper.",
+     "verified": "Licence, size and WERs VERIFIED from the card and HF API.",
+     "licence": "Apache-2.0",
+     "size_and_ram": "809M params, 3.2 GB; about 4 GB RAM",
+     "arabic_dialect_evidence": "Egyptian WER on a 200-utterance slice of the card's own test set.",
+     "speed_estimate_for_65s_audio": "About 30 to 60 s on 4 cores (estimate, UNVERIFIED).",
+     "risks": "Small test, and the card's own benchmark. Adds little over the cached Egyptian turbo for the extra size."
+    },
+    {
+     "name": "IbrahimAmin/egyptian-arabic-wav2vec2-xlsr-53, already cached",
+     "kind": "Egyptian character-CTC ASR",
+     "source_url": "https://huggingface.co/IbrahimAmin/egyptian-arabic-wav2vec2-xlsr-53",
+     "what_it_can_judge": "A character-level transcript with no language-model rewriting, so it is less prone to 'correcting' mispronunciations than Whisper. Habibi uses exactly this model as its Egyptian dialect-specific ASR (WER-S). Disagreement with Whisper highlights words worth checking.",
+     "runs_on_this_machine": "Yes, cached (315M params). I did not run it this session.",
+     "verified": "Licence, size and the Common Voice 17 AR test WER 27.20% VERIFIED from the card. Use in Habibi VERIFIED from the paper text.",
+     "licence": "Apache-2.0",
+     "size_and_ram": "1.26 GB; about 2 GB RAM",
+     "arabic_dialect_evidence": "Trained on YouTube Egyptian, MASC, CV15, MGB-3 and ASC.",
+     "speed_estimate_for_65s_audio": "About 10 to 20 s (estimate, UNVERIFIED).",
+     "risks": "No punctuation or word timing without CTC alignment. Noise-sensitive. WER of 27% on Common Voice means it is not a precise instrument."
+    },
+    {
+     "name": "IbrahimAmin/marbertv2-arabic-written-dialect-classifier (text), applied to ASR transcripts",
+     "kind": "written-dialect text classifier",
+     "source_url": "https://huggingface.co/IbrahimAmin/marbertv2-arabic-written-dialect-classifier",
+     "what_it_can_judge": "Whether the Egyptian-ASR transcript reads as Egyptian vs MSA, Gulf, Levantine or Maghrebi text. It checks lexical and morphological register of what was said, never pronunciation.",
+     "runs_on_this_machine": "Yes (162.8M params), but the 651 MB weights were not downloaded here.",
+     "verified": "Licence, size and class list VERIFIED. No accuracy on the card, so accuracy is UNVERIFIED. Trained on about 850k sentences (Egyptian about 105k).",
+     "licence": "Apache-2.0",
+     "size_and_ram": "651 MB; about 1 GB RAM",
+     "arabic_dialect_evidence": "Text only.",
+     "speed_estimate_for_65s_audio": "Under 1 s for a 65 s transcript.",
+     "risks": "The script text itself is already colloquial, so this largely measures the script, not the audio. It is useful only to compare transcript variants. A deterministic lexicon count of Egyptian markers is cheaper and more transparent."
+    },
+    {
+     "name": "MostafaMaroof/w2v-bert-2.0-arabic-phoneme-asr, already installed (--deep)",
+     "kind": "Arabic phoneme recogniser (GOP-style evidence)",
+     "source_url": "https://huggingface.co/MostafaMaroof/w2v-bert-2.0-arabic-phoneme-asr",
+     "what_it_can_judge": "Phone-level output including a '<' token for ʔ, so it can give evidence on ق as glottal stop vs q, and on ج. It supplies only supporting evidence beside the xlsr-espeak model.",
+     "runs_on_this_machine": "Yes, already used in avwatch.",
+     "verified": "Card VERIFIED: PER 5.23% on iqra_dev and 2.65% on asc_test; Apache-2.0; 580.6M params. The card says it works on MSA and Quranic reading and that dialects and casual speech are not supported.",
+     "licence": "Apache-2.0",
+     "size_and_ram": "2.3 GB; about 3 GB RAM",
+     "arabic_dialect_evidence": "None for Egyptian; trained on Arabic Speech Corpus and Iqra_train (79.5 h), MSA and Quran.",
+     "speed_estimate_for_65s_audio": "About 20 to 40 s (estimate, UNVERIFIED).",
+     "risks": "Out of domain for Egyptian colloquial speech, so errors cannot be told apart from dialect features. ث/ذ Egyptian realisations (t/s, d/z) are not modelled. Treat ʔ detections as hints only."
+    },
+    {
+     "name": "Iqra / Quranic MDD models (nrshoudi/wav2vec2-large-xls-r-300m-Arabic-phoneme variants, FatimahEmadEldin/wav2vec2-xls-r-300m-iqraeval, Haitam03/iqraeval-w2vbert2-ctc)",
+     "kind": "Arabic mispronunciation detection (MSA)",
+     "source_url": "https://arxiv.org/abs/2603.29087",
+     "what_it_can_judge": "Whether MSA phones deviate from a canonical MSA sequence. The IQRA 2026 challenge overview reports a 0.28 F1 jump over the first edition.",
+     "runs_on_this_machine": "The small XLS-R variants likely yes. I did not download or run any.",
+     "verified": "Challenge abstract VERIFIED; the individual model cards were only listed in HF search results, not read in detail, so their details are UNVERIFIED.",
+     "licence": "Apache-2.0 on the nrshoudi cards seen in search; others UNVERIFIED",
+     "size_and_ram": "About 1.2 GB each (estimate)",
+     "arabic_dialect_evidence": "None. MSA and Quranic reading only.",
+     "speed_estimate_for_65s_audio": "About 10 to 20 s",
+     "risks": "Wrong target. Against an MSA canonical, correct Egyptian ق=ʔ and ج=g are flagged as errors. Use only if the canonical sequence is replaced by an Egyptian one."
+    },
+    {
+     "name": "Universal phone recognisers (espnet/powsm, espnet/powsm_ctc, ZIPA, allophant)",
+     "kind": "language-independent phone recognition",
+     "source_url": "https://huggingface.co/espnet/powsm",
+     "what_it_can_judge": "IPA phones without an Arabic-only phone set, which could in principle show an actual realised [q], [ʔ], [g] or [ʒ] without MSA-biased training. Arabic and Egyptian coverage in the training data (IPAPack++) is not verified.",
+     "runs_on_this_machine": "POWSM needs espnet (not installed; cannot install). ZIPA int8 ONNX is 310 MB and onnxruntime is present in the venv, but the downloads are over 50 MB and not allowed here.",
+     "verified": "POWSM CC-BY-4.0, 1.4 GB checkpoints, 20 s windows VERIFIED (card). ZIPA large is CC-BY-NC-SA-4.0 (non-commercial) VERIFIED on the card; the bearcove MIT conversion is a community port with UNVERIFIED provenance. Arabic coverage UNVERIFIED.",
+     "licence": "POWSM CC-BY-4.0; ZIPA original CC-BY-NC-SA-4.0; bearcove port MIT (provenance UNVERIFIED); allophant Apache-2.0",
+     "size_and_ram": "0.2 to 1.7 GB depending on variant",
+     "arabic_dialect_evidence": "None found. PRiSM benchmark (arXiv 2601.14046) not read in detail.",
+     "speed_estimate_for_65s_audio": "About 10 to 30 s (estimate, UNVERIFIED).",
+     "risks": "Phone error rates on unseen Arabic dialect are unknown. The existing README already notes Allosaurus was noisy. Test on the real memo before trusting."
+    },
+    {
+     "name": "UTMOS22 strong (SpeechMOS / HF torch-native port) and UTMOSv2",
+     "kind": "naturalness MOS predictor",
+     "source_url": "https://huggingface.co/prj-beatrice/utmos22-torch-native",
+     "what_it_can_judge": "A learned general 'how natural/clean does this sound' score. It can flag artifacts such as buzz, breaks and robotic prosody, in relative comparisons between takes of the same voice.",
+     "runs_on_this_machine": "Yes. The port needs only torch, torchaudio and transformers, all in the venv; weights are 407 MB (not downloaded here).",
+     "verified": "Port licence MIT, 101.7M params, 407 MB VERIFIED on HF. SpeechMOS and UTMOSv2 repo licences MIT VERIFIED from raw LICENSE files. The UTMOSv2 HF port is marked 'other' (834 MB), so that licence is UNVERIFIED.",
+     "licence": "MIT (UTMOS22 port and SpeechMOS); UTMOSv2 repo MIT, HF port 'other'",
+     "size_and_ram": "407 MB; under 1 GB RAM",
+     "arabic_dialect_evidence": "None. arXiv 2610.15353 (KOMOS, Korean) reports UTMOS v1 SRCC 0.703 and v2 0.767 versus 0.900 for a language-specific predictor, and says predictors trained on English read speech generalise inconsistently. Habibi gives Egyptian ground-truth UTMOS 2.20, below ElevenLabs v3 at 2.99.",
+     "speed_estimate_for_65s_audio": "A few seconds.",
+     "risks": "Not validated for Egyptian. It cannot say whether the dialect is right and can rank synthetic above the owner's real recording. Use only as a regression flag, never a pass mark."
+    },
+    {
+     "name": "NISQA, DNSMOS, torchaudio SQUIM, Audiobox-Aesthetics",
+     "kind": "general speech quality predictors",
+     "source_url": "https://huggingface.co/facebook/audiobox-aesthetics",
+     "what_it_can_judge": "Signal quality (noise, clipping, bandwidth, loudness) and, for Audiobox-Aesthetics, production quality axes. Not dialect, not nativeness.",
+     "runs_on_this_machine": "Yes in principle. torchaudio is present in the venv, so SQUIM is available once its weights download; weights not downloaded here.",
+     "verified": "Audiobox-Aesthetics CC-BY-4.0, 104M params, 415 MB VERIFIED on HF. NISQA repo MIT VERIFIED from the raw LICENSE file; the HF mirror of the NISQA weights is CC-BY-NC-SA-4.0, so weight licence is UNVERIFIED. DNSMOS HF ports vary in licence (MIT or 'other'), UNVERIFIED. SQUIM details not fetched, UNVERIFIED.",
+     "licence": "Mixed, see above",
+     "size_and_ram": "Under 1 GB each",
+     "arabic_dialect_evidence": "None (English-centric training).",
+     "speed_estimate_for_65s_audio": "A few seconds each.",
+     "risks": "The README's existing signal checks already cover much of this. Marginal new information for the dialect question."
+    },
+    {
+     "name": "Speaker-similarity models (microsoft/wavlm-base-plus-sv; speechbrain/spkrec-ecapa-voxceleb)",
+     "kind": "speaker verification embedding",
+     "source_url": "https://huggingface.co/microsoft/wavlm-base-plus-sv",
+     "what_it_can_judge": "Cosine similarity of the clone to the owner's real memo. It detects voice-identity drift between takes and between clone settings. It says nothing about dialect.",
+     "runs_on_this_machine": "WavLM-SV: yes via transformers (405 MB, not downloaded here). ECAPA: Apache-2.0, 89 MB, but needs speechbrain, which is not in the venv (verified) and cannot be installed.",
+     "verified": "ECAPA Apache-2.0, 83 MB embedding model VERIFIED. WavLM-SV licence is not shown in the HF metadata and was not read, so UNVERIFIED. Habibi uses WavLM SV and reports ElevenLabs v3 SIM of 0.528 on Egyptian.",
+     "licence": "ECAPA Apache-2.0; WavLM-SV UNVERIFIED",
+     "size_and_ram": "0.09 to 0.4 GB",
+     "arabic_dialect_evidence": "Not dialect-aware (VoxCeleb-style).",
+     "speed_estimate_for_65s_audio": "1 to 3 s",
+     "risks": "SIM and UTMOS can disagree (Habibi). High SIM can coexist with wrong dialect pronunciation."
+    },
+    {
+     "name": "Prosody and rhythm statistics (librosa pyin F0, speech rate, pause distribution), compared against the owner's real audio",
+     "kind": "signal statistics, no model download",
+     "source_url": "https://librosa.org/",
+     "what_it_can_judge": "Distance of the clone's F0 range and contour variance, syllable rate, and pause length distribution from the owner's real recordings (about 220 s real audio exists: the memo plus two S04 recordings). It flags a monotone or too-regular clone. No claim about Egyptian-ness.",
+     "runs_on_this_machine": "Yes. librosa and soundfile are in the venv (verified). parselmouth is not.",
+     "verified": "Package availability VERIFIED locally. Usefulness for this question is my own judgement, UNVERIFIED by any published benchmark.",
+     "licence": "ISC (librosa) (not re-checked), UNVERIFIED",
+     "size_and_ram": "No weights",
+     "arabic_dialect_evidence": "None.",
+     "speed_estimate_for_65s_audio": "A few seconds.",
+     "risks": "Content-dependent: different sentences differ. Compare per-window distributions, not single numbers. Arabic Egyptian intonation norms are not encoded."
+    },
+    {
+     "name": "Accent / nativeness classifiers",
+     "kind": "accent classifier",
+     "source_url": "https://huggingface.co/Jzuluaga/accent-id-commonaccent_ecapa",
+     "what_it_can_judge": "Nothing usable. I found no public Arabic accent or nativeness classifier. The only accent-ID model surfaced by search (commonaccent, MIT licence listed) looks English-oriented; that is UNVERIFIED because its card was not read. The badrex card explicitly disclaims fluency and nativeness use.",
+     "runs_on_this_machine": "Not applicable.",
+     "verified": "No Egyptian accent or nativeness model found in my HF search. Absence of evidence, not proof that none exists.",
+     "licence": "MIT per HF metadata (commonaccent)",
+     "size_and_ram": "Not relevant",
+     "arabic_dialect_evidence": "None found.",
+     "speed_estimate_for_65s_audio": "Not applicable",
+     "risks": "Any claim that a tool scores 'nativeness' would be unsupported."
+    },
+    {
+     "name": "LLM-checklist plus blind human review, as in the Trelis and Habibi evaluations",
+     "kind": "evaluation method for synthetic dialect speech",
+     "source_url": "https://arxiv.org/abs/2601.13802",
+     "what_it_can_judge": "Trelis (vendor-reported, UNVERIFIED independently): an LLM temperature 0 applied a Cairene checklist to 100 replies (243 ق sites), every flag was blind-reviewed by a human, and ASR CER was a side metric. Habibi: 10 to 20 paid native raters rated DMOS (dialect pronunciation), SMOS and NMOS. The transferable idea is: tools only generate flags, and a native listener resolves each flag.",
+     "runs_on_this_machine": "The flag-and-review loop yes. The cited LLM judges are third-party systems.",
+     "verified": "Habibi protocol VERIFIED from the paper text. Trelis protocol and its ElevenLabs wrong-word figures (about 1.0 to 1.1%, ق wrong at 2 of 242 sites) are vendor marketing numbers, UNVERIFIED.",
+     "licence": "Not applicable",
+     "size_and_ram": "Not applicable",
+     "arabic_dialect_evidence": "Habibi covers 7 dialects with 10 to 20 raters per dialect-dimension pair; the Trelis checklist is Cairene.",
+     "speed_estimate_for_65s_audio": "Minutes of owner time per clip to review flagged words.",
+     "risks": "Costs the owner's time. A blind LLM that only sees a transcript cannot hear pronunciation."
+    }
+   ],
+   "recommendation": "Recommended ensemble: add independent flags. Never output 'sounds right'. Output one of three states: 'no flag', 'flag with evidence and timestamp', or 'cannot tell'. Every flag is for the owner to resolve by ear.\n\nLayer 0 is what exists and stays: Whisper-large vs script, xlsr-espeak P(g) vs P(dʒ), signal checks, rules/egyptian_rules.json, and badrex on windows of 6 s or longer. Do not add per-line dialect-ID. Drop the short tail window or mark it unreliable.\n\nAdd these in order of new information per cost:\n\n1. Two-ASR spelling contrast with a deterministic marker count (about 15 s extra per 49 s clip; cached models only). Run the cached Egyptian Whisper turbo and Whisper-large int8, and optionally the cached Egyptian XLSR character-CTC (no language-model rewriting).\n   - Per word, record disagreement between the two or three ASRs, and disagreement with the script.\n   - Count colloquial-marker forms (مش، ده، دي، دلوقتي، بتاع، إزاي، كده، عشان) against MSA forms (ليس، هذا، الآن، كيف).\n   - Words where the ASRs disagree, or where one of them writes an MSA form where the script has a colloquial one, become the owner's listening list.\n   - Optionally run the MARBERT written-dialect classifier on the transcripts. It mainly reflects the script, so it is secondary to the marker count.\n   - Limitation: ASR spelling reflects the language-model prior as well as the pronunciation.\n\n2. A second dialect-ID vote on 6 to 10 s windows (IbrahimAmin HuBERT ADI-17, 378 MB, accuracy UNVERIFIED). Report the fraction of windows with top-1 Egyptian and the minimum P(EGY), compared with the real-memo range, for example full-window mean 0.963 and minimum 0.709. Use only windows of 6 s or longer. The two dialect-ID models were trained on similar data, so agreement is weak evidence.\n\n3. Speaker similarity (WavLM-SV, or ECAPA if speechbrain becomes available) between each clone and the owner's real audio. This checks voice-identity drift, a different property from dialect. Report it alongside, never as part of a dialect score.\n\n4. A naturalness predictor (UTMOS22 MIT port) used only for same-voice, same-text takes as a regression alarm ('this take is worse than the previous one'). Do not use it across texts or as a pass mark. The Habibi numbers (Egyptian ground truth 2.20, below ElevenLabs 2.99) and the KOMOS correlation figures show its absolute value is not meaningful for Egyptian.\n\n5. A prosody-distribution comparison (librosa pyin F0 range, rate, pause lengths) per window against the owner's real audio, as a coarse monotone/too-regular flag.\n\n6. Keep the ق, ج and ث/ذ checks as flags with evidence, not verdicts. The w2v-bert phoneme model is MSA/Quran-trained, so treat its ʔ output as a hint. If a universal phone recogniser (POWSM or ZIPA) is tried later, first check its Arabic coverage on the real memo, and note the ZIPA original licence is non-commercial. Do not adopt MSA mispronunciation-detection models for Egyptian: they would flag correct Egyptian ق=ʔ and ج=g as errors.\n\nCalibration against the owner's real audio and the existing notes (read only):\n\n- Known-good reference: the real voice memo (48.9 s) plus two S04 real recordings (89.7 s and 81.3 s). Cut every real file into the same windows the clone clips use. For every metric above, compute the per-window distribution on the real audio, for example the 5th to 95th percentile. A clone window is 'within real range' on a metric if it falls inside. Report per metric, not as one combined score.\n- Paired control: the deliver/voice_test A/B pair (real line 4 vs cloned line 4) is the cleanest paired example. Ask the owner to record real versions of about 10 lines that already exist as clones. Then each metric can be tested on identical text, removing the script as a confound.\n- Labelled set: the five calibration clips have a single native listener, with clips 1 and 5 only sounding right. That is too few to set thresholds, so do not retune. Treat the existing results as unchanged, including the clip-2 known miss. Collect owner labels clip by clip going forward: right or wrong, and which word. Aim for at least 30 to 50 labelled lines before quoting sensitivity or specificity, and report the counts with every figure.\n- Method check: run each new tool on the real audio first. If it flags the owner's own real voice frequently, that tool is unfit for this use. The real-memo windows already show the dialect-ID model dipping (minimum 0.709) and swinging on short lines, which is the baseline noise level for judging a clone.\n- Report format: per-clip table of flags with timestamps and the real-audio range, plus a list of words for the owner to listen to. State every tool's known limit at the top.\n\nDo not run, without the owner's decision: any cloud audio-LLM or API judge (cost and audio upload), and large downloads.",
+   "what_no_tool_can_do": "No tool in this survey can tell whether a clip sounds like a native Egyptian speaker, which is the owner's actual question. Specifically:\n\n- Naturalness and Egyptian-ness of intonation, rhythm and emphasis, and whether a listener would find it odd or foreign.\n- Whether ق, ج, ث and ذ are correct in connected speech, with confidence. The phoneme models are MSA/Quran-trained, the universal ones are untested on Arabic, and ASR spelling can silently normalise a wrong sound.\n- Register and social acceptability: whether the clone sounds like the owner and like a physician speaking colloquially.\n- Whether a single short line is right. Per-line dialect-ID is noise: pooled top-1 Egyptian is only 61 to 68% across all duration bins.\n- Any claim that a score is a 'nativeness' score. No published Arabic nativeness classifier was found. The badrex card itself forbids fluency or nativeness use.\n- The tools can only raise flags and show how a clone differs from the owner's real recordings. A flag-free result is 'no objection found by these tools', never 'sounds right'.\n- I cannot hear. Everything I report is derived from transcripts, probabilities and signal statistics. Final acceptance, and the labels that make any calibration real, rest with the owner's ear. At least one more native listener would also reduce the single-listener limit of the current ground truth."
+  }
+ ],
+ "verifications": [
+  {
+   "summary": "I re-read the connector schemas and ran only free read calls: Speko models_list, docs_get and docs_search, VideoDB get_account_usage, ElevenLabs account_get_usage and HeyGen list_video_translation_languages. Nothing was uploaded, transcribed, generated or spent. Most concrete claims hold. The headline conclusion also holds: no connector tool claims to judge dialect, accent or pronunciation from audio. Corrections: (1) the vidIQ transcript tool transcribes from audio only for non-YouTube links; YouTube uses captions. (2) Speko benchmark costs are dollars per minute, not cents per hour. (3) ElevenLabs usage is now 9,930 of 40,000, not 9,880. (4) vidIQ's own-file watch needs the file hosted at vidIQ, so it is an upload route. (5) Speko Arabic engines are listed but not selectable, and the benchmarks have no Arabic, Egyptian or Arabic-English board. Items I could not check, such as Jam, Plaud, Read AI, Wispr Flow and Granola, the Cardboard and Adobe prices, and whether vidIQ processes audio, stay UNVERIFIED. I did not call any vidIQ tool, so the recommended 10-credit test is untested.",
+   "verdicts": [
+    {
+     "item": "Speko audio_transcribe schema: audio_url HTTPS up to 25 MB (mp3/wav/m4a/ogg/flac/webm), synthesis_id alternative, keywords up to 200, language BCP-47 default 'en', word_timestamps; no model-selection parameter",
+     "verdict": "OK",
+     "problem": "Matches the schema text exactly. Parameters are audio_url, keywords, language, synthesis_id and word_timestamps. There is no model, provider or allowedProviders field. The default language is 'en', so Arabic would need an explicit language tag. Drive and Dropbox file links are also accepted, which the research omitted."
+    },
+    {
+     "item": "Speko models_list contains munsit, munsit-en-ar (nativeLanguageDetection) and hamsa:s3",
+     "verdict": "OK",
+     "problem": "Confirmed. munsit:munsit and munsit:munsit-en-ar (nativeLanguageDetection true) and hamsa:s3 are listed, all benchmarked and priced true. Note that the catalogue is also used for agent pins (allowedProviders), not for audio_transcribe."
+    },
+    {
+     "item": "Speko's bundled benchmarks are English only (FLEURS English, EdAcc accented English); no Arabic or Egyptian WER",
+     "verdict": "OK",
+     "problem": "The speech-to-text board columns are FLEURS read English (n=50 and n=1541) and EdAcc accented English conversation. The code-switching board covers EN with ZH, ES, DE and FR only. No Arabic or Egyptian row exists, and a docs search for Arabic and munsit found no benchmark. This is based on the docs copy dated 2026-12-20, not the live site."
+    },
+    {
+     "item": "Speko pricing: provider rate plus 10%, $5 signup credit, top-ups from $5",
+     "verdict": "OK",
+     "problem": "The pricing page says pay as you go is 'TTS and STT at the provider's rate + 10%', '$5 of credit to start', and 'Top-ups that never expire'. The $5 is the starter credit; the page does not state a minimum top-up figure. Premium models need a first top-up on pay as you go, and I could not tell whether the Arabic engines count as premium."
+    },
+    {
+     "item": "Speko benchmark provider prices are 'cents per audio hour' (ElevenLabs Scribe v3 $0.20/hr, Gemini Transcribe about $0.0032/min)",
+     "verdict": "FIX",
+     "problem": "The benchmark table gives cost in dollars per minute at the vendor's own price with no Speko markup. Scribe v3 is $0.0033/min, about $0.20/hr. Gemini Transcribe 1 is '~$0.0032' per minute, where '~' marks an estimate. The units were mislabelled.",
+     "correction": "Say 'dollars per minute at vendor list price, without Speko's 10% markup': Scribe v3 $0.0033/min (about $0.20/hr), Gemini Transcribe 1 ~$0.0032/min (estimate). Which engine audio_transcribe actually routes to is not stated, so the cost per clip is UNVERIFIED."
+    },
+    {
+     "item": "Speko's Arabic-oriented engines (Munsit, Hamsa) cannot be pinned through audio_transcribe",
+     "verdict": "OK",
+     "problem": "Consistent with the schema, which has no model field. I could not see how it routes by language, so what the tool does when language='ar-EG' is UNVERIFIED."
+    },
+    {
+     "item": "Descript supported transcription languages exclude Arabic",
+     "verdict": "OK",
+     "problem": "The schema text and the language enum list ca, cs, cy, da, de, el, en, en-gb, es, fi, fr, hi, hr, hu, it, lv, lt, ms, no, nl, pl, pt, ro, sk, sl, sv, tr and auto. Arabic is absent. The research list is complete. Note 'auto' is allowed, but nothing says Arabic would be detected."
+    },
+    {
+     "item": "ElevenLabs creative_transcribe_audio: model_id enum is eleven_scribe_v1 only; estimate_only exists; needs an audio node via upload or attach",
+     "verdict": "OK",
+     "problem": "Confirmed: enum is [eleven_scribe_v1], estimate_only is present, connect_from is required, and the audio goes in through creative_create_asset_upload (PUT, then finalize) or creative_attach_reference_file. Word timings and a words_download_url are returned. The flow's include_speakers and include_timestamps options come from node-type docs I did not re-read."
+    },
+    {
+     "item": "ElevenLabs account: Starter tier, 9,880 of 40,000 characters used",
+     "verdict": "FIX",
+     "problem": "account_get_usage now returns tier 'starter', character_count 9,930 and character_limit 40,000. The usage figure has drifted by 50 since the research read it.",
+     "correction": "Starter tier, 9,930 of 40,000 characters used this period (figure changes as the account is used). The transcription credit price is still not stated, so it is UNVERIFIED until an estimate_only call."
+    },
+    {
+     "item": "ElevenLabs LLM flow nodes might accept audio",
+     "verdict": "UNVERIFIED",
+     "problem": "I did not open creative_get_flow_node_types, so I cannot confirm or refute this. The research already marks it unverified and does not count it as a judge, which is the right call."
+    },
+    {
+     "item": "VideoDB free plan: 2 uploads, 2 transcripts, 2 searchable indexes, 1 video analysis, mini/basic models only",
+     "verdict": "OK",
+     "problem": "get_account_usage confirms plan 'free', uploads 2 of 2, transcripts 2 of 2, search_index 2 of 2, video_analysis 1 of 1, models [mini, basic]. The research left out 5 clip edits, 3 renders and 2 recordings."
+    },
+    {
+     "item": "VideoDB paid rates: transcript $0.01/min, upload $0.09/GB, understand_video $0.80/hr per analyzer, ask_video about $0.0016 per 1k tokens, top-up from $5",
+     "verdict": "OK",
+     "problem": "All match the prices block. understand_video is $0.80/hr each for speech and visuals at standard quality, and min_topup is 5. 'Detailed' quality costs more ($1.60 to $2.00/hr), which the research did not mention."
+    },
+    {
+     "item": "VideoDB understand_video: spoken_words analyzer only transcribes; the vlm analyzer takes sampled frames plus the transcript as text; dialect remarks would be an LLM guess from the written words",
+     "verdict": "OK",
+     "problem": "Schema confirms the analyzer types and that a vlm prompt can embed {{inputs.transcript}}. Nothing in the schema offers audio, accent or prosody analysis. The 'LLM guess from text' point is an inference from the schema, not a stated fact, but it is reasonable."
+    },
+    {
+     "item": "VideoDB upload_media takes only a public URL; local files go via get_upload_link; generate_transcript takes media_id and optional language_code; Arabic or Egyptian support unstated",
+     "verdict": "OK",
+     "problem": "Matches both schemas. language_code is free-form ('en', 'hi' as examples) and is auto-detected if omitted. No supported-language list is given, so Arabic and Egyptian support is UNVERIFIED."
+    },
+    {
+     "item": "vidIQ vidiq_watch_shortform_content: 10 credits per call, public Instagram/TikTok/YouTube Shorts URL, optional prompt, returns written analysis only",
+     "verdict": "OK",
+     "problem": "Confirmed: cost is 10 credits, input is a full public URL plus an optional prompt (up to 2000 chars), output is a markdown scene-by-scene walkthrough, and it runs asynchronously via vidiq_job_poll. The description says it is not for 'only what is said' and sends users to the transcript tool instead, which suggests it is visual-first."
+    },
+    {
+     "item": "vidIQ can possibly judge dialect from audio; worth a 10-credit test",
+     "verdict": "UNVERIFIED",
+     "problem": "No vidIQ doc says the watch tools process the audio track or judge accent. The one hint, 'DO NOT USE FOR ... what is said', points the other way. I did not call any vidIQ tool, so there is no measurement. As a recommendation it is acceptable only as an owner-approved experiment with controls. It should not be presented as likely to work."
+    },
+    {
+     "item": "vidIQ vidiq_video_watch: 25 credits for YouTube long-form; own file 5 credits (up to 60 s and 50 MB) or 10 credits (up to 180 s and 150 MB), otherwise 25; MP4/MOV up to 1 GiB and 10 min",
+     "verdict": "OK",
+     "problem": "Matches the description. Caveat missed by the research: videoUrl must be a vidIQ-hosted file (vidIQ upload, generated video, clip or edit_media output), so judging the owner's own file means uploading it to vidIQ. Some accounts can only watch YouTube videos."
+    },
+    {
+     "item": "vidIQ vidiq_video_transcript: 5 credits; YouTube, TikTok, Instagram, Facebook or X link; transcribes from audio when no captions exist",
+     "verdict": "FIX",
+     "problem": "The 5-credit cost and the supported link types are correct. Only TikTok, Instagram, Facebook and X videos without captions are 'transcribed from its audio' (up to 2 minutes, up to 10 minutes of video). For YouTube it reads captions and errors if there are none.",
+     "correction": "Audio transcription applies to non-YouTube links without captions. YouTube links return captions only. Language and Arabic support are not stated."
+    },
+    {
+     "item": "Cardboard transcribe_media: BCP-47 language (default detects), formats text/words/srt/vtt/json, uses Cardboard's own transcription, media must already be in a project; detect_silence and look exist",
+     "verdict": "OK",
+     "problem": "Schema confirms all of this. The format enum actually lists text, words, json, srt and vtt. The engine is not named and no cost is given, so cost and Arabic support are UNVERIFIED. I did not call account_usage."
+    },
+    {
+     "item": "Cardboard file delivery only via upload_media picker; chat attachments never reach tools",
+     "verdict": "OK",
+     "problem": "Stated in the Cardboard server instructions: files attached to the chat never reach the tools, and upload_media opens a picker."
+    },
+    {
+     "item": "Adobe media_summarize returns a summary of spoken content; accepts an asset URN or presigned HTTPS URL; needs adobe_mandatory_init",
+     "verdict": "OK",
+     "problem": "Schema: 'summarizes the spoken content of a video or audio file. Only suitable for content with significant dialogue or narration', and requires adobe_mandatory_init. Arabic support and cost are not stated, so UNVERIFIED. Adobe also lists media_enhance_speech and media_extract_audio, which I did not open."
+    },
+    {
+     "item": "HeyGen lists 'Arabic (Egypt)' as a dubbing target language",
+     "verdict": "OK",
+     "problem": "list_video_translation_languages includes 'Arabic (Egypt)', plus 'Arabic' and many other Arabic regional variants, and all appear in available_on_current_plan. It is a generation target, not an analysis feature."
+    },
+    {
+     "item": "Tactiq transcript access needs a Team plan the user lacks",
+     "verdict": "OK",
+     "problem": "The Tactiq server instructions say reading summaries, artifacts and transcript text requires a Team plan 'which this user does not have yet'. Search and listing work, and save_transcript exists."
+    },
+    {
+     "item": "Firecrawl scrape lists an 'audio' output format with unexplained behaviour",
+     "verdict": "OK",
+     "problem": "The formats enum includes 'audio', and the tool description does not explain it. No claim about its effect is made, so nothing needs correcting."
+    },
+    {
+     "item": "Jam (getVideoTranscript), Plaud (get_transcript), Read AI, Granola and Wispr Flow only read recordings already inside their own products",
+     "verdict": "UNVERIFIED",
+     "problem": "The tool names exist, and the Granola and Wispr Flow server instructions describe meeting records. I did not read the Jam, Plaud or Read AI schemas for ingest paths. Jam also has analyzeVideo and getVideoChapters, which the research did not examine. The claim that none of them accepts the owner's files is plausible but unchecked."
+    },
+    {
+     "item": "Parallel_Search, Firecrawl and Apify do not analyze media",
+     "verdict": "UNVERIFIED",
+     "problem": "Their listed tools are search, fetch, scrape and crawl, and the instructions do not mention media analysis. I did not open every Apify actor. Apify's server says it can run only the actors it exposes as tools."
+    },
+    {
+     "item": "Overall conclusion: no connector listens to audio and judges Egyptian dialect, accent or pronunciation; the owner's ear cannot be replaced",
+     "verdict": "OK",
+     "problem": "I found nothing in the schemas, instructions or docs I read that claims dialect, accent or pronunciation scoring. Every audio tool is a transcriber, summariser or signal tool. This is a negative finding limited to the connectors I could read, so it is not proof for the vendors' hidden backends."
+    }
+   ]
+  },
+  {
+   "summary": "The study figures and most of the documentation claims hold up against primary sources I opened. The chatbot-pronunciation judgement does not, because nothing I could find says which pronunciation Egyptians use. Details:\n\n- **Confirmed:** the arXiv abstract (1,298 participants; 94.9%; under 34.5%), the ElevenLabs phoneme-tag and IPA claims, and the Egyptian phonology facts about ق, ج and ظ.\n- **Not confirmed:** whether Egyptians say /ʃ/ or /tʃ/ for \"chat\", which spelling suits the voice model, and that the owner wants /tʃ/. These are general-knowledge guesses.\n- **Not confirmed:** the Canadian \"commissioner warns\" attribution. The commissioner's office does publish chatbot privacy guidance, but I could not confirm the training-use wording. The AMA/EMA line has no source and should stay out.\n- **Needs a fix:** the line 3 suggestion is garbled Arabic, and some wording in the line 15 split should be tightened.\n- **Unchecked:** the agent's Firecrawl credit-usage note, which I cannot check from here.\n\nI checked sources with read-only fetches and searches only. No downloads, no credits, no audio.",
+   "verdicts": [
+    {
+     "item": "Study figures: more than 1,000 people, about 95%, under 35% match arXiv 2504.18919",
+     "verdict": "OK",
+     "problem": "arXiv abs page (opened) says 1,298 participants; LLMs alone identify conditions in 94.9% of cases; participants using LLMs identified conditions in less than 34.5%. Note: the same abstract says disposition accuracy was 56.3% alone and under 44.2% with users. The script's figures apply to identifying the condition only, which line 9 and 11 should say, not 'diagnosis' or 'decision'. The models were GPT-4o, Llama 3 and Command R+, not a single 'chatbot'."
+    },
+    {
+     "item": "Study used written scenarios, not real lab results (line 8)",
+     "verdict": "OK",
+     "problem": "Abstract says 'ten medical scenarios in a controlled study'. The 'مش تحاليل' caveat is consistent with that."
+    },
+    {
+     "item": "Canadian commissioner attribution (line 5)",
+     "verdict": "UNVERIFIED",
+     "problem": "The commissioner's office does publish a guide 'Your privacy and AI chatbots' (priv.gc.ca, URL found via search; my fetch of the AI landing page confirmed only a one-line link to it, and the search snippet says input 'may be collected and stored'). I could not open the guide itself, and the warning that typed content may be used to train the system is not confirmed. A May 2026 joint OPC investigation of ChatGPT also exists (search snippets only). Keep a source ready and word line 6 as 'may be stored' unless the training wording is confirmed on the page."
+    },
+    {
+     "item": "Proposed AMA/EMA follow-up (line 15) and the suggested split",
+     "verdict": "UNVERIFIED",
+     "problem": "No source was found or opened for either body saying the same thing about patients sending lab results to chatbots. Do not add it. The soft wording 'تنصح بالحذر مع الذكاء الاصطناعي' still attributes a position to both bodies."
+    },
+    {
+     "item": "Arabic Wikipedia titles the article تشات جي بي تي and شات جي بي تي is a redirect",
+     "verdict": "OK",
+     "problem": "Fetched raw wikitext: the title شات جي بي تي is '#تحويل [[تشات جي بي تي]]' (redirect to the تشات form). It shows editors' spelling only, not speech, as the agent said."
+    },
+    {
+     "item": "English Wikipedia Egyptian Arabic phonology: many Egyptians cannot pronounce /p, v, ʒ/; foreign /dʒ/ is deaffricated; 'garage' mostly [ɡɑˈɾɑːʃ]; page does not discuss /tʃ/ or 'chat'",
+     "verdict": "OK",
+     "problem": "Confirmed from raw wikitext (Watson 2002 cited; the garage sentence carries a 'citation needed' tag). Slight nuance: the page says deaffrication gives /ʒ/, which then tends to merge with /ʃ/. The page also contains an editor comment 'NOT tʃ' beside the letter چ, which suggests that letter is realised as /ʒ/ and so cuts against option A/B-style respelling with چ."
+    },
+    {
+     "item": "One search summary claimed Egyptian has a native /tʃ/; treat as unreliable",
+     "verdict": "OK",
+     "problem": "Consistent with the Wikipedia phonology page, which lists no /tʃ/ phoneme. I found no source for native /tʃ/."
+    },
+    {
+     "item": "Chatbot pronunciation: شات gives /ʃæt/, 'ash-shat' with doubled ʃ because ش is a sun letter",
+     "verdict": "OK",
+     "problem": "The orthography point holds: ش is a sun letter, so الشات is read with assimilation (ash-shat). This is basic Arabic phonology, not something I looked up."
+    },
+    {
+     "item": "Which pronunciation Egyptians use (/ʃ/ more common among the general public, /tʃ/ among English-fluent speakers) and that the owner means /tʃ/",
+     "verdict": "UNVERIFIED",
+     "problem": "The agent itself labels this general knowledge. I found no corpus or audio evidence either way. Do not treat it as a finding. Ask the owner which sound he wants, or A/B listen."
+    },
+    {
+     "item": "Recommended option B: write 'chat bot' in English inside the Arabic text for a clean /tʃæt/",
+     "verdict": "UNVERIFIED",
+     "problem": "No documentation or test supports this for the owner's voice-clone model. It is a hypothesis to test by ear, not the 'most reliable' option. Option A (تشات) has the same status."
+    },
+    {
+     "item": "ElevenLabs: phoneme tags only work with eleven_flash_v2; Eleven v4 reads IPA between forward slashes",
+     "verdict": "OK",
+     "problem": "Docs page (fetched) says 'Phoneme tags are only compatible with the eleven_flash_v2 model' and 'Eleven v4 understands IPA symbols when wrapped in forward slashes'. The page's v2/v3 wording does not mention IPA for v3, so the agent's 'silent for v3' is right. Which model the owner's clone uses remains unknown, and Arabic-specific behaviour of these controls is not documented in what I read. The same page offers 'Alias Tags' and 'Pronunciation Dictionaries', which the agent mentions only briefly."
+    },
+    {
+     "item": "Egyptian reflexes: ق to hamza, ج to hard g, ذ/ظ to /z/; TTS may use MSA values",
+     "verdict": "OK",
+     "problem": "Wikipedia phonology notes confirm ð/ðˤ realised as /z/-type sounds in borrowings, /q/ becoming /ʔ/ in inherited words, and /ɡ/ for ج. Nuance: in words borrowed from Literary Arabic, /q/ can legitimately survive in educated speech, so قومي/قرار with a hamza is the expected default but not the only acceptable reading."
+    },
+    {
+     "item": "Number forms: تلات، تلاتين، في المية are Egyptian; avoid مئة",
+     "verdict": "OK",
+     "problem": "Standard Egyptian forms. Linguistic judgement from my own knowledge, not from a primary source I opened."
+    },
+    {
+     "item": "Line 3 suggested: اسمك.. ورقم بطاقتك الصحية أو القومي.. وتاريخ ميلادك",
+     "verdict": "FIX",
+     "problem": "The reference to 'القومي' does not attach grammatically to 'رقم بطاقتك الصحية' as written, and Egypt has no widely known 'health card' number. Better: 'اسمك.. ورقمك القومي.. وتاريخ ميلادك.' (and, if health insurance was meant, 'رقم التأمين الصحي'). The original 'رقمك الصحي' is indeed unclear.",
+     "correction": "اسمك.. ورقمك القومي.. وتاريخ ميلادك."
+    },
+    {
+     "item": "Line 9 suggested: شات بوت لوحده عرف المرض الصح; article merges with ش",
+     "verdict": "FIX",
+     "problem": "Assimilation point is right. But 'عرف المرض الصح' is stronger than the study (the chatbot alone named the condition in 94.9% of cases, not always). Keep the modest framing in the sentence, e.g. 'عرف المرض الصح تقريبًا في 95 في المية'. This is a wording judgement; the figure is verified."
+    },
+    {
+     "item": "Lines 5, 6, 13 and others: wording judgements (مفوّض stiff; يدرّب النظام ambiguous; في تحليلك vs بخصوص تحليلك; المصطلح formal)",
+     "verdict": "UNVERIFIED",
+     "problem": "These are the agent's linguistic opinions. They are plausible but I did not check them against a primary source (a corpus or native-speaker review). Present them as suggestions for the owner's ear, not as errors."
+    },
+    {
+     "item": "Line 11 'less than 35' matches the paper's 34.5%",
+     "verdict": "OK",
+     "problem": "Abstract: 'less than 34.5%', so 'أقل من خمسة وتلاتين' is true, a slight rounding up."
+    },
+    {
+     "item": "Process note: two Firecrawl searches (about 4 credits) and no other spending",
+     "verdict": "UNVERIFIED",
+     "problem": "I cannot check what the agent spent. Nothing here depends on it."
+    }
+   ]
+  },
+  {
+   "summary": "I checked the research output against HF API metadata, raw model cards, arXiv abstract pages, the llama.cpp multimodal docs and the machine itself. Nothing was installed, downloaded (over 50 MB) or run. The core facts hold: licences, parameter counts, GGUF sizes, the Qwen3-Omni Arabic speech-input listing, the Phi-4 audio-language exclusion, the Step-Audio Arabic WER figures, the Seamless arz table, the Qwen2-Audio llama.cpp note and the Gemma 30 s audio limit. I found five real errors or gaps. (1) The Gemma 4 FLEURS numbers are mis-attributed: 0.08 belongs to E4B alone, E2B is 0.09, and 12B is 0.069. (2) Gemma 4 12B Unified (audio, Apache 2.0, official Google QAT Q4_0 GGUF of 6.98 GB) was missed. It is a more capable audio candidate than E4B and still fits in 15 GB. (3) The claim that installed transformers 5.27 may not know gemma4 is wrong: gemma4, gemma4_unified, qwen3_omni_moe, voxtral and seamless_m4t_v2 are all present in transformers/models. Audio behaviour was not run, so that remains untested. (4) Smaller Qwen3-Omni quants are not Captioner-only. The mradermacher Captioner i1 set goes down to 6.4 GB, and other community GGUFs exist for Instruct, none of them checked. (5) A third-party Step-Audio-2-mini GGUF, vokra/step-audio2-mini, exists, so 'no GGUF route' is too strong. Every speed, quality and 'nothing exists' claim is UNVERIFIED because nothing was benchmarked. The calibration plan and the 'no tool can replace the owner's ear' conclusion are sound judgement but are not source-checkable facts.",
+   "verdicts": [
+    {
+     "item": "Machine facts: 4 cores, 15 GB RAM, AVX2/AVX-512/VNNI/AMX, ffmpeg present, no llama.cpp binary",
+     "verdict": "OK",
+     "problem": "nproc=4, free shows 15 GB total, cpuinfo has avx2, avx512f, avx512_vnni, amx_tile and amx_bf16, /usr/bin/ffmpeg exists, and no llama-cli, llama-mtmd-cli or llama-server is on PATH. 'Xeon' was not checked. Venv has torch 2.16.0+cpu, transformers 5.27.1, ctranslate2 4.9.4, faster-whisper 1.2.1 and onnxruntime 1.32.0. Free disk is 22 GB."
+    },
+    {
+     "item": "Qwen3-Omni-30B-A3B-Instruct: Arabic is a speech-input language (one of 19)",
+     "verdict": "OK",
+     "problem": "The HF card lists 'Speech Input: ... Arabic, Urdu' and the paper's Table 3 lists 19 codes including ar. The Fleurs-avg 19-language footnote names Arabic. No Egyptian or other dialect is named for the open weights. The paper mentions dialect support only for the Flash API models."
+    },
+    {
+     "item": "Qwen3-Omni Fleurs-avg 5.33 WER over 19 languages, no per-language Arabic number",
+     "verdict": "OK",
+     "problem": "Table row 'Fleurs-avg (19 lang)' ends in 5.33 and 5.31. 5.33 is probably the Instruct column; I did not map the column headers. No Arabic-only number was seen."
+    },
+    {
+     "item": "Qwen3-Omni licence ('other / apache-2.0')",
+     "verdict": "OK",
+     "problem": "HF metadata is license: other with license_name: apache-2.0. The paper's claim that the Thinking and Captioner variants are Apache 2.0 was not independently checked. A LICENSE file fetch returned 'Entry not found'."
+    },
+    {
+     "item": "Qwen3-Omni sizes: 30B total / 3B active; ggml-org Q4_K_M 18.56 GB, Q8_0 32.5 GB, bf16 61 GB, mmproj Q8 1.33 GB; BF16 transformers minimum 78.85 GB",
+     "verdict": "OK",
+     "problem": "The HF API gives Q4_K_M 18.56 GB, Q8_0 32.48 GB, bf16 61.1 GB and mmproj Q8 1.33 GB (bf16 2.21 GB). The card table shows 78.85 GB for BF16 Instruct. Safetensors total is 35.26 B parameters, which includes the talker and other parts, so '30B' is the nominal figure. '3B active' comes from the model name and was not checked."
+    },
+    {
+     "item": "Qwen3-Omni does not fit resident at Q4_K_M in 15 GB RAM",
+     "verdict": "OK",
+     "problem": "18.56 GB plus 1.33 GB mmproj exceeds 15 GB total RAM. The 'mmap paging, minutes per clip' estimate is unmeasured."
+    },
+    {
+     "item": "Smaller quants exist only for the Captioner fine-tune (Q2_K 11.26, IQ3_XXS 11.85, IQ3_M 13.5, Q3_K_M 14.7 GB)",
+     "verdict": "FIX",
+     "problem": "The listed sizes are correct: Q2_K 11.26, i1-IQ3_XXS 11.85, i1-IQ3_M 13.51, Q3_K_M 14.71. But smaller quants are not Captioner-only. The Captioner i1 set goes down to IQ1_S 6.42, IQ2_XXS 8.18 and IQ2_M 10.17 GB. Community GGUFs also exist for Instruct and Thinking, for example steampunque Instruct-MP-GGUF, DeepMentor, PatrickScully, phnxsystms and ggml-org Thinking-GGUF. Their sizes and quality were not checked.",
+     "correction": "Smaller quants exist for the Captioner (down to 6.4 GB at IQ1_S) and apparently for Instruct and Thinking from third parties. Check the sizes before choosing one, and expect heavy quantisation to hurt Arabic."
+    },
+    {
+     "item": "Captioner takes audio only, with no text prompt, so no targeted questions",
+     "verdict": "OK",
+     "problem": "The card says: 'single-turn model that accepts only one audio input per inference. It does not accept any text prompts and supports audio input only, with text output only.'"
+    },
+    {
+     "item": "llama.cpp supports Qwen3-Omni audio input via GGUF + mmproj, no speech output",
+     "verdict": "OK",
+     "problem": "docs/multimodal.md lists Qwen3 Omni (Instruct, Thinking) with 'Capabilities: audio input, vision input'. The absence of speech output is inferred from that capability line. Quality for Arabic through this path is unverified."
+    },
+    {
+     "item": "Gemma 4 E4B-it and E2B-it: Apache 2.0, ~300M audio encoder, 4.5B effective / 8B with embeddings, E2B 2.3B effective",
+     "verdict": "OK",
+     "problem": "The card table gives E2B '2.3B effective (5.1B with embeddings)' and E4B '4.5B effective (8B with embeddings)', and the audio encoder as ~300M. Licence is apache-2.0 on both HF metadata and the card."
+    },
+    {
+     "item": "Gemma 4 E4B GGUF sizes (Q4_0 4.59, Q8_0 8.03 GB, mmproj Q8 0.56 GB); E2B Q4_0 2.84, Q8_0 4.97 GB",
+     "verdict": "OK",
+     "problem": "The E4B GGUF figures match the HF API exactly. The E2B GGUF figures were not re-fetched and are not confirmed."
+    },
+    {
+     "item": "Gemma 4 audio limit 30 s per input; card documents ASR and speech-to-translated-text only",
+     "verdict": "OK",
+     "problem": "The card says 'Audio supports a maximum length of 30 seconds' and lists ASR and speech-to-translated-text translation as the audio capability."
+    },
+    {
+     "item": "Gemma 4 has no Arabic audio claim; '35+ languages out-of-the-box, pre-trained on 140+ languages'",
+     "verdict": "OK",
+     "problem": "The E4B card has 0 occurrences of 'arab'. The language statements are as quoted, and they refer to the model overall, not specifically to audio. Arabic speech support remains UNVERIFIED."
+    },
+    {
+     "item": "Gemma 4 audio FLEURS result '0.08 for E2B/E4B'",
+     "verdict": "FIX",
+     "problem": "The card row reads '- | - | 0.069* | 0.08 | 0.09 | -' under the columns 31B, 26B A4B, 12B Unified, E4B, E2B, Gemma 3 27B. So 12B Unified is 0.069 (excluding Chinese), E4B is 0.08 and E2B is 0.09. The metric is 'lower is better'. The language set is not stated.",
+     "correction": "FLEURS (lower is better): 12B Unified 0.069 (excl. Chinese), E4B 0.08, E2B 0.09. The language set is not given."
+    },
+    {
+     "item": "Gemma 4 12B omitted from candidates",
+     "verdict": "FIX",
+     "problem": "google/gemma-4-12B-it (Gemma 4 12B Unified, 11.96B params, Apache 2.0, not gated) supports Text, Image and Audio, with an encoder-free architecture and a better FLEURS number (0.069) than E4B. Google ships an official QAT GGUF: gemma-4-12b-it-qat-q4_0.gguf at 6.98 GB plus a 0.18 GB mmproj, which fits in 15 GB. E4B also has an official qat-q4_0 GGUF (5.15 GB + 0.99 GB mmproj). The 12B card was not read for its audio length limit. Whether it is faster or slower than E4B on this CPU is unmeasured.",
+     "correction": "Add Gemma 4 12B (Unified) as the stronger Gemma audio candidate, and mention Google's official QAT Q4_0 GGUFs. Arabic audio ability is still unverified."
+    },
+    {
+     "item": "Installed transformers 5.27 may not know gemma4 (UNVERIFIED in the research)",
+     "verdict": "FIX",
+     "problem": "transformers 5.27.1 in the venv has model directories gemma4, gemma4_unified, gemma4_assistant, qwen3_omni_moe, qwen2_5_omni, voxtral, voxtral_realtime and seamless_m4t_v2. Whether the audio path actually runs on CPU was not tested.",
+     "correction": "transformers 5.27.1 already contains gemma4, gemma4_unified, qwen3_omni_moe, qwen2_5_omni, voxtral and seamless_m4t_v2 module code. A transformers route does not need an install, but it is untested."
+    },
+    {
+     "item": "Gemma 4 technical report arXiv 2607.02770 abstract has no audio-language list",
+     "verdict": "OK",
+     "problem": "The abstract mentions improved vision and audio encoders and the 12B encoder-free design. It has no list of audio languages."
+    },
+    {
+     "item": "Qwen2.5-Omni-7B: no Arabic claim on card; HF 10.7B params; license other/apache-2.0; ~31 GB min BF16; GGUF Q4_K_M 4.68, Q8_0 8.1, mmproj Q8 1.55; 3B GGUF Q4_K_M 2.1, Q8_0 3.62, mmproj 1.54",
+     "verdict": "OK",
+     "problem": "No Arabic mention (the one 'arab' grep hit is the word 'comparable'). Safetensors total is 10.73 B. The card table gives BF16 31.11 GB for 7B (15 s). The license tag is 'other' and its license_name was not read. All GGUF sizes match the HF API."
+    },
+    {
+     "item": "Step-Audio-2 table: FLEURS Arabic WER 25.13 for the 'Qwen-Omni' column, 14.22 Step-Audio 2, 16.46 mini, 11.72 GPT-4o Transcribe",
+     "verdict": "OK",
+     "problem": "The card columns are Doubao N/A, GPT-4o Transcribe 11.72, Kimi-Audio N/A, Qwen-Omni 25.13, Step-Audio 2 14.22, Step-Audio 2 mini 16.46. The version of 'Qwen-Omni' is not stated. This is FLEURS read speech, not Egyptian."
+    },
+    {
+     "item": "Step-Audio 2 mini: 8.3B, Apache 2.0, bf16 ~16.6 GB; paralinguistic understanding; no GGUF route",
+     "verdict": "FIX",
+     "problem": "The 8.3B parameter count and Apache 2.0 licence are confirmed, and the card does include a paralinguistic section (StepEval-Audio-Paralinguistic). However, a third-party repo vokra/step-audio2-mini is tagged gguf, and the official repo carries an onnx tag. I did not inspect either, so their quality and CPU usability are unknown.",
+     "correction": "No official GGUF, but an unofficial third-party GGUF (vokra/step-audio2-mini) exists and was not evaluated. The bf16 ~16.6 GB figure is inferred from the parameter count."
+    },
+    {
+     "item": "Phi-4-multimodal-instruct: audio languages English, Chinese, German, French, Italian, Japanese, Spanish, Portuguese; Arabic text only; MIT; degrades for other accents and dialects",
+     "verdict": "OK",
+     "problem": "The card lists exactly these audio languages, Arabic under text only, and says speech works best for standard American English, with lower accuracy for other accents, dialects and non-English. HF says MIT and 5.57 B parameters."
+    },
+    {
+     "item": "Voxtral Mini 3B-2507 languages (English, French, German, Spanish, Italian, Portuguese, Dutch, Hindi), Arabic not listed; Apache 2.0; 4.68B; GGUF Q4_K_M 2.47 + mmproj 0.72 GB",
+     "verdict": "OK",
+     "problem": "The card lists English, Spanish, French, Portuguese, Hindi, German, Dutch and Italian, with 0 mentions of Arabic. Safetensors total is 4.68 B and the GGUF sizes match."
+    },
+    {
+     "item": "Voxtral Mini 4B Realtime 2602: Arabic FLEURS WER 22.53 at 480 ms, 13.54 for Voxtral Mini Transcribe 2.0 offline; ASR only; Apache 2.0",
+     "verdict": "OK",
+     "problem": "The card table shows Arabic 13.54% for Voxtral Mini Transcribe 2.0 (offline) and 22.53% for the 4B Realtime model at 480 ms. It describes a 'realtime speech-transcription model'. Safetensors total is 4.43 B."
+    },
+    {
+     "item": "Voxtral Small 24B ~55 GB bf16",
+     "verdict": "UNVERIFIED",
+     "problem": "I did not open the 24B repo. The figure is plausible for roughly 24B parameters in bf16."
+    },
+    {
+     "item": "Kimi-Audio-7B-Instruct: language metadata en/zh, MIT, 9.77B, no Arabic",
+     "verdict": "OK",
+     "problem": "The HF API gives language ['en','zh'], MIT and 9.77 B parameters. The card has no Arabic mention."
+    },
+    {
+     "item": "Qwen2-Audio-7B-Instruct: language metadata 'en', Apache 2.0, 8.4B; llama.cpp provides no pre-quantised GGUF because of 'very poor' results",
+     "verdict": "OK",
+     "problem": "HF metadata language is ['en'], licence apache-2.0 and 8.40 B parameters. The llama.cpp doc says 'no pre-quantized GGUF this model, as they have very poor result'. The Nuha-Speech third-party remark was not checked."
+    },
+    {
+     "item": "SeamlessM4T v2 large: 2.3B, CC-BY-NC 4.0; arb speech in/out, arz and ary speech input with text output",
+     "verdict": "OK",
+     "problem": "Licence is cc-by-nc-4.0 and total params 2.31 B. Card table: arb 'Sp, Tx | Sp, Tx'; ary and arz 'Sp, Tx | Tx'. The Moroccan row also has text output, so the research's 'ary speech input' wording is incomplete but not wrong. The fp32/fp16 sizes and speed are unmeasured."
+    },
+    {
+     "item": "NADI 2025 paper arXiv 2511.10090 fine-tuned SeamlessM4T-v2 Large (Egyptian variant) for dialect ASR",
+     "verdict": "OK",
+     "problem": "The abstract says they fine-tuned 'SeamlessM4T-v2 Large (Egyptian variant) separately for each of the eight considered dialects', with an average WER of 38.54% and CER of 14.53%. It also reports that a Whisper-large-v3 encoder reached 79.83% on dialect ID. This is useful calibration context for the owner."
+    },
+    {
+     "item": "Qwen3-ASR-1.7B/0.6B: Apache 2.0, Arabic in the 30-language list, dialects listed are Chinese only; GGUF Q8_0 2.17 GB + mmproj 0.36 GB",
+     "verdict": "OK",
+     "problem": "The card table lists ar among 30 languages and gives only Chinese regional dialects. HF says Apache 2.0 and the GGUF sizes match. Whether CommonVoice includes ar was not re-checked."
+    },
+    {
+     "item": "Nile-Chat-4B/12B: Egyptian text LLM, 3.3B tokens continual pretraining, 1.9M instructions, based on Gemma 3 4B, Gemma licence",
+     "verdict": "OK",
+     "problem": "The card matches: 3.3B tokens, 1.9M instructions and 0.2M DPO samples; the base model is gemma-3-4b-pt and the licence is gemma. It is text-only, so it cannot judge pronunciation. The 12B variant exists per the card. GGUF existence and 'about 8 GB bf16' were not checked (safetensors total is 3.88 B)."
+    },
+    {
+     "item": "arXiv 2601.12494 (Arabic-centric audio LLM, DID/SER, beats Gemini-2.5-Pro on discriminative tasks; CC BY-NC-SA 4.0)",
+     "verdict": "OK",
+     "problem": "The abstract confirms an Arabic-centric audio LLM with multi-task instruction tuning, DID and SER, and an advantage over proprietary models such as Gemini-2.5-Pro on discriminative tasks. The page link confirms CC BY-NC-SA 4.0 for the paper. The abstract names no Egyptian dialect and no weights release."
+    },
+    {
+     "item": "arXiv 2609.11892 Nuha-Speech: 1.5M-sample Arabic SQA corpus, Qwen-Omni variants; no confirmed open weights",
+     "verdict": "OK",
+     "problem": "The abstract matches (over 1.5 million training samples, supervised fine-tuning of Qwen-Omni variants). A HF model search for 'Nuha' returned no matching speech-LLM repo. The absence of weights is not proven."
+    },
+    {
+     "item": "Audio Flamingo 3 licence (NVIDIA OneWay Noncommercial + Qwen Research), SALMONN, MiDashengLM, Granite-speech 5.0, LFM2.5-Audio licences and no-Arabic claims",
+     "verdict": "UNVERIFIED",
+     "problem": "I did not open these repos and could not confirm the licences or the lack of Arabic mentions."
+    },
+    {
+     "item": "Ultravox 0.5 8B: MIT, HF metadata lists 'ar' among 42 languages",
+     "verdict": "OK",
+     "problem": "The API shows license mit and a language list of 42 entries that includes 'ar'. ggml-org has a GGUF with Meta-Llama-3.1-8B Q4_K_M 4.92 GB and an f16 mmproj 1.38 GB. Whether it can judge Egyptian pronunciation is not shown."
+    },
+    {
+     "item": "Speed estimates for a 65 s clip (minutes per clip, 1-3 min etc.) for all candidates",
+     "verdict": "UNVERIFIED",
+     "problem": "None of the models was run or benchmarked. These are estimates only."
+    },
+    {
+     "item": "'No open audio LLM has published Egyptian speech evaluation' and 'no Egyptian-vs-MSA pronunciation-judging result'",
+     "verdict": "UNVERIFIED",
+     "problem": "This is an absence claim. I found no counter-example in the cards and abstracts I read. The claim itself cannot be proven from primary sources."
+    },
+    {
+     "item": "Recommendation: Gemma 4 E4B first, then Qwen3-Omni via mmap; calibrate with a labelled Egyptian/MSA/other-dialect clip set; screening aid only, never a replacement for the owner's ear",
+     "verdict": "OK",
+     "problem": "The recommendation is consistent with the verified facts, with two refinements. First, consider Gemma 4 12B (official 6.98 GB QAT GGUF) alongside E4B. Second, prefer a cheaper, evidence-backed signal alongside LLMs: SeamlessM4T-v2 arz vs arb ASR and the NADI-style dialect-ID results. The calibration protocol and the thresholds (90%, 20 clips) are the research agent's own judgement, not sourced figures."
+    }
+   ]
+  },
+  {
+   "summary": "I checked the claims against Hugging Face model cards and the HF API, the arXiv papers (Habibi and the audio-LLM paper read from the PDFs), the local venv and files, and the avwatch README and outputs. Most model claims hold: existence, licences, sizes, parameter counts, card WER/PER figures, the Habibi protocol, and the local dialect-ID statistics. Seven items need correction. (1) The ZIPA licence is variant-specific. (2) oddadmix's \"Whisper-large-v3 baseline 0.320\" is a fine-tuned model. (3) The audio-LLM dialect-ID test set is ADI17 alone. (4) The \"Egyptian turbo errors\" (لا اهوه, مياس) are plausibly faithful transcriptions of Egyptian ق as ʔ, so they are not shown to be errors. (5) The 61–68% per-line figure is the share of clone lines labelled Egyptian, not detector accuracy. (6) The two-ASR \"disagreement list\" needs orthographic normalisation before any diff. (7) Three small numeric slips. I could not verify the Trelis material, the bearcove MIT port, or the CPU speed and RAM estimates. A web search for the Trelis write-up found nothing, and its ق site counts are internally inconsistent (243 vs 242).",
+   "verdicts": [
+    {
+     "item": "badrex/mms-300m-arabic-dialect-identifier: CC-BY-4.0, 315.7M params, 1.26 GB, 5 classes (Egyptian incl. Sudani), 80.73% on MADIS-5 cross-domain",
+     "verdict": "OK",
+     "problem": "All confirmed from the card and HF API. The card says use 5-10 s or more, that confidence may be uninformative, and not to use it for fluency, nativeness or register. It also warns that clips under 2 s are unreliable."
+    },
+    {
+     "item": "IbrahimAmin/hubert-arabic-spoken-dialect-classifier: Apache-2.0, 94.6M params, 378 MB, 18 classes, QASR+ADI17, accuracy not on card",
+     "verdict": "OK",
+     "problem": "Confirmed. The base model is facebook/hubert-base-ls960 (English-pretrained). The classes list EGY and SUD separately. The card has no accuracy figure."
+    },
+    {
+     "item": "Elyadata/ADI-whisper-ADI17: SpeechBrain, 2.5/5 GB checkpoints, licence not stated, 79.83% / ~79.8% NADI figures",
+     "verdict": "OK",
+     "problem": "Confirmed: whisper.ckpt is 2548 MB and whisper_opt.ckpt is 5081 MB, with no licence tag. Arxiv 2511.10090 gives 79.83% for a Whisper-large-v3-encoder ADI system, and the card attributes the NADI rank-1 to the ADI-20 variant, not this checkpoint (the research already says so). The NADI overview (2509.02038) gives 79.8% best on Subtask 1. speechbrain is absent from the venv (verified)."
+    },
+    {
+     "item": "Audio-LLM table (arXiv 2601.12494): Qwen2.5-Omni-7B base 10.3, GPT-audio 38.4, Gemini-2.5-Pro 63.4, fine-tuned 87.8-88.8 weighted-F1",
+     "verdict": "FIX",
+     "problem": "The numbers match Table 1. But the DID test is the ADI17 test set, a 17-way task, not 'ADI17+ADI5'. Fine-tuned values range 86.7 (ADS) to 88.8 (TPC→ADS), and 87.8 applies to UM and TPC. These are dialect-ID scores only. Qwen2.5-Omni-7B weights are 22.4 GB and the HF licence tag is 'other', so 'does not fit in 15 GB RAM' is supported on size.",
+     "correction": "Say: 17-class ADI17 test, weighted-F1; fine-tuned Qwen 86.7-88.8; Qwen2.5-Omni-7B repo is 22.4 GB with licence tag 'other'."
+    },
+    {
+     "item": "Marwan101/whisper-large-v3-turbo-egyptian-arabic-ct2-int8: 814 MB, WER 37.89/CER 15.50 (clean) and 32.96/14.31 (noisy), licence not stated, 'DeepArab'",
+     "verdict": "OK",
+     "problem": "Confirmed. The card and the parent repo have no licence, and the parent says 'DeepArab'. The base is openai/whisper-large-v3-turbo. The 'Adapt Clean/Noisy' test sets are undefined on the card, so the WERs are not independently interpretable."
+    },
+    {
+     "item": "oddadmix/whisper-large-v3-turbo-arabic-dialectal-v2: Apache-2.0, 809M params, 3.2 GB, Egyptian WER 0.245/CER 0.125 (n=200), overall 0.332/0.125, 'Whisper-large-v3 baseline 0.320'",
+     "verdict": "FIX",
+     "problem": "Everything is confirmed except the baseline label. The 0.320 / 0.120 row is 'whisper-large-v3-v2' (1.54B), a model fine-tuned by the same author on the same data, not an untuned baseline. The card's untuned base is shown only in per-clip examples.",
+     "correction": "Replace with: 'a Whisper-large-v3 fine-tuned by the same author scores 0.320 overall; the card gives no untuned-baseline WER'."
+    },
+    {
+     "item": "IbrahimAmin/egyptian-arabic-wav2vec2-xlsr-53: Apache-2.0, 315M params, 1.26 GB, CV17 test WER 27.20, trained on YouTube/MASC/CV15/MGB-3/ASC; used in Habibi as the Egyptian dialect-specific ASR",
+     "verdict": "OK",
+     "problem": "All confirmed from the card and from Habibi footnote 6 (WER-S for EGY). Speed and RAM figures are estimates (UNVERIFIED)."
+    },
+    {
+     "item": "IbrahimAmin/marbertv2-arabic-written-dialect-classifier: Apache-2.0, 162.8M params, 651 MB, 5 classes, ~850k sentences with EGY 105,226",
+     "verdict": "OK",
+     "problem": "Confirmed. The card has no accuracy figure. The 'under 1 s' and 'about 1 GB RAM' figures are estimates."
+    },
+    {
+     "item": "MostafaMaroof/w2v-bert-2.0-arabic-phoneme-asr: Apache-2.0, 580.6M params, PER 5.23% iqra_dev / 2.65% asc_test, MSA/Quran only, dialects and casual speech unsupported",
+     "verdict": "OK",
+     "problem": "Confirmed from the card; the training data (ASC + Iqra_train, 79.5 h) is also right. The avwatch README says the '<' token is ʔ, and its numbers imply about 0.5x real time (2 s on a 4 s clip), which is consistent with '20-40 s for 65 s'. The README budgets about 4 GB extra RAM for --deep, higher than the '~3 GB' given."
+    },
+    {
+     "item": "Habibi (arXiv 2601.13802) evaluation: general ASR plus dialect-specific ASR, WavLM SIM, UTMOS, 10-20 paid native raters per dialect-dimension; authors say ASR is weak for dialects and SIM/UTMOS may fail out of domain; Egyptian GT UTMOS 2.20 < ElevenLabs v3 2.99; ElevenLabs SIM 0.528",
+     "verdict": "OK",
+     "problem": "All confirmed from the PDF (Tables 5 and 6). The columns are MSA, SAU, UAE, ALG, IRQ, EGY, MAR, so 2.99 and 0.528 are the EGY values, and GT UTMOS for EGY is 2.20. The general ASR is Omnilingual-ASR-LLM-7B."
+    },
+    {
+     "item": "Trelis Egyptian-TTS write-up (LLM Cairene checklist, 100 replies, 243 ق sites, ElevenLabs wrong-word 1.0-1.1%, ق wrong at 2 of 242 sites)",
+     "verdict": "UNVERIFIED",
+     "problem": "No source URL was given and a web search found nothing from Trelis. The figures are internally inconsistent (243 vs 242 sites). The research already labels it vendor-reported. Do not cite the numbers."
+    },
+    {
+     "item": "IQRA 2026 challenge: 0.28 F1 jump; MSA/Quran MDD models flag correct Egyptian ق=ʔ and ج=g as errors",
+     "verdict": "OK",
+     "problem": "The abstract (arXiv 2603.29087) confirms the jump and that the task is MSA-only. The consequence for Egyptian is the research's own inference and is reasonable. Individual nrshoudi/FatimahEmadEldin/Haitam03 cards were not checked (UNVERIFIED), as the research says."
+    },
+    {
+     "item": "Universal phone recognisers: POWSM CC-BY-4.0, 1.4 GB, 20 s windows; ZIPA 'large is CC-BY-NC-SA-4.0'; ZIPA int8 ONNX 310 MB; allophant Apache-2.0; bearcove MIT port",
+     "verdict": "FIX",
+     "problem": "POWSM is confirmed (CC-BY-4.0, input fixed at 20 s and padded). The ZIPA licence is variant-specific. anyspeech/zipa-large-crctc-500k, zipa-cr-l and zipa-t-l are CC-BY-4.0. Only the noisy-student variants (zipa-large-crctc-ns-800k, zipa-cr-ns-*) are CC-BY-NC-SA-4.0. The 310 MB int8 ONNX exists on both. allophant (kgnlp) is Apache-2.0. The bearcove repo returned an auth error, so its MIT licence is UNVERIFIED. Arabic coverage of IPAPack++ is unverified.",
+     "correction": "ZIPA: non-commercial applies only to the noisy-student (ns) checkpoints; the non-ns large variants are CC-BY-4.0. bearcove MIT port: UNVERIFIED."
+    },
+    {
+     "item": "UTMOS22 port (prj-beatrice/utmos22-torch-native): MIT, 101.7M params, 407 MB; needs only torch/torchaudio/transformers",
+     "verdict": "FIX",
+     "problem": "MIT, params and size are confirmed. The repo is tagged custom_code (it ships modeling_utmos22.py), so loading needs trust_remote_code. SpeechMOS and UTMOSv2 repo licences are MIT (raw LICENSE files). The UTMOSv2 port prj-beatrice/utmosv2-torch-native is licence 'other' at 834 MB, as stated.",
+     "correction": "Add: loading needs trust_remote_code=True (custom modeling code in the repo)."
+    },
+    {
+     "item": "KOMOS (2610.15353): UTMOS v1 SRCC 0.703, v2 0.767, KOMOS 0.900; English-trained predictors generalise inconsistently",
+     "verdict": "OK",
+     "problem": "Confirmed from the abstract."
+    },
+    {
+     "item": "NISQA repo MIT; HF mirrors CC-BY-NC-SA; Audiobox-Aesthetics CC-BY-4.0, 104M params, 415 MB; SQUIM, DNSMOS unchecked",
+     "verdict": "OK",
+     "problem": "NISQA repo is MIT (raw LICENSE). Two HF NISQA ONNX/weight repos are CC-BY-NC-SA-4.0. Audiobox is CC-BY-4.0 with 103.9M params and a 415 MB model.safetensors. SQUIM and DNSMOS remain unchecked, as the research says."
+    },
+    {
+     "item": "Speaker similarity: WavLM-SV 405 MB, licence unstated; ECAPA Apache-2.0, 83 MB, needs speechbrain (absent)",
+     "verdict": "OK",
+     "problem": "Confirmed. The wavlm-base-plus-sv card and tags carry no licence. spkrec-ecapa-voxceleb is Apache-2.0 with an 83 MB embedding_model.ckpt. speechbrain is not importable in the venv."
+    },
+    {
+     "item": "Accent/nativeness classifiers: commonaccent 'looks English-oriented', MIT; no Arabic nativeness model found",
+     "verdict": "OK",
+     "problem": "The commonaccent card is language en, trained on CommonVoice English accents, MIT, so 'English-oriented' is now verified. Absence of an Arabic nativeness classifier cannot be proven, and the research says so."
+    },
+    {
+     "item": "Local ASR runs: Egyptian turbo int8 ≈11.5 s/clip (~0.25x RT); Whisper-large int8 34-46 s (0.7-1.1x RT); loads 4-15 s; both write colloquial forms; Egyptian model writes ه for ة, no hamza, spelled-out numbers",
+     "verdict": "FIX",
+     "problem": "The logs and JSON confirm 34.4 s and 46.4 s for large, 11.6 s and 11.5 s for turbo, and loads of 3.7 s and 14.7 s. Real-time ratios are 0.70 on the 48.9 s memo but 1.18 on the 39.4 s clone, so '0.7-1.1x' is understated. The turbo ratios are 0.24-0.29. The orthography observations are confirmed (خمس, تلاتين, واحد اتنين تلاته, النتايج). 'ثانية' is standard orthography, not specifically MSA. Only 2 clips were run, and vad_filter=True was used. Timing was single-run, with no check that nothing else was running.",
+     "correction": "Whisper-large int8 ran at 0.70x (48.9 s) and 1.18x (39.4 s) real time; Egyptian turbo 0.24-0.29x. n=2 clips, one run each."
+    },
+    {
+     "item": "'Egyptian model made its own errors on the real memo: لا اهوه for لا قهوة, مياس for مقياس'",
+     "verdict": "FIX",
+     "problem": "Not established as errors. Egyptian colloquial ق in قهوة and مقياس is typically realised as a glottal stop (ʔahwa, miʔyaas), so the turbo's spellings may faithfully reflect what was said, and 'large' normalised toward the standard spelling. Calling them errors assumes the large model's text is ground truth, and nobody listened to the audio. A real error in the same output is 'بيس' for 'قيس'. This also shows spelling does carry pronunciation signal, so 'ASR spelling silently normalises' should be stated both ways.",
+     "correction": "Say: turbo wrote اهوه/مياس where large wrote قهوة/مقياس; this is consistent with ق→ʔ and is not a confirmed error. One clear turbo error is بيس for قيس."
+    },
+    {
+     "item": "Recommendation 1: per-word two-ASR disagreement becomes the owner's listening list",
+     "verdict": "FIX",
+     "problem": "On the saved outputs nearly every word differs orthographically between the two ASRs: ه/ة, hamza forms, digits vs spelled numbers, tanwin. A raw diff would flag almost everything. The disagreement list is only usable after normalisation (ة→ه, hamza/alef unification, tanwin and diacritic stripping, digits to words). This is untested here.",
+     "correction": "Add a mandatory normalisation step and test it on the two existing transcripts before reporting disagreement counts."
+    },
+    {
+     "item": "badrex stats on the real memo: full 6 s windows mean P(EGY) 0.963, min 0.709; tail window flips to MSA",
+     "verdict": "OK",
+     "problem": "Recomputed from real_voice.json: 14 full windows, mean 0.963, min 0.7087. The 3.87 s tail (45-48.87 s) scores P(EGY) 0.099 with top-1 MSA. Windows overlap (3 s hop), so they are not independent. The whole-file mean is 0.905."
+    },
+    {
+     "item": "Clone takes range 0.25 (s08 v1) to 0.97 (s07 video); pilot clones 0.46-0.93",
+     "verdict": "FIX",
+     "problem": "Full-window means: s08 0.254 is the lowest. The highest is s09 0.974, with s07 close at 0.971. Pilot TR range 0.457-0.932 is confirmed.",
+     "correction": "Range 0.25 (s08) to 0.97 (s09/s07); pilot 0.46-0.93."
+    },
+    {
+     "item": "Per-line dialect-ID pooled over ~98 lines: top-1 Egyptian 61-68% in each duration bin, so per-line ADI is noise",
+     "verdict": "FIX",
+     "problem": "The numbers reproduce from the 8 S*_lines.json files: n=98, <2.5 s 67.6% (n=34), 2.5-4 s 63.4% (n=41), ≥4 s 60.9% (n=23). But these are clone lines, not known-Egyptian ground truth. The owner says most clones do not sound right. So 61-68% is the share of lines labelled Egyptian, not detector accuracy, and it cannot show the detector is noisy. The slight decrease with length is within small-n noise. Per-line use is still unsupported, because the model card itself warns against clips under 2 s and no real-voice per-line control exists.",
+     "correction": "Reword: 'only 61-68% of clone lines were top-1 Egyptian; this mixes detector error with real clone defects. Avoid per-line use per the model card and the lack of a per-line real-voice control.'"
+    },
+    {
+     "item": "Local data inventory: memo 48.9 s, S04 recordings 89.7 s and 81.3 s, A/B voice_test 5.5 s and 4.2 s, ~220 s real audio",
+     "verdict": "OK",
+     "problem": "ffprobe: 48.87, 89.75, 81.27 s (sum 219.9 s), A_real 5.50 s, B_cloned 4.20 s. Whether the S04 files are clean owner reads of known text was not checked."
+    },
+    {
+     "item": "Venv facts: librosa, soundfile present; parselmouth and speechbrain absent; torch 2.16 CPU, transformers 5.27",
+     "verdict": "OK",
+     "problem": "Verified. onnxruntime, torchaudio, faster_whisper and ctranslate2 are present; espnet is absent."
+    },
+    {
+     "item": "avwatch README facts: 5 calibration clips, single listener, clips 1 and 5 right, clip 2 not reproduced, Allosaurus noisy, turbo word timestamps untested, 'deep' uses '<' for ʔ",
+     "verdict": "OK",
+     "problem": "All confirmed in README.md and calibration.json. The README also notes ث/ذ checks are uncalibrated."
+    },
+    {
+     "item": "Speed/RAM estimates for unrun models (HuBERT <10 s, XLSR 10-20 s, MARBERT <1 s, UTMOS 'few seconds', oddadmix 30-60 s, ZIPA/POWSM 10-30 s) and 'runs on 4 cores / 15 GB'",
+     "verdict": "UNVERIFIED",
+     "problem": "None of these models was run here; the research labels them estimates. Sizes imply they fit in RAM. Only the cached Whisper and turbo runs are measured, and only on 2 clips."
+    },
+    {
+     "item": "Overall recommendation: add independent flags, never output 'sounds right'; no tool judges nativeness; owner ear is final",
+     "verdict": "OK",
+     "problem": "Supported by the badrex card's out-of-scope list, the w2v-bert card's limitations, the Habibi authors' caveats and the README's calibration notes. The sample sizes (one listener, five clips) support the stated limits."
+    }
+   ]
+  }
+ ]
+}
