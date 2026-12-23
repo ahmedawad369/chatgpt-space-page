@@ -1,0 +1,154 @@
+{
+ "status": "PROPOSAL - not approved, not recorded, not rendered",
+ "pack": "S12",
+ "what_changed": [
+  "chat bot is said with the English ch sound (tʃ): owner heard a test of lines 1 and 9 and confirmed",
+  "line 5 names the Office of the Privacy Commissioner of Canada instead of a nationality adjective",
+  "new line 7 pairs it with the American Medical Association and the European Medicines Agency (verified wording: warn against sharing personal data only)"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "ar": "قبل ما تبعت تحليلك لتشات بوت..",
+   "en": "Before you send your lab results to a chatbot…",
+   "note": "changed: chat bot now said with the English ch sound (owner confirmed on a test)"
+  },
+  {
+   "n": 2,
+   "ar": "امسح تلات حاجات الأول.",
+   "en": "Erase three things first.",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "ar": "اسمك.. ورقمك الصحي أو القومي.. وتاريخ ميلادك.",
+   "en": "Your name… your health or national number… and your date of birth.",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "ar": "وده بيقلّل الخطر.. بس مش بيلغيه.",
+   "en": "This lowers the risk… but does not remove it.",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "ar": "ومكتب مفوّض الخصوصية في كندا بيحذّر:",
+   "en": "And the Office of the Privacy Commissioner of Canada warns:",
+   "note": "changed: names the issuing office instead of a nationality word"
+  },
+  {
+   "n": 6,
+   "ar": "اللي بتكتبه ممكن يتخزّن، وممكن كمان يدرّب النظام.",
+   "en": "What you type may be stored, and may also be used to train the system.",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "ar": "والجمعية الطبية الأمريكية ووكالة الأدوية الأوروبية بيحذّروا من مشاركة بياناتك الشخصية.",
+   "en": "The American Medical Association and the European Medicines Agency warn against sharing your personal data.",
+   "note": "NEW line: pairs the Canadian office with an American and a European body; says only \"warn against sharing personal data\" (AMA is silent on storage/training; EMA text is written for regulator staff)"
+  },
+  {
+   "n": 8,
+   "ar": "وفي دراسة على أكتر من ألف شخص،",
+   "en": "In a study of more than a thousand people,",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "ar": "على حالات مكتوبة مش تحاليل:",
+   "en": "on written cases, not lab results:",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "ar": "الشات بوت لوحده جاب مرض مناسب للحالة",
+   "en": "the chatbot alone named a relevant condition",
+   "note": "changed: chat bot said with the English ch sound"
+  },
+  {
+   "n": 11,
+   "ar": "في حوالي خمسة وتسعين في المية..",
+   "en": "in about 95% of cases…",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "ar": "والناس معاه؟ أقل من خمسة وتلاتين في المية.",
+   "en": "and the people using it? Under 35%.",
+   "note": ""
+  },
+  {
+   "n": 13,
+   "ar": "لو هتستخدمه، اسأله عن معنى المصطلح بس..",
+   "en": "If you use it, ask it only what a term means…",
+   "note": ""
+  },
+  {
+   "n": 14,
+   "ar": "وأي قرار أو قلق في تحليلك، اسأل دكتورك:",
+   "en": "and for any decision or worry about your results, ask your doctor:",
+   "note": ""
+  },
+  {
+   "n": 15,
+   "ar": "النتيجة دي معناها إيه بالنسبة لحالتي؟",
+   "en": "What does this result mean for my case?",
+   "note": ""
+  }
+ ],
+ "words": 102,
+ "estimated_runtime_seconds": "about 43-46 (old cut was about 38; the new line adds about 4.3 s, the longer line 5 about 0.6 s)",
+ "on_screen_changes": [
+  {
+   "where": "beat 3 tag while line 6 is spoken",
+   "new": "مكتب مفوّض الخصوصية في كندا (2025)"
+  },
+  {
+   "where": "second tag only while line 7 is spoken",
+   "new": "الجمعية الطبية الأمريكية (AMA) 2026 | وكالة الأدوية الأوروبية (EMA) 2024"
+  },
+  {
+   "where": "every on-screen mention of the chatbot",
+   "new": "spell it التشات بوت / تشات بوت to match the voice"
+  },
+  {
+   "where": "optional beat 2 tag",
+   "new": "حتى الإخفاء الكامل مش بيلغي الخطر: HHS (أمريكا) | NHS England (بريطانيا)  [EMA must NOT be used here: its 2018 report disclaims being EMA opinion]"
+  }
+ ],
+ "caption_changes": [
+  {
+   "field": "YouTube English summary",
+   "new": "The Office of the Privacy Commissioner of Canada says what you type may be stored and may be used to train the system; the American Medical Association and the European Medicines Agency (guidance written for its regulatory staff) also warn against sharing personal data with chatbots."
+  },
+  {
+   "field": "Instagram and Facebook",
+   "new": "ومكتب مفوّض الخصوصية في كندا بيحذّر إن اللي بتكتبه ممكن يتخزّن، وممكن كمان يدرّب النظام. والجمعية الطبية الأمريكية ووكالة الأدوية الأوروبية بيحذّروا كمان من مشاركة بياناتك الشخصية."
+  },
+  {
+   "field": "sources",
+   "new": "delete the EMA 2018 anonymisation line; add NHS England Digital, Patient data and confidential patient information (2023); keep AMA, EMA/HMA LLM principles, HHS, MedlinePlus; write NHS (بريطانيا)"
+  }
+ ],
+ "dialect_review_not_applied_owner_choice": [
+  {
+   "line": 3,
+   "idea": "ورقمك القومي أو الصحي (Egyptian listeners know الرقم القومي first)"
+  },
+  {
+   "line": 6,
+   "idea": "وممكن كمان يتستخدم في تدريب النظام (clearer than يدرّب النظام)"
+  },
+  {
+   "line": 13,
+   "idea": "اسأله عن معنى الكلمة الطبية بس (a little more colloquial than المصطلح)"
+  },
+  {
+   "line": 14,
+   "idea": "وأي قرار أو قلق بخصوص تحليلك"
+  }
+ ],
+ "voice_input_notes": "ElevenLabs text uses inline IPA for ج words (g) and /tʃat/ for chat; see clone/el/S12_v2_build.py"
+}
