@@ -5,7 +5,7 @@ root='/home/user/shorts/clone'
 dic=json.load(open(f'{root}/pron/geem_ipa_draft.json'))['dictionary']
 dic.update({'جلطة':'/ˈɡalˤtˤa/','جمعية':'/ɡamʕeˈjja/','حاجة':'/ˈħaːɡa/','جرام':'/ɡraːm/'})
 dic['عاجلة']='/ˈʕaːɡela/'; dic.pop('وجمعية',None)
-dic.update({'الجمعية':'/elɡamʕeˈjja/','جامعة':'/ˈɡaːmʕa/','الجين':'/elˈɡiːn/','تجربة':'/taɡˈriba/','فسيولوجيا':'/fesjoˈloːɡja/','لفسيولوجيا':'/lefesjoˈloːɡja/','محتاجة':'/meħˈtaːɡa/','محتاجين':'/meħtaˈɡiːn/'})
+dic.update({'الجمعية':'/elɡamʕeˈjja/','جامعة':'/ˈɡaːmʕa/','الجين':'/elˈɡiːn/','تجربة':'/taɡˈriba/','فسيولوجيا':'/fesjoˈloːɡja/','لفسيولوجيا':'/lefesjoˈloːʒja/','محتاجة':'/meħˈtaːɡa/','محتاجين':'/meħtaˈɡiːn/'})
 L=json.load(open('/home/user/chatgpt-space-page/recording/S08/lines_S08_v2_proposal.json',encoding='utf-8'))['lines']
 TASH=re.compile(r'[\u064B-\u065F\u0670\u0640]'); run=re.compile(r'[\u0621-\u064A\u064B-\u065F\u0670]+')
 miss=[]
