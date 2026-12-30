@@ -24,13 +24,13 @@
  {
   "n": 3,
   "beat": 2,
-  "ar": "الإرشادات الكندية بتقول: لأ.. مش بشكل روتيني.",
-  "en": "Canadian guidelines say: no.. not routinely.",
-  "approxSeconds": 3.0,
-  "note": "وضّح «الإرشادات الكندية» وخد وقفة صغيرة عند النقطتين. قول «لأ» بوضوح وهدوء، وبعدها وقفة قصيرة عند الـ«..».",
-  "noteEn": "Say 'الإرشادات الكندية' clearly, small pause at the colon. Say 'لأ' clearly and calmly, then a short pause at the '..'.",
+  "ar": "إرشادات الجمعية الكندية لأمراض القلب بتقول: لأ.. مش بشكل روتيني.",
+  "en": "Canadian Cardiovascular Society guidelines say: no.. not routinely.",
+  "approxSeconds": 4.3,
+  "note": "قول «إرشادات الجمعية الكندية لأمراض القلب» بالراحة وبوضوح، ولو محتاج نفس خده بعد «الكندية» بس. «القلب» بالهمزة «الألب» ومش بالـ«ك». وقفة صغيرة عند النقطتين. قول «لأ» بوضوح وهدوء، وبعدها وقفة قصيرة عند الـ«..».",
+  "noteEn": "Say 'إرشادات الجمعية الكندية لأمراض القلب' slowly and clearly; if you need a breath, take it only after 'الكندية'. Say 'القلب' with a glottal stop ('il-ʔalb'), never a 'ك'. Small pause at the colon. Say 'لأ' clearly and calmly, then a short pause at the '..'.",
   "digits": false,
-  "words": 7
+  "words": 10
  },
  {
   "n": 4,
