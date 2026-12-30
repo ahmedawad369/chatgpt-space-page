@@ -115,8 +115,8 @@
     "ar": "ولو الأعراض شديدة: في مصر إسعاف واحد اتنين تلاتة،",
     "en": "If symptoms are severe: Egypt ambulance 123,",
     "approxSeconds": 3.6,
-    "note": "أرقام الطوارئ: اقرأ الأرقام رقم رقم «واحد.. اتنين.. تلاتة» (1-2-3)، مش «مية تلاتة وعشرين». ابطّئ هنا.",
-    "noteEn": "Emergency number: read digit by digit, 'واحد اتنين تلاتة' (1-2-3), NOT 'مية تلاتة وعشرين' (one hundred twenty-three). Slow down.",
+    "note": "السطر ده متشال من الفيديو (قرار 18 ديسمبر 2026): ما تسجلوش. الرقم بيظهر على الشاشة بس.",
+    "noteEn": "REMOVED from the video (owner's decision, 18 December 2026): do not record. The number is shown on screen only.",
     "digits": true,
     "words": 9
   },
@@ -126,8 +126,8 @@
     "ar": "وفي كندا وأمريكا تسعة واحد واحد.",
     "en": "Canada and US 911.",
     "approxSeconds": 2.9,
-    "note": "أرقام الطوارئ: اقرأ الأرقام رقم رقم «تسعة.. واحد.. واحد» (9-1-1)، مش «تسعمية وأحد عشر». ابطّئ هنا.",
-    "noteEn": "Emergency number: read digit by digit, 'تسعة واحد واحد' (9-1-1), NOT 'تسعمية وأحد عشر' (nine hundred eleven). Slow down.",
+    "note": "السطر ده متشال من الفيديو (قرار 18 ديسمبر 2026): ما تسجلوش. الرقم بيظهر على الشاشة بس.",
+    "noteEn": "REMOVED from the video (owner's decision, 18 December 2026): do not record. The number is shown on screen only.",
     "digits": true,
     "words": 6
   },

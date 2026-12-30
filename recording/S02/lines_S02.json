@@ -68,24 +68,24 @@
  {
   "n": 7,
   "beat": 4,
-  "ar": "في مصر الإسعاف واحد اتنين تلاتة…",
-  "en": "In Egypt the ambulance is 123…",
-  "approxSeconds": 2.6,
-  "note": "رقم طوارئ: اقرأه رقم رقم وببطء «واحد.. اتنين.. تلاتة» (1-2-3)، مش «مية تلاتة وعشرين».",
-  "noteEn": "Emergency number: read digit by digit, slowly, 'واحد اتنين تلاتة' (1-2-3), NOT 'مية تلاتة وعشرين' (one hundred twenty-three).",
-  "digits": true,
-  "words": 6
+  "ar": "رقم الإسعاف قدامك على الشاشة…",
+  "en": "The ambulance number is on your screen…",
+  "approxSeconds": 2.2,
+  "note": "الرقم على الشاشة بس، ما تقولوش بصوتك. «قدامك» بالهمزة (أُدّامك). انزل بصوتك عند الـ«…» واسكت حوالي ثانية عشان الناس تلحق تقرا الرقم.",
+  "noteEn": "The number is on screen only; do not say it aloud. Say 'قدامك' with a glottal stop (uddāmak). Drop your voice at the '…' and hold about 1 second so people can read the number.",
+  "digits": false,
+  "words": 5
  },
  {
   "n": 8,
   "beat": 4,
-  "ar": "وفي كندا وأمريكا تسعة واحد واحد.",
-  "en": "In Canada and the US it's 911.",
-  "approxSeconds": 2.6,
-  "note": "رقم طوارئ: اقرأه رقم رقم وببطء «تسعة.. واحد.. واحد» (9-1-1)، مش «تسعمية وأحد عشر».",
-  "noteEn": "Emergency number: read digit by digit, slowly, 'تسعة واحد واحد' (9-1-1), NOT 'تسعمية وأحد عشر' (nine hundred eleven).",
-  "digits": true,
-  "words": 6
+  "ar": "ولو في بلد تانية، اعرف رقم الطوارئ فيها.",
+  "en": "In another country? Find out its emergency number.",
+  "approxSeconds": 3.5,
+  "note": "ابدأ جملة جديدة بعد السكتة، ما توصلهاش بسطر 7. «في» قصيرة (مش «فيه»). وقفة صغيرة بعد «تانية»، وبعدها «اعرف» بالكسر (إعرف) كطلب، مش «أعرف». «الطوارئ» بوضوح، من غير أرقام.",
+  "noteEn": "Start a new sentence after the silence; do not run it on from line 7. Keep 'في' short (not 'فيه'). Small pause after 'تانية', then 'اعرف' as an instruction (iʿraf), not 'aʿraf' (I know). Say 'الطوارئ' clearly, no digits.",
+  "digits": false,
+  "words": 8
  },
  {
   "n": 9,

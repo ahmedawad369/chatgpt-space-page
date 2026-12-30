@@ -509,10 +509,10 @@
    {
     "start": 18,
     "end": 23,
-    "spokenAr": "في مصر الإسعاف واحد اتنين تلاتة.. وفي كندا وأمريكا تسعة واحد واحد.",
-    "captionEn": "In Egypt the ambulance is 123.. in Canada and the US it's 911.",
+    "spokenAr": "رقم الإسعاف قدامك على الشاشة.. ولو في بلد تانية، اعرف رقم الطوارئ فيها.",
+    "captionEn": "The ambulance number is on your screen.. // In another country? Find out its emergency number.",
     "onScreen": "123 (مصر) / 911 (كندا وأمريكا) // بلد تانية: رقم الطوارئ المحلي",
-    "visual": "Dr. Ahmed alone, waist-up, calm, hands still, speaking to camera. Beside him one large flat number card, typed, Egypt first to match the speech: 123 (مصر) / 911 (كندا وأمريكا). A second smaller typed card follows: بلد تانية: رقم الطوارئ المحلي. Plain design, no logos, no flags, no generated text. Standard footer typed steadily from this beat to the end, above the bottom 22% UI zone: معلومات عامة للتثقيف، مش بديل لدكتورك. AI tag stays on screen."
+    "visual": "Dr. Ahmed alone, waist-up, calm, hands still, speaking to camera. Beside him one large flat number card, typed, Egypt first, both numbers on screen from the start of the spoken line (they are shown, not spoken): 123 (مصر) / 911 (كندا وأمريكا). A second smaller typed card follows: بلد تانية: رقم الطوارئ المحلي. Plain design, no logos, no flags, no generated text. Standard footer typed steadily from this beat to the end, above the bottom 22% UI zone: معلومات عامة للتثقيف، مش بديل لدكتورك. AI tag stays on screen."
    },
    {
     "start": 23,
@@ -668,7 +668,7 @@
   ],
   "filmingNote": "AI-avatar production note. Dr. Ahmed's avatar speaks every beat to camera, waist-up, calm, still hands, neutral-calm face, no props, no gestures, no nods, and no acted patient. The avatar is never asked to hold, point at or show anything or to smile or look serious on cue; the serious or warm tone comes from the voice only. Everything else is an animated graphic placed beside or over him: the typed F A S T letters from the first frame, the four sign tiles with the big letter above each Arabic label, the typed cards for the other signs, the number card, the clock, car-key, ambulance and hospital flat icons, and the recap card. All text is typed overlay, never image-generated; flat icons only, no brand names, no Heart & Stroke logo or poster artwork, no flags, no logos, no URL, no QR code. Steady for the whole video: the small tag مقدّم وصوت بالذكاء الاصطناعي | AI-generated presenter & voice (outside the right 15% and bottom 22% UI zones). From beat 2 to the end: the standard footer معلومات عامة للتثقيف، مش بديل لدكتورك. The emergency line 123 (مصر) / 911 (كندا وأمريكا) appears in beat 4 and again on the recap card. The credential lower third (د. أحمد عوض، طبيب أسرة (MBBCh, MSc, LMCC, CCFP)) appears only in the last beat, for the last 4 seconds. Before export: listen to the rendered voice and confirm فاست is a word (not spelled letters) and that the numbers are read digit by digit (واحد اتنين تلاتة, تسعة واحد واحد); check every exported frame for generated labels or fake text; keep each source tag on screen at least 2 seconds. At upload, switch on each platform's AI or synthetic-content label (check the current name of the setting in each app; the platform policy pages were not opened in this pass).",
   "day": 3,
-  "words": 88,
+  "words": 89,
   "seconds": 39,
   "lint": [
    {
