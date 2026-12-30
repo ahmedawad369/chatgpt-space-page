@@ -79,13 +79,13 @@
  {
   "n": 8,
   "beat": 4,
-  "ar": "ولو في بلد تانية، اعرف رقم الطوارئ فيها.",
+  "ar": "ولو إنت في بلد تانية، اعرف رقم الطوارئ فيها.",
   "en": "In another country? Find out its emergency number.",
-  "approxSeconds": 3.5,
+  "approxSeconds": 3.9,
   "note": "ابدأ جملة جديدة بعد السكتة، ما توصلهاش بسطر 7. «في» قصيرة (مش «فيه»). وقفة صغيرة بعد «تانية»، وبعدها «اعرف» بالكسر (إعرف) كطلب، مش «أعرف». «الطوارئ» بوضوح، من غير أرقام.",
   "noteEn": "Start a new sentence after the silence; do not run it on from line 7. Keep 'في' short (not 'فيه'). Small pause after 'تانية', then 'اعرف' as an instruction (iʿraf), not 'aʿraf' (I know). Say 'الطوارئ' clearly, no digits.",
   "digits": false,
-  "words": 8
+  "words": 9
  },
  {
   "n": 9,
