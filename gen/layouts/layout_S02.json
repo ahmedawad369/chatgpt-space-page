@@ -21,8 +21,8 @@
     {"kind": "pill", "text": "صداع شديد مفاجئ\n(غالبا مع علامات تانية)", "line": 6, "f": 0.2}
    ], "band": {"kind": "src", "text": "المصدر: Heart & Stroke Foundation of Canada, CDC"}},
   {"beat": 4, "rows": [
-    {"kind": "hero", "text": "123 (مصر)", "line": 7, "f": 0.5},
-    {"kind": "hero", "text": "911 (كندا وأمريكا)", "line": 8, "f": 0.4}
+    {"kind": "hero", "text": "123 (مصر)", "line": 7, "f": 0.05},
+    {"kind": "hero", "text": "911 (كندا وأمريكا)", "line": 7, "f": 0.05}
    ], "band": {"kind": "emerg", "text": "بلد تانية: رقم الطوارئ المحلي"}},
   {"beat": 5, "rows": [
     {"kind": "hero", "text": "كل دقيقة بتفرق", "line": 9, "f": 0.05},
